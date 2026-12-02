@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-02T16:45:33Z",
+  "last_updated": "2026-12-02T21:22:23Z",
   "count": 40,
   "items": [
+    {
+      "source": "Google Workspace Updates",
+      "tool": "Google Workspace",
+      "title": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+      "summary": "To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. Previously, separate badges…",
+      "date": "2026-12-02T19:17:51Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Stable Channel Update for ChromeOS / ChromeOS Flex",
+      "link": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
+      "summary": "The Stable channel is being updated to OS version 16868.37.0 (Browser version 158.0.8127.123) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a…",
+      "date": "2026-12-02T18:36:50Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome Stable for iOS Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update.html",
+      "summary": "Hi everyone! We've just released Chrome Stable 159 (159.0.8154.57) for iOS; it'll become available on App Store in the next few hours. This release includes stability and performance improvements…",
+      "date": "2026-12-02T18:13:32Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome Beta for Desktop Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update.html",
+      "summary": "The Chrome team is excited to announce the promotion of Chrome 160 to the Beta channel for Windows, Mac and Linux. Chrome 160.0.8195.7 contains our usual under-the-hood performance and stability…",
+      "date": "2026-12-02T17:58:32Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome Beta for iOS Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update.html",
+      "summary": "Hi everyone! We've just released Chrome Beta 160 (160.0.8195.5) for iOS; it'll become available on App Store in the next few days. You can see a partial list of the changes in the Git log . If you…",
+      "date": "2026-12-02T16:13:32Z"
+    },
     {
       "source": "Google Chrome Releases",
       "tool": "Google Chrome",
@@ -17,38 +57,6 @@
       "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
       "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and…",
       "date": "2026-12-01T22:12:28Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Chrome for Android Update",
-      "link": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
-      "summary": "Hi, everyone! We've just released Chrome 158 (158.0.8127.107) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements…",
-      "date": "2026-12-01T20:15:49Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Extended Stable Update for Desktop",
-      "link": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop.html",
-      "summary": "The Extended Stable channel has been updated to 156.0.8078.129 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log…",
-      "date": "2026-12-01T20:13:53Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Stable Channel Update for Desktop",
-      "link": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-      "summary": "The Stable channel has been updated to 158.0.8127.107/.108 for Windows and Mac and 158.0.8127.107 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is…",
-      "date": "2026-12-01T20:13:50Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
-      "link": "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html",
-      "summary": "The Beta channel is being updated to OS version 16883.23.0 (Browser version 159.0.8154.54) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug…",
-      "date": "2026-12-01T19:44:01Z"
     },
     {
       "source": "Google News — Claude Updates",
@@ -147,14 +155,6 @@
       "date": "2026-11-23T21:34:41Z"
     },
     {
-      "source": "Google Workspace Updates",
-      "tool": "Google Workspace",
-      "title": "Google Meet on the web now supports sending 1080p video for all users, enabled by default",
-      "link": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html",
-      "summary": "We’re expanding 1080p Full HD video sending in Google Meet on the web (previously limited to select paid editions) to all users. It is now enabled by default on computers with a 1080p camera and…",
-      "date": "2026-11-23T16:16:33Z"
-    },
-    {
       "source": "Claude Code Releases",
       "tool": "Claude",
       "title": "v2.1.330",
@@ -197,9 +197,9 @@
     {
       "source": "Google News — Canva Updates",
       "tool": "Canva",
-      "title": "Canva Has a New Kill Switch for AI: ‘We Know AI Doesn’t Suit Every Task’ - CNET",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXBCUUxuZ2I0SS14akMtdmoyZXBfdFFPS2Nfb3FxM1l6QnlkaTM1bl9tS2V0Q2lfcGlpNEtXOXpsQWlUcGZoYVZndmEtSzRsc1dUSl9jM2RQdXRZWk9oNkUzUE9WeGF2ZGlTbjd6bVpNbDhnSnR2RWJmNExYUFZZWHQyWnJBa09BWVhDYWdKNA?oc=5",
-      "summary": "Canva Has a New Kill Switch for AI: ‘We Know AI Doesn’t Suit Every Task’ CNET",
+      "title": "Canva adds an AI ‘off’ button - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZV9mX2VDUGs5LVlMbWtKRjVocGl0NlJzaXhKTlJJLXdfeHlVQnN1MXBsRXdvZldTTnRwc0FCLUVfQ3Vra0ZGZ0hMbWRyQXdQY0JPdmk4N05hVTVZSmtaYkRSQm1LZnU1a0k0UVM4ZFBTN3JXSXY0NHBENXphaTdrWjE2U3lfeV9kQ0QzTXFyZw?oc=5",
+      "summary": "Canva adds an AI ‘off’ button The Verge",
       "date": "2026-11-19T08:00:00Z"
     },
     {
@@ -211,12 +211,28 @@
       "date": "2026-11-18T22:55:00Z"
     },
     {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "summary": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code. The post Copilot at Microsoft Ignite: Expanding what’s…",
+      "date": "2026-11-17T18:05:00Z"
+    },
+    {
       "source": "Google News — Microsoft 365",
       "tool": "Microsoft 365",
       "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work - Microsoft",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQm5ka2JwWW41TURfckR5a2x4U0tSLTdudWZpb1lxc0ZqSk54UWFKckFVMUlXSUJGcE5HYlJyV0s1NFlNSktiOXZlTWJsbVZSNDVmYks2Y3QxUm5vOGstUHlpZDcyMXlVbzBsTHZMMzI2MUFtUWhuT1ZXZ2llV0t3djBGeXpPX1ctNFBxLTlYNTZpWUFpb01KcTRGbUlXM0pPMklic1BGM2RLT2oxdlUxc0F6WWIxWkhQbUFsLWFLLXVNNXJDQzZSbVJ6SXROaW9HTFVFMk4wQTRMUQ?oc=5",
       "summary": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work Microsoft",
       "date": "2026-11-17T08:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "What AI at work really costs",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
+      "summary": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work. The post…",
+      "date": "2026-11-16T16:00:00Z"
     },
     {
       "source": "Google News — ChatGPT Updates",
@@ -269,42 +285,26 @@
     {
       "source": "Microsoft 365 Blog",
       "tool": "Microsoft 365",
+      "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
+      "summary": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot. The post Bringing Claude models in Microsoft Copilot into the EU Data Boundary…",
+      "date": "2026-11-05T16:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
+      "summary": "Discover Microsoft Copilot for finance, purpose-built skills for accounting, capital markets, and broader finance work. The post Microsoft Copilot for finance: Purpose-built for the way finance teams…",
+      "date": "2026-10-29T15:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
       "title": "The AI advantage your company can keep",
       "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/",
       "summary": "New research across more than 200 enterprises looks at how shared knowledge can help companies coordinate their agents—and turn lessons from their work into an operational edge. The post The AI…",
       "date": "2026-10-27T16:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Bringing CRM into the flow of work and agents into business process for sales and service teams",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/",
-      "summary": "The traditional boundaries of business applications are disappearing. For decades, people went to their customer relationship management (CRM) to find customer context, take action, and move work…",
-      "date": "2026-10-08T15:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Introducing the new Copilot with Home, Code and Autopilot",
-      "link": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
-      "summary": "We’re reimagining Microsoft Copilot to enable work as it evolves and to help expand what every individual and every organization can accomplish in the flow of human ambition. The post Introducing the…",
-      "date": "2026-09-25T12:07:25Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Building the system for AI at work",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/09/23/building-the-system-for-ai-at-work/",
-      "summary": "There's no shortage of sound and fury in AI right now. The post Building the system for AI at work appeared first on Microsoft Copilot Blog .",
-      "date": "2026-09-23T15:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Introducing Microsoft 365 G7: Intelligence + Trust for the mission ahead",
-      "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/us-government/2026/09/15/introducing-microsoft-365-g7-intelligence-trust-for-the-mission-ahead/",
-      "summary": "Microsoft 365 G7 brings AI, Copilot, agent governance, security, and compliance together to help government agencies modernize securely. The post Introducing Microsoft 365 G7: Intelligence + Trust…",
-      "date": "2026-09-15T15:00:00Z"
     },
     {
       "source": "Google News — Claude Updates",
