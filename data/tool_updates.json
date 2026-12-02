@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-01T15:51:01Z",
+  "last_updated": "2026-12-02T16:45:33Z",
   "count": 40,
   "items": [
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome Beta for Android Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update.html",
+      "summary": "Hi everyone! We've just released Chrome Beta 160 (160.0.8195.6) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new…",
+      "date": "2026-12-02T13:13:32Z"
+    },
+    {
+      "source": "Claude Code Releases",
+      "tool": "Claude",
+      "title": "v2.1.334",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and…",
+      "date": "2026-12-01T22:12:28Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome for Android Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
+      "summary": "Hi, everyone! We've just released Chrome 158 (158.0.8127.107) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements…",
+      "date": "2026-12-01T20:15:49Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Extended Stable Update for Desktop",
+      "link": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop.html",
+      "summary": "The Extended Stable channel has been updated to 156.0.8078.129 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log…",
+      "date": "2026-12-01T20:13:53Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Stable Channel Update for Desktop",
+      "link": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "summary": "The Stable channel has been updated to 158.0.8127.107/.108 for Windows and Mac and 158.0.8127.107 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is…",
+      "date": "2026-12-01T20:13:50Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
+      "link": "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html",
+      "summary": "The Beta channel is being updated to OS version 16883.23.0 (Browser version 159.0.8154.54) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug…",
+      "date": "2026-12-01T19:44:01Z"
+    },
+    {
+      "source": "Google News — Claude Updates",
+      "tool": "Claude",
+      "title": "Anthropic Delayed Its Next Model and Paused New Releases: What That Means for Claude Users - Memeburn",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTJKOGx5MGMzX0dyY2tmdktGRnFSNi1fQVhGTW1JbWlVYTIzdUZpRk5XcGRWMnNac2YyMEVCRnhrNWdYTGdRTjR4NWdWYnlHYmRKSVlDN3NaT2JOdjNEVkZVd3FqQTRXY0hsdkpxbk96SXpnY1R5NXVkTGIxcHU0cXBLemk?oc=5",
+      "summary": "Anthropic Delayed Its Next Model and Paused New Releases: What That Means for Claude Users Memeburn",
+      "date": "2026-12-01T16:18:31Z"
+    },
     {
       "source": "Google News — Microsoft 365",
       "tool": "Microsoft 365",
@@ -35,20 +91,20 @@
       "date": "2026-11-30T10:27:08Z"
     },
     {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Long Term Support Channel Update for ChromeOS",
-      "link": "https://chromereleases.googleblog.com/2026/11/long-term-support-channel-update-for_01009121915.html",
-      "summary": "A new LTS-150 version 150.0.7871.290 (Platform Version: 16700.71.0), is being rolled out for most ChromeOS devices. This version includes selected security fixes including: 553155590 Medium…",
-      "date": "2026-11-27T18:52:47Z"
-    },
-    {
       "source": "Google Workspace Updates",
       "tool": "Google Workspace",
       "title": "Google Workspace Weekly Recap - November 27, 2026",
       "link": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
       "summary": "Make messages in Google Chat from apps and agents easier to read with tables and headings Agents and apps in Google Chat can now send messages formatted with tables and headings. Tables make it easy…",
       "date": "2026-11-27T17:13:18Z"
+    },
+    {
+      "source": "Google News — Microsoft 365",
+      "tool": "Microsoft 365",
+      "title": "What is Microsoft 365 (formerly Office 365)? What's included - One.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mb0ZURWF5NXJLYnd1bmRTdDFfWTF1eW01U1pMdkhVZlV5dnJxWHZaRUN2V0ZQSXRRdWxHQ3dVSmZYdFpHdTFGRnp6VnBpVGJadVpwbHVIUDdMakwwWi02Tng4VQ?oc=5",
+      "summary": "What is Microsoft 365 (formerly Office 365)? What's included One.com",
+      "date": "2026-11-26T08:00:00Z"
     },
     {
       "source": "Google Workspace Updates",
@@ -67,30 +123,6 @@
       "date": "2026-11-25T01:32:14Z"
     },
     {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Early Stable Update for Desktop",
-      "link": "https://chromereleases.googleblog.com/2026/11/early-stable-update-for-desktop_027920431.html",
-      "summary": "The Stable channel has been updated to 159.0.8154.33/.34 for Windows , Mac as part of our early stable release to a small percentage of users. A full list of changes in this build is available in the…",
-      "date": "2026-11-24T18:36:59Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Chrome Beta for Desktop Update",
-      "link": "https://chromereleases.googleblog.com/2026/11/chrome-beta-for-desktop-update_0422009936.html",
-      "summary": "The Beta channel has been updated to 159.0.8154.33 for Windows, Mac and Linux. A partial list of changes is available in the Git log . Interested in switching release channels? Find out how . If you…",
-      "date": "2026-11-24T18:28:33Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Chrome for Android Update",
-      "link": "https://chromereleases.googleblog.com/2026/11/chrome-for-android-update_082592203.html",
-      "summary": "Hello Everyone! We've just released Chrome 159 (159.0.8154.33) for Android to a small percentage of users. It'll become available on Google Play over the next few days. You can find more details…",
-      "date": "2026-11-24T18:12:30Z"
-    },
-    {
       "source": "Google Workspace Updates",
       "tool": "Google Workspace",
       "title": "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
@@ -105,14 +137,6 @@
       "link": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
       "summary": "We introduced three updates to flashcards in Gemini Notebook to help users better retain information, measure recall speed, and maintain consistent review routines. Images: Flashcards now…",
       "date": "2026-11-24T16:37:41Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Chrome Beta for Android Update",
-      "link": "https://chromereleases.googleblog.com/2026/11/chrome-beta-for-android-update_0871957487.html",
-      "summary": "Hi everyone! We've just released Chrome Beta 159 (159.0.8154.33) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new…",
-      "date": "2026-11-24T14:28:32Z"
     },
     {
       "source": "Claude Code Releases",
@@ -155,19 +179,27 @@
       "date": "2026-11-20T08:00:00Z"
     },
     {
-      "source": "Claude Code Releases",
-      "tool": "Claude",
-      "title": "v2.1.329",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-      "summary": "What's changed Added a trust dialog warning that says where a folder's hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed…",
-      "date": "2026-11-19T22:14:41Z"
+      "source": "Google News — Canva Updates",
+      "tool": "Canva",
+      "title": "Canva lets designers turn off generative AI tools in subtle shift from pure AI hype - SmartCompany",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalYzc2o3NzNKdUcxMWdDZGd0NEdkd1FFSE10Sl9WSlUzRkpJWjIwQkhyRU1LU2RDMXN1TmZXbmpRUW5IT3FlTkoxR19sTnZXSERBQTFneW41OG5mZ3JuYkJvRl9QSlVqS3B0OEpqVmVRbXlCZTVWU2duV3JqeHpteGFvVDF5em9MQzBvenhGVGFzMDdDZnhCODQwdGc?oc=5",
+      "summary": "Canva lets designers turn off generative AI tools in subtle shift from pure AI hype SmartCompany",
+      "date": "2026-11-20T08:00:00Z"
+    },
+    {
+      "source": "Google News — ChatGPT Updates",
+      "tool": "AI Tools",
+      "title": "ChatGPT's New Live Dictation Feature Raises Privacy Concerns - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDVsa0phckFDTm9XLUNKWXJjY3ZFLUdOSmJIRDJBdTJyOXRlZ3NFdng2OE1JZU9PSFhreEdFeWpDV1NGMXNQUWRPWGpmMGhEMHFkdmFiQkxCc3RGbDh0ZlR1OEY5OThYeGp4RThzbUVXa25SLUVLTkJ0dFg1d21RS1hGeFUzVDV1cXdyM2hQRmFFZ2NFeEcxbjhtc1BjNDFHVktCbEwzTQ?oc=5",
+      "summary": "ChatGPT's New Live Dictation Feature Raises Privacy Concerns Gizmodo",
+      "date": "2026-11-19T08:00:00Z"
     },
     {
       "source": "Google News — Canva Updates",
       "tool": "Canva",
-      "title": "Canva adds an AI ‘off’ button - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZV9mX2VDUGs5LVlMbWtKRjVocGl0NlJzaXhKTlJJLXdfeHlVQnN1MXBsRXdvZldTTnRwc0FCLUVfQ3Vra0ZGZ0hMbWRyQXdQY0JPdmk4N05hVTVZSmtaYkRSQm1LZnU1a0k0UVM4ZFBTN3JXSXY0NHBENXphaTdrWjE2U3lfeV9kQ0QzTXFyZw?oc=5",
-      "summary": "Canva adds an AI ‘off’ button The Verge",
+      "title": "Canva Has a New Kill Switch for AI: ‘We Know AI Doesn’t Suit Every Task’ - CNET",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXBCUUxuZ2I0SS14akMtdmoyZXBfdFFPS2Nfb3FxM1l6QnlkaTM1bl9tS2V0Q2lfcGlpNEtXOXpsQWlUcGZoYVZndmEtSzRsc1dUSl9jM2RQdXRZWk9oNkUzUE9WeGF2ZGlTbjd6bVpNbDhnSnR2RWJmNExYUFZZWHQyWnJBa09BWVhDYWdKNA?oc=5",
+      "summary": "Canva Has a New Kill Switch for AI: ‘We Know AI Doesn’t Suit Every Task’ CNET",
       "date": "2026-11-19T08:00:00Z"
     },
     {
@@ -179,22 +211,6 @@
       "date": "2026-11-18T22:55:00Z"
     },
     {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
-      "summary": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code. The post Copilot at Microsoft Ignite: Expanding what’s…",
-      "date": "2026-11-17T18:05:00Z"
-    },
-    {
-      "source": "Google News — Microsoft 365",
-      "tool": "Microsoft 365",
-      "title": "What is Microsoft 365 (formerly Office 365)? What's included - One.com",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mb0ZURWF5NXJLYnd1bmRTdDFfWTF1eW01U1pMdkhVZlV5dnJxWHZaRUN2V0ZQSXRRdWxHQ3dVSmZYdFpHdTFGRnp6VnBpVGJadVpwbHVIUDdMakwwWi02Tng4VQ?oc=5",
-      "summary": "What is Microsoft 365 (formerly Office 365)? What's included One.com",
-      "date": "2026-11-17T08:00:00Z"
-    },
-    {
       "source": "Google News — Microsoft 365",
       "tool": "Microsoft 365",
       "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work - Microsoft",
@@ -203,27 +219,11 @@
       "date": "2026-11-17T08:00:00Z"
     },
     {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "What AI at work really costs",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
-      "summary": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work. The post…",
-      "date": "2026-11-16T16:00:00Z"
-    },
-    {
       "source": "Google News — ChatGPT Updates",
       "tool": "AI Tools",
       "title": "OpenAI’s Newest Feature Enables Business Owners To Set Up Shop In ChatGPT And Connect With 1.2 Billion Prospective Customers - Forbes",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUV8tbUM0YXlrVzEtUkNkdUJXQUpmcjFLZzlUY01wZlQ3RE10ckVZRGxnSzJibmlBbHA2TnRmcWRneFhHT3JxcWFFTm9TcmdjYXJvdGxKU3ZodFRKUEg4N185WF9xZVhEUmN5UkhCZUY2V2I5ekE5TDRnUmZwdzZzQnd0ekNGVmFELXUtQjRScDBJenF5R1k4YjhjYzBSV1dLNnRVLU05bGZva0E1STl0azRDWFU1RnE3Mnk2XzQ2eXVPMmpCQUhra3J2QnZTTDJ1ZUNpc0ZIc0UxY0JNYm1Nc2Rqb0Q0SjA0X042RWlnTUhGd3d0bnRzdDRvV3dVQU5EY3dROQ?oc=5",
       "summary": "OpenAI’s Newest Feature Enables Business Owners To Set Up Shop In ChatGPT And Connect With 1.2 Billion Prospective Customers Forbes",
-      "date": "2026-11-13T08:00:00Z"
-    },
-    {
-      "source": "Google News — ChatGPT Updates",
-      "tool": "AI Tools",
-      "title": "How to List Your Hotel on ChatGPT - Hospitality Net",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUU1JRlFqRDRtVi1lckZXdF9qWllTaEZVbzJDQkR6dTN4QVFlQ095OUxja2VsWTVxLXptb1QxWklJN3lRajU2ZUZSWmtJLXpaWXIybUR4cUw3R2RfRXZIajRZUDExc3pvVm1IUWpFdmhrLXJISjlRbU85Q2JLbm1NUUt5XzlFYTg?oc=5",
-      "summary": "How to List Your Hotel on ChatGPT Hospitality Net",
       "date": "2026-11-13T08:00:00Z"
     },
     {
@@ -261,34 +261,10 @@
     {
       "source": "Google News — Claude Updates",
       "tool": "Claude",
-      "title": "Anthropic debuts updated Claude Fable and Mythos models, priced 20% below OpenAI's GPT-6 Astra - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZXh5WWJvWmxMbkZBakNhNWhkR3R2YnFvS2Uwc3JuOFlPOGh0aU1mbWZXZEJJU0xuRDZ2TW1nLXdyMWxnWllFcnRnRGlHWDJBdWUxdHJaR1NIZDc5Y0djdEliTUhGTDlxazlFbER1cmZyTk9udlJ1eHJxRHo1cmlKV2QtMW0yVTFaVk55dFJJVE9DRVYyM21nMXl0eEVzVEVxR1lVVGJWb2lzNDl1MmJONWVsc2ZET2VST3dEUUxGQWdIeFFkQjB6TnlKY0M5WmFqck80Q1VaSHQ?oc=5",
-      "summary": "Anthropic debuts updated Claude Fable and Mythos models, priced 20% below OpenAI's GPT-6 Astra Fortune",
+      "title": "Anthropic unveils new Fable, Mythos models as competition heats up ahead of IPO - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzhYdUhsNzNPQkZ3aVh2eGJ4NEgtNlpiX0tRaDA3UFpFclkzMWRycGVrQlhaZVRNSnVoSlFBY2tWR0dyV2JTWWRBcy1qVnZyQ0VFWWE4SkozSFgyMmdzSXdQMkVLaXVJS0dFUUh5WXd6N1UyRjFGczJvU2VycHVEemxlZkRKQk5PRWtyakNiM0dSdzllZ1ItcjlJRzcyWnhkVE0zTy1paTZpWmJhLWZPaFVpeVFvWjMwNDdn?oc=5",
+      "summary": "Anthropic unveils new Fable, Mythos models as competition heats up ahead of IPO Reuters",
       "date": "2026-11-09T08:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
-      "summary": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot. The post Bringing Claude models in Microsoft Copilot into the EU Data Boundary…",
-      "date": "2026-11-05T16:00:00Z"
-    },
-    {
-      "source": "Google News — Canva Updates",
-      "tool": "Canva",
-      "title": "Free tool: Canva launches Affinity for iPad - CG Channel",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ0ZrTWQ0cXV5X1VMNGhNNV8xblAyaHFvWE15cFhXZVlkcGJjUGlSRk1hRE9aOGhvS0E2SnBUMDJVTEg2NHNJemVZMkFManhYeFRoelpNZUYtb0ZkSDNHazl1NVp2dUw5OVNvU01UVE5YMXRwdlVSSFZsV1pidjJUZW9VUQ?oc=5",
-      "summary": "Free tool: Canva launches Affinity for iPad CG Channel",
-      "date": "2026-11-02T08:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
-      "summary": "Discover Microsoft Copilot for finance, purpose-built skills for accounting, capital markets, and broader finance work. The post Microsoft Copilot for finance: Purpose-built for the way finance teams…",
-      "date": "2026-10-29T15:00:00Z"
     },
     {
       "source": "Microsoft 365 Blog",
@@ -299,20 +275,44 @@
       "date": "2026-10-27T16:00:00Z"
     },
     {
-      "source": "Google News — Claude Updates",
-      "tool": "Claude",
-      "title": "Anthropic, Google and Mistral Unveil Their Latest AI Models: What’s New and Why It Matters - CNET",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjFGcW95UVB1MjgxX09fd2xwSkU0NlVMdGtCTm13ZWFTbnYxdGlLRVhaQ24wdUY0LTVzWG1COHJQNmJtQndhX0oybUtTczNQeXFacVVqWWw5MF9HQ2tmWFJJVU1XUmpaZVJXcFkwOTF4REt3bkNsRVVLNkdyZ3Z3QjNCZGRaX0FQeVhlN3RUR19DUC1XMnVfTGd3VXp1cGIwa3hESVFLOGxqYXplcENLdE1ESlRQaE1uVnl6c0dRcXB5bXlodklsVHFiVmZ0cWg0N3JaNDViQUFjUQ?oc=5",
-      "summary": "Anthropic, Google and Mistral Unveil Their Latest AI Models: What’s New and Why It Matters CNET",
-      "date": "2026-10-08T07:00:00Z"
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Bringing CRM into the flow of work and agents into business process for sales and service teams",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/",
+      "summary": "The traditional boundaries of business applications are disappearing. For decades, people went to their customer relationship management (CRM) to find customer context, take action, and move work…",
+      "date": "2026-10-08T15:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Introducing the new Copilot with Home, Code and Autopilot",
+      "link": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
+      "summary": "We’re reimagining Microsoft Copilot to enable work as it evolves and to help expand what every individual and every organization can accomplish in the flow of human ambition. The post Introducing the…",
+      "date": "2026-09-25T12:07:25Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Building the system for AI at work",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/09/23/building-the-system-for-ai-at-work/",
+      "summary": "There's no shortage of sound and fury in AI right now. The post Building the system for AI at work appeared first on Microsoft Copilot Blog .",
+      "date": "2026-09-23T15:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Introducing Microsoft 365 G7: Intelligence + Trust for the mission ahead",
+      "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/us-government/2026/09/15/introducing-microsoft-365-g7-intelligence-trust-for-the-mission-ahead/",
+      "summary": "Microsoft 365 G7 brings AI, Copilot, agent governance, security, and compliance together to help government agencies modernize securely. The post Introducing Microsoft 365 G7: Intelligence + Trust…",
+      "date": "2026-09-15T15:00:00Z"
     },
     {
       "source": "Google News — Claude Updates",
       "tool": "Claude",
-      "title": "Introducing Claude Haiku 5.5 - Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MUNId0d0TmJZUzNMVGwtcU5ZX0ZGYnlwZFVlRUxaM2tndlktanQwR3Z5OWJvMVRhWlNsVkhlWEpzY3pMY0M5Wl9DWkptZmlMYUtleA?oc=5",
-      "summary": "Introducing Claude Haiku 5.5 Anthropic",
-      "date": "2026-10-07T07:00:00Z"
+      "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wODA3NURfTHVDbUZnSE12Q3A0TFpvYjhDLU1rT1NVZ2xmM2Z0VWJPc1ZRM0RVVkpIckh6b0ROcXIxTHgzODZWYV9yekV1dTJiMk1KbkVWcThSeUYxcUpDUy1KZw?oc=5",
+      "summary": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 Anthropic",
+      "date": "2026-09-01T18:01:25Z"
     },
     {
       "source": "Google News — Claude Updates",
