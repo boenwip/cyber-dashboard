@@ -1,7 +1,16 @@
 {
-  "last_updated": "2026-12-07T07:48:49Z",
+  "last_updated": "2026-12-07T21:43:30Z",
   "count": 10,
   "items": [
+    {
+      "id": "CVE-2026-145693",
+      "name": "Microsoft Exchange Server",
+      "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email…",
+      "date_added": "2026-12-07",
+      "due_date": "2026-12-10",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
     {
       "id": "CVE-2026-139934",
       "name": "Microsoft Azure API Management (APIM)",
@@ -82,15 +91,6 @@
       "due_date": "2026-11-30",
       "ransomware": "Unknown",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-    },
-    {
-      "id": "CVE-2026-103406",
-      "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
-      "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary…",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
     }
   ]
 }
