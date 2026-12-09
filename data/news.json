@@ -1,13 +1,23 @@
 {
-  "last_updated": "2026-12-09T05:36:29Z",
-  "count": 95,
+  "last_updated": "2026-12-09T11:02:11Z",
+  "count": 76,
   "items": [
+    {
+      "source": "Security Brief Australia",
+      "title": "Visa survey sees holiday spending holding steady in Asia",
+      "link": "https://securitybrief.com.au/story/visa-survey-sees-holiday-spending-holding-steady-in-asia",
+      "summary": "Holiday gift budgets are staying resilient across Australia, India and Japan, even as consumers trim other spending and worry more about scams.",
+      "date": "2026-12-09T08:15:00Z",
+      "tags": [
+        "Scams"
+      ]
+    },
     {
       "source": "Google News — Guardian AU Cyber",
       "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVR2MzRtbVVXcTRMZzlNRU96NXUydnVCbDhOdnJvNnItd09SRG04c3RjUU9mdDVKYlRvSHZUSjZMMExPVGN3czF1Q2QzSVVBWXBrZ19EZmJBb1k0VXRMUXFBMDB1N09qQVRIUDc2eFhoUGJIQllac08tWWM2eExCam4ta3ZrY2kzZVlLYXJMcVAzQTRCeHBuZ1hOcTFNa3dtLVc5XzY2ekZvaXRUQzZrM1gtTmF1Mm16R3lYQUNkVlU?oc=5",
       "summary": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself The Guardian",
-      "date": "2026-12-09T04:33:00Z",
+      "date": "2026-12-09T04:25:00Z",
       "tags": [
         "Cyber"
       ]
@@ -54,22 +64,38 @@
       ]
     },
     {
-      "source": "Security Brief Australia",
-      "title": "Rapid7 warns of Exchange flaw in Microsoft's December patch",
-      "link": "https://securitybrief.com.au/story/rapid7-warns-of-exchange-flaw-in-microsoft-s-december-patch",
-      "summary": "Administrators face an unpatched Exchange Server flaw that Microsoft says has already been exploited, with a fix still pending.",
-      "date": "2026-12-09T03:46:51Z",
+      "source": "iTnews",
+      "title": "Microsoft revives Exchange zero-day mitigation it told admins to remove",
+      "link": "https://www.itnews.com.au/news/microsoft-revives-exchange-zero-day-mitigation-it-told-admins-to-remove-630954?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "Temporary protection now guards against a new, exploited flaw.",
+      "date": "2026-12-08T01:04:00Z",
       "tags": [
         "Cyber"
-      ]
+      ],
+      "coverage": [
+        {
+          "source": "Security Brief Australia",
+          "title": "Rapid7 warns of Exchange flaw in Microsoft's December patch",
+          "link": "https://securitybrief.com.au/story/rapid7-warns-of-exchange-flaw-in-microsoft-s-december-patch",
+          "date": "2026-12-09T03:46:51Z"
+        },
+        {
+          "source": "Dark Reading",
+          "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+          "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+          "date": "2026-12-07T15:55:18Z"
+        }
+      ],
+      "latest": "2026-12-09T03:46:51Z"
     },
     {
-      "source": "Security Brief Australia",
-      "title": "Red Hat AI 3.6 adds agent controls & multi-cluster tools",
-      "link": "https://securitybrief.com.au/story/red-hat-ai-3-6-adds-agent-controls-multi-cluster-tools",
-      "summary": "Enterprises can now put software agents behind tighter guardrails as the update adds isolated execution, access screening and multi-cluster model management.",
-      "date": "2026-12-09T03:42:30Z",
+      "source": "Google News — Privacy & Compliance AU",
+      "title": "Are hacks like the Woolworths data breach inevitable in the age of AI? - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmlyOW5JOTdkZjU1MTlQVGdJN0dHbzhVYW94MjZkNlBaUm44QnREMmpqNkRJNFd6VW9KSzZuMmRpaGM1Wm1jMnF4TE4ydTI5aWlIdHQtclZWWXo4SmZuSW44YnFkQjY5NENXaTBJYWozeVQ5cTY0NzN5bkRtZG1aV0hJNHlUU1cwUHFvMHpaY2FDcGFBVXN0b0J5cEE0ZXBDLXFLNGtHUl9RMWVMZDBkaUNueTlzYm9aNHhVQ0QzamFjWGdXWndhcmFR?oc=5",
+      "summary": "Are hacks like the Woolworths data breach inevitable in the age of AI? ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "2026-12-09T03:00:00Z",
       "tags": [
+        "Cyber",
         "AI & Tools"
       ]
     },
@@ -118,12 +144,6 @@
           "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
           "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
           "date": "2026-12-08T22:35:06Z"
-        },
-        {
-          "source": "Google News — The Register AU",
-          "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days - The Register",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWtJem9pS19iRG5PN21HcloxRUVEbXladUV4VjNRNUhoYlhtbmlhc0FONE5OTTE1MTRIcG9yWE1NdnBwQ05iQ0xhTVZXb1JyUjdJeUhpTnFMX0Fka1BGdFdwWjJxTHZyNGZkN3pwcjJGZWhxb3pCZmQyMEViVkFJRjd0YTVlZ0pBQ3lCMERjY0xTT2szMnRrSjRDdTZ0dTZlX094UVZKZ2VNdHlyZnpWQ2dmUERQT3E3enIza01fY0hHVXJ0WTIzenEyeGFTeXFrZWVPMXFPSWJKem5n?oc=5",
-          "date": "2026-12-08T21:46:25Z"
         }
       ],
       "latest": "2026-12-09T00:42:14Z"
@@ -154,12 +174,6 @@
           "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week - The Guardian",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzlnQm9DdWt2TS1WMFBIckZHYWRnblZMdGdSaU90cVJiSWtyaEFlS0pWbHVjcXBJaUwtSWZjUzRpWkdKdWlSWTJLZTRwQ3Z3OGtwWldpTUhqOXljaGVQcXJoRklnTGhLWWZkUlJUeERURmNFZm11Um9Zc0Ywenc0SDFPMmlnQ1pwdnRIa1FvMklXd3VzWVVRQ0ZvdlhSMXlKUHNSczh5QWtiaVZ6NFlUWjVBdXMxcVp2STh1SmJWNUJuSXZtNG9kcDJWUHE?oc=5",
           "date": "2026-12-08T21:58:00Z"
-        },
-        {
-          "source": "Google News — Bleeping Computer AU",
-          "title": "Woolworths shuts down website, online shopping after new breach - BleepingComputer",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXBWaVpaY2pZZTVYaEFEZE5VVlVaN2VOS0lrdVBqSEExRnZEYWZXQUx1R0phQlRWN0hZRWpaVzFxNi10QVBpZnlicmo0czJpLXBhTFB6amUxZGEtR29wZ0x6ZEh1M0lSTG5OTWVxS2F6bV9SY2dPREtHbE5GNXd0YUxjeFdoRGJqMl9qSnRmX1l2UWl0QXJ2V1I1Y2pLWm9ydWM0dm5FeFZYR3pQMG5F?oc=5",
-          "date": "2026-12-08T08:38:40Z"
         }
       ],
       "latest": "2026-12-08T21:58:00Z"
@@ -186,45 +200,6 @@
       ]
     },
     {
-      "source": "Google News — The Register AU",
-      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion - The Register",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdko2aVRIa0xzQ1R2LWhhOVZmc2ZuLWhiSXp0M011YTJaYWJxNG1zWkQtU1EtN2QxNlJpVDRDREFCVWpUZTVpQXVoRkVjUVdONG45bHpZVWxJS0JKcWFRYjVCSVR2VHdDdFJmQkFROUdsOGdxX2tWN05UT1BpTGZkbWJVU1YxMnljQTZzN2FsUzZLdTREMjNlWHB4eGFtRFplY2lrVEZyS0o1Ql93dm80c3NiWmlzWktnQklRY2VJVWF5T0xWNlBN?oc=5",
-      "summary": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion The Register",
-      "date": "2026-12-08T16:46:00Z",
-      "tags": [
-        "Cyber",
-        "AI & Tools"
-      ],
-      "coverage": [
-        {
-          "source": "Google News — Bleeping Computer AU",
-          "title": "Fortra revokes all Cobalt Strike license keys after cyberattack - BleepingComputer",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDVBc25RVHB0dzJ3a2swTl9IeDBMSXlQR25uWVdWVGsyYzJYVW5TQjltRDUzQ21fSmZBUjNkekZ6TUF0Q3U3OWhydGF0M2ktUzE5N29kRHctakdFUnh3YlJIMWxnVXY0N2Fqbk9lUXZfT2oxX29Rd0NlbjVSZXdEQkpWOTRUbnhfdEtiZHlxZEl6d1B3YUF1UEg1cHJjSFYwc2RxUktteE9JRWIzV1B2S9IBtgFBVV95cUxOcnpEbzNKTXMxR0ZBS1B4aGpNeS1WcmdkV1FxRk5KT0hjb0dkaDRaaElBZ0dGTkhDWVMzb2xRS1BrZEtYT1pKOTlBNWJzX2x5U2Rta05mTlhSb2pzSlBUd2ZUQ1I1WDJwY2U4dmxSaV8wLVlnOFc3ZDMwTy1vZjE4TUZVVmNpcmRxOTdJMlk5LWFWcEJnWFFXVkdhT2hFd1ZjdU5malJ1MFBUYXd6V1VaU1FlLTVLUQ?oc=5",
-          "date": "2026-12-08T07:36:09Z"
-        }
-      ],
-      "latest": "2026-12-08T16:46:00Z"
-    },
-    {
-      "source": "Google News — Guardian AU Cyber",
-      "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’ - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGg1TDd1UHpscFRfa2xxWktkSExPMlFXd3VRR2Jsd3dTOWpqSW01bXZIelh4UXhUZGF6S2tDbWNkaHVXRmpvX3lsc3laZklOWEctUWs4bTFIZlNlSHBPTGZSdmhzYVJZMGVtUmVpR2V6TE1EaGlTd3RxNV9IaFNjWHE2V0RKNGdlZnF5ZUx1dEZ5LUhBZkRXYWhDcXlnYm9XQm5OX2VPdFAxTzdqLUF0Vkl4cWUtYVk?oc=5",
-      "summary": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’ The Guardian",
-      "date": "2026-12-08T12:29:00Z",
-      "tags": [
-        "Cyber"
-      ],
-      "coverage": [
-        {
-          "source": "Google News — Bleeping Computer AU",
-          "title": "Nestlé investigates cyberattack claimed by two hacking groups - BleepingComputer",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2stc0V3c0NVUHlHRUFobmFCd1doQkc1Q085N0pkOVU3YXJsVm5xTUpWb2tWOFVPYXVKb2Q3QnlPZklmWlc1OEZjUGpzWGl2UzdlTEUxeFNzVE9DSXJBSFd2TEFMVm8xcmNVQVdMSGJ2NEloeG9UVF9UMnluWm9jQnJrV1d6U2hvTGlVc0hodXFrcW1BcXp0OFozOGp2Sms0aHVLbmtHVmtuSDda?oc=5",
-          "date": "2026-12-08T16:41:24Z"
-        }
-      ],
-      "latest": "2026-12-08T16:41:24Z"
-    },
-    {
       "source": "Dark Reading",
       "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
       "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
@@ -246,22 +221,13 @@
     },
     {
       "source": "Google News — Guardian AU Cyber",
-      "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLTJIX1RDLU9RYXNXU3QyRVpfVFUzZC1MSG5aWHBPTlpzc09SU3NlQVE4TVZCS2JsNGdXdFU1aV9SaWg2cmlLbEtGQzBRUE00d0VTaFRHLXlTbTY0UHpyOHVLYXhtUl90SmRzR2VnX0xJbkE0T3ZXWmc4MW9Ca0JUWElXQlduelRNY0pvSUpkWVhaTzNYaUsxWEplOGJZdl9jNmZSTmNjaFVna0p0d29lOXMyWmNOcFJKYjdsMlNuM2lwb0VEbWNmVWl0MjZBMUlMMjdVRnpXak1OZkk?oc=5",
-      "summary": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident The Guardian",
-      "date": "2026-12-08T04:27:00Z",
+      "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’ - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGg1TDd1UHpscFRfa2xxWktkSExPMlFXd3VRR2Jsd3dTOWpqSW01bXZIelh4UXhUZGF6S2tDbWNkaHVXRmpvX3lsc3laZklOWEctUWs4bTFIZlNlSHBPTGZSdmhzYVJZMGVtUmVpR2V6TE1EaGlTd3RxNV9IaFNjWHE2V0RKNGdlZnF5ZUx1dEZ5LUhBZkRXYWhDcXlnYm9XQm5OX2VPdFAxTzdqLUF0Vkl4cWUtYVk?oc=5",
+      "summary": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’ The Guardian",
+      "date": "2026-12-08T12:29:00Z",
       "tags": [
         "Cyber"
-      ],
-      "coverage": [
-        {
-          "source": "Google News — Bleeping Computer AU",
-          "title": "Australia Post discloses data breach affecting 5 million customers - BleepingComputer",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG5HbmpOOGt0OWcyejRZdkZvZHoxTnFnTjNtRkFfa01oaXkwTmNyclRsbldHOFR5dVNSbTNqb0o1bG1ObW83MzdwdVM0NlNaNEFuSHhFTVVkQ2t3cWFzYkJWWm4zUWdkQ2dqbWZRUWVEc0xJVjdfR3NFWkdaMFBXc3VYVmRNSVNBdm5ZNXZpZWpyTkxrWXI2VWI0MGE5VG9aY3liX3I3VVIxSFc5bDIyc2NFTFnSAboBQVVfeXFMTVdqU2pIYzZMQmhOSUlVbGxDRElaZ2dkcUxIUU0yb0wwaDdVM2lXV19yVXg5UVdMRlozQ1FpNE1Ya0tXVnV1b2hpWXJSQ29EQkhJc1oyX3N0OWR4c0l5VWZsNWRuVnh1Q1J5Q2w5NTlueF9ZUjdSTnd2LW85SmN5cEgyTFJSeTQzQTZMMDhVSGoyeWs1aGxCVTA0MGF4U0RBMWZweU13ZVdScm1YbS0wT195b29ReXdzQzRR?oc=5",
-          "date": "2026-12-08T09:57:06Z"
-        }
-      ],
-      "latest": "2026-12-08T09:57:06Z"
+      ]
     },
     {
       "source": "Google News — ABC Tech",
@@ -269,6 +235,16 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSG5hUGNWQkFvT2pScndGN0t2aUFLS2JWMVlySlZ5MXhWQ3FJaVJrT01JV1FCcmhDVGZ2V1NkU0lIOUlPUS10Q0d5V19qdkFTRER6Z01NaEdPVmdTQjNMaG5MbWhMY2szclI0WE1qOE1xRThWZlZRcHpIdDlveWxJNjV3UEJvQUsyMTJ0R2NBRzV0T210c0xsUTBaM1VSYzRSaGc?oc=5",
       "summary": "How to protect yourself against large-scale data breaches like the Woolworths hack ABC News & Headlines – Australian Broadcasting Corporation",
       "date": "2026-12-08T09:20:44Z",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "source": "Google News — Guardian AU Cyber",
+      "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLTJIX1RDLU9RYXNXU3QyRVpfVFUzZC1MSG5aWHBPTlpzc09SU3NlQVE4TVZCS2JsNGdXdFU1aV9SaWg2cmlLbEtGQzBRUE00d0VTaFRHLXlTbTY0UHpyOHVLYXhtUl90SmRzR2VnX0xJbkE0T3ZXWmc4MW9Ca0JUWElXQlduelRNY0pvSUpkWVhaTzNYaUsxWEplOGJZdl9jNmZSTmNjaFVna0p0d29lOXMyWmNOcFJKYjdsMlNuM2lwb0VEbWNmVWl0MjZBMUlMMjdVRnpXak1OZkk?oc=5",
+      "summary": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident The Guardian",
+      "date": "2026-12-08T08:38:00Z",
       "tags": [
         "Cyber"
       ]
@@ -309,31 +285,6 @@
       "latest": "2026-12-08T04:48:23Z"
     },
     {
-      "source": "iTnews",
-      "title": "Microsoft revives Exchange zero-day mitigation it told admins to remove",
-      "link": "https://www.itnews.com.au/news/microsoft-revives-exchange-zero-day-mitigation-it-told-admins-to-remove-630954?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "Temporary protection now guards against a new, exploited flaw.",
-      "date": "2026-12-08T01:04:00Z",
-      "tags": [
-        "Cyber"
-      ],
-      "coverage": [
-        {
-          "source": "Google News — The Register AU",
-          "title": "Exchange gets another emergency workaround as attackers exploit unpatched flaw - The Register",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2JoS2xWTXFtaTctaTFQMjdPNy05OGlSdWVydnQ4ejRkdXVfb1pOanNGZ05yM3ZyS2dSRWVMd2RmclVxMGR5WHZxSVlEUEZwS053NGVMeFJYRm5kcVVwZm9aX1RJSWFjeFFfVlpZY0Q2WDV6dHM4T292RTBLQzhzQ1MwV2ZGbTQwMXBHcW04anAyLUYxYmRFVk1sY2VaTkkzVFpUSkViZUc0Q2NldUF3b0c2Xy1CZkRrV01yRnFuSHFNWUtQU01mXzN2Um5EZw?oc=5",
-          "date": "2026-12-07T17:03:00Z"
-        },
-        {
-          "source": "Dark Reading",
-          "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-          "date": "2026-12-07T15:55:18Z"
-        }
-      ],
-      "latest": "2026-12-08T01:04:00Z"
-    },
-    {
       "source": "Dark Reading",
       "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
       "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
@@ -344,32 +295,11 @@
       ]
     },
     {
-      "source": "Google News — The Register AU",
-      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks - The Register",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmZBbzBuM2F2NkU4d1U3X3hEX3BOeUVmMTJnX19WbGdtQ0Q5aVdoLTNBSUNEYXhmU1Y0Q0l2NHFCUDFlN1padTRyV2FLVGs3VkZfRUxSeTM5ZnBKaGFQYWJKdzBGRk4yck10dHJyMXpWVktYMXhHa01YakM0SXpaU0VGVWF0WHV0MmdKWEpSUGZiM3BTaVN1cmdrWHJsb1FjRFByaW9fSkNNZUprNi1YOWI2T3N1MEZXOTdtV0pOMWdQNWRKWUpvcEZna3pWMm4weVNhNXBDQ05HeHotWHRV?oc=5",
-      "summary": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks The Register",
-      "date": "2026-12-07T22:38:15Z",
-      "tags": [
-        "Cyber",
-        "AI & Tools"
-      ]
-    },
-    {
       "source": "iTnews",
       "title": "Cyberattacks hit global companies from factory floors to IPO",
       "link": "https://www.itnews.com.au/news/cyberattacks-hit-global-companies-from-factory-floors-to-ipo-630953?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
       "summary": "Region reels from latest wave of incidents.",
       "date": "2026-12-07T20:52:00Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnExd2xVZ2VJdkJmZGRsUngtUS1pck9LZWhkRVhkbk1XN3A5c2pGNXZOVDlHcEdISTFkWXlqSHpuVVFrQlQxOS1hNEtVekRLa2phYzdYVERtYXlhSkI3SW9mazdJN3NXZ1EzUDhCMmhuUVZ1Q2pWX2drckxTQUEwV2FMdU1BeGk0ekxZUTd2WWxYU1o3SklDODNlRmthbFpJWmhGcDhfVEV4eEVaUnc?oc=5",
-      "summary": "HashiCorp GitHub breach exposes keys used to publish software BleepingComputer",
-      "date": "2026-12-07T18:25:28Z",
       "tags": [
         "Cyber"
       ]
@@ -385,16 +315,6 @@
       ]
     },
     {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSm5idy1oUnd5NFgwblg2bEtCdDlNTXVXZXdneFJJSnYxWXFZb0RVZ2JCa0RhY2g2bnN2MFJaN09fWFpMZmhjZVZSM0NveFNZSERVQkVmQUh3Mno0VTlRdFBNMnAtSFVaVm14QXl5TDIzeUNnczVpaEQzVHBKRXZSQ1lzc2x2SHU1YnFkQV83SFdTaE44ek1kSWdSM19YN2pwclhJdU1UVEllbzVEd3NhNHlDMXZGMEdC?oc=5",
-      "summary": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem BleepingComputer",
-      "date": "2026-12-07T15:00:00Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
       "source": "Google News — Guardian AU Cyber",
       "title": "AI is raising concerns over digital security: tell us how you are responding - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamk0aWNDc2FEeVlnNk85bTVpbUZoVmF2S3FkTWRyWXZTUUZ2VTJnNjFuSDBWVy1GQ0U0dFljWnUzaDFlVHVKUVFEUGxjZVRYamlRX3dHU0o5eXV0TEkwN1dKWWs4UUdQZUNMZWVWSTQzZ2t5VFhSRUhtWnY4TkgyT2RyWnpoSmFnWWFhdGh2WGFGdzVOVVVrd2xzZEZaUEpWOXhUSWJuQi16c2dWUUl1Y3NxeC0tMERxUXhzS2NNU3BBTjd4?oc=5",
@@ -402,67 +322,6 @@
       "date": "2026-12-07T13:18:00Z",
       "tags": [
         "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — The Register AU",
-      "title": "LG battery biz pulls plug on factories worldwide after cyberattack - The Register",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPejJVcVQxZ2l4Z2M5b2tlVHdDNl93ZVJtQm1fZXVVSE9UZ0lBZ3R6RHVaQ09RSzBFMVFBVkRnX3BxZl8xSjgzTkZpZGZGbkhBNVoyeGg4T2k4QnFNTjNkRDE0Qkx4RVRGTFVzR0lVWDBRVG5oUkVOWkZ4cnFXb3NXVC1SR2gwblZ5OTl0UlhxaEE4c0tvdXF5YXQ5TjJncWhac18xR2dCVEN2MGY4aXhULU1YaW9DaFpCbHdMNUo5Wl9wNDQ?oc=5",
-      "summary": "LG battery biz pulls plug on factories worldwide after cyberattack The Register",
-      "date": "2026-12-07T13:15:00Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — The Register AU",
-      "title": "VMware sues Rimini Street for alleged license breaches - The Register",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUJ3enVQRVVMM05QekxWZXhLa1VTdTREd1RjbVlGSV9vbGVFMVRVaE9Fcm5aVUpjUEpjV0p1UGNnSVBKMTBGU3R6ZTVvTkJoOF9xNy1zTmluZFo4UWEwSjBqMVJmUHNid05LckhkNlJIWnZ4aFNpSzE0V2YzRE81NkJRUFNPMFl6dldQY1FJa1RRclV2c0tFdmJkbWVnQ0dSb0l1Qy0za09tMGlTTUs4dU1td3M4Uzg?oc=5",
-      "summary": "VMware sues Rimini Street for alleged license breaches The Register",
-      "date": "2026-12-07T03:04:15Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Liberty Mutual investigates data breach after hackers email customers - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQU5JREVyVWM1WXNSSkdKQ0t3U1dySzZIRFBWMFRlYXFvU09oVm9ySmRnMUdJcDhpVGIxWlR3VVlieHlrSTZUZ0dQbnVva3FzYXZiWG12UDVmS3dDM2FVRUF2dnZVMHhka2EzQ1JpYThOMlJ5blhDU2lmcjZVMWVTLTMxQ005aU9hNEhUcHhrR19ZMEIydzNJMDZLQTk5elJxbWdUOFdzbXVQb0ZKMERCZkVCc2tVNmhJ?oc=5",
-      "summary": "Liberty Mutual investigates data breach after hackers email customers BleepingComputer",
-      "date": "2026-12-06T21:01:30Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXRSV1EwbkRZTWFXRUpGLUc3SWxqSUJYNEVsQ1NuY0NrWlRoUEljRkp1N25pWEk0OEhpZDhFX0lYM3NySlpnRzdOa0huV28wWExZSmliSWI0U05wdGRYdERnMElsb1k4OUdweHpMXzdUTXc3RkF5RjNHR0NMamVVRVkzU3lhV1hicDJMazBnTGQwazlOVTBpb2U3SmhhRGJsSU5veTBRcWU5dUlU?oc=5",
-      "summary": "FBI urges automated defenses against AI-powered cyberattacks BleepingComputer",
-      "date": "2026-12-06T17:23:14Z",
-      "tags": [
-        "Cyber",
-        "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Mixpanel discloses new security breach impacting customers - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXZVekVXLXlFbU4ySllJNC1yd2NwcXJPMVpIbEcxR24zN1pHczFqdnB1NTFxWWZhSUNQUmUtd01zRHZVaFNQWllZRjZMbzNPU19iMDBURl9JaWZiTnNvQWgzMnVDRmNYcGE1QkRUbkxaUjlEdFFOeEk4MEVYNWVIX2VETlByd01MYWlUQXd6N013NHJjVGxxUGJWWXhFc2kxTUdHME5INWRnUQ?oc=5",
-      "summary": "Mixpanel discloses new security breach impacting customers BleepingComputer",
-      "date": "2026-12-05T20:33:30Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1lPcERHNnV6aE1WSHhTX0RWbWgtYTNwWTFja1NtZXlYZHJvTlU1dE9FbEp1XzNMM2xiZUpIblgxUHp6dUVaYzVvcU0zTE9lWmRtcmZFWWFWOXRaQk1lM0l5SnJJUDhjdlBPaGhkbklEcHZzZEplSllkRUstRFl0QTY0bkhiMHZ5b0VlMUMtU2tlTUg0Ukx6dEE2ZTdXUU01aWstSVVqNmlTQWZCUGc?oc=5",
-      "summary": "CTM360: Fake Google Play and App Store pages push casino scams BleepingComputer",
-      "date": "2026-12-05T14:10:00Z",
-      "tags": [
-        "Scams"
       ]
     },
     {
@@ -493,6 +352,16 @@
       "date": "2026-12-04T23:23:10Z",
       "tags": [
         "Cyber",
+        "Scams"
+      ]
+    },
+    {
+      "source": "Google News — ABC Tech",
+      "title": "Babysitter loses money in gift card scam to fake parent - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEtoSy12OGx4Y2ZoTnJiZlFaREtyNXkyTzRRX2k0QlJUelNOSkNkVGphRVJfV1J0TXpLUWQ4SHJacXVvSHhiSmdKdmU5WHB0NHdyT1ZXd2RBU3ItNnVETWt5X2R3V0gzaFFMMVBHaFRydnZNbTluY1pJUVJoX19xR3JDLW51MkdHcWExcWQzdDcyb1hETXNuYlFxUWJpcm5zWXAyZGpoYw?oc=5",
+      "summary": "Babysitter loses money in gift card scam to fake parent ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "2026-12-04T21:00:53Z",
+      "tags": [
         "Scams"
       ]
     },
@@ -547,36 +416,6 @@
       ]
     },
     {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlpnQ01hX1pBbnp0QzhQbTlVVU83WTVFRkNPMmZTZFRPbkhEYTk5N0F4Q2JvSTU1Z29pM1VCRUdUWDBQTzhCUmJHdmZPQkVWWU9GLTQtVXZWSjJJb3Rrem4xanp0UzlRVkxWSVpUM0RoVVhlbjVBSE9MUU5QRlN6ZEJtME9oUFN0SUR5SldoNUxiOUdPeE1jZHljUl9BZUU1VU5mU1VEWlFlSG1RcU9r?oc=5",
-      "summary": "Hackers use 820 YouTube videos to spread Roblox-themed malware BleepingComputer",
-      "date": "2026-12-04T14:15:23Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNanZjOTgtTHUzZnNvR3J2Q1kweWk4MjFIS3kzNVZDM2kyT3R0Xzd4ZDFDLXgzcjhKZ3J3RmNBR2d0Z0Q3bHlOTFJzOG56M2N5ZVRCSFNhdHF4RlNyWWlrcERDRVRUVmxNZGhuX3VkdnRHaS1sbUlldkFJQXJYUTdSaFBLdk9QdWxSdWJQaExaRnIyd3U4UVBGQ3E5emN3NFRNWlhWSmhEX3QxUGdzNE5paA?oc=5",
-      "summary": "OpenEMR healthcare software bugs exploited for credential theft BleepingComputer",
-      "date": "2026-12-04T13:05:24Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWEZMblpiU3hUbVVPQzZUSjFyTTJ0bnhucVlxNTJuVHZNVERsQ1lIZVNOaGZkdWtYMzVOZ0s1Ri1WaTlrZU5WUWNKSjVNWnFDRGZmY1Z4cDJGZ3d0eXlyQnFqdmttYW1SQzhMZTU2VjlsbS1FaU5pVzNnQ3ltdUF1RDd4ejJVTkw0YUFRbWd5Q1VtMUx6MFdhLS1HbEJyOGZSNy0xWmhoUVVwWWPSAbABQVVfeXFMTW9jNmQ3WTFGX29nOVlwa3BUWGYxMGxBcW9GLVAxSTJUSC1zVlBrVjBVNnNZWGFTekd0RWtlUlZ5bWdpTzF1MEd3endvN2VTRnQ3Y3ZtaXI5bktCZjQwOXBtSzMyZWdHMlNnQ2ZnOHNielJ5MU9qQlV2VzhxY09hR09zZVBNbjlULVBDaVZwVlhmQ3lYdHpuT3lJNDdCWnpOLTdTbVNlZHZlbXBNQ1lYd0E?oc=5",
-      "summary": "Meta faces massive EU fine over Facebook, Instagram scam ads BleepingComputer",
-      "date": "2026-12-04T09:44:22Z",
-      "tags": [
-        "Scams"
-      ]
-    },
-    {
       "source": "iTnews",
       "title": "Woolworths' group customer database breached",
       "link": "https://www.itnews.com.au/news/woolworths-group-customer-database-breached-630876?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
@@ -587,25 +426,13 @@
       ],
       "coverage": [
         {
-          "source": "Google News — Bleeping Computer AU",
-          "title": "Woolworths discloses data breach affecting up to 14 million Australians - BleepingComputer",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0N3eDhDNlNSR29WQUUzcTdJU2lHekxjNjIxdnJPMjZLOUo0bWRuQ1RRb1dzUW02cFp4aHRITTFvLUtnQ0g5c2ZhSzdfQ3d1YXpxZnFBd1dzOXMxcXUzSXl4WHJQTGkwWEMyUkdjT2h1b01LMnY1VGhfWVBqUHd4V2hZODhHTTh0dlFaWi1WTkUwRVpnWjBYX2F6NHlORlhnSk1KS25Kbi00VlNMa0I2QV84NNIBuAFBVV95cUxQU1U2Qjl5cVR6bnM3UjZoMGFRS3ZrcldXa3daX2hKTmFWWTVNVjlwUGZGV016T1hxeGMyd3paM1BGR0JoNGVoZ1FEWW16Ujc1V1JvSV9JUDRvTW91U2ViNGpwamthaW5KczlBV0hfaHFBcFhTYVlYTUNMcjI3VXBxVWtBdzFKLXNKVTRPbGFDUjJMeFZPREI5Q2ZIWDhBT05rZ1NwaVhVR1BSMGtPNmVjX0xqVmJqSDVz?oc=5",
-          "date": "2026-12-04T08:38:40Z"
-        },
-        {
-          "source": "Google News — The Register AU",
-          "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised - The Register",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1lESmVweDI3bzBtVzBsODNReHpLWmJIX0VVVFQtQXJhT3Fmb0ZTeWxnUUMxd2FHSEtmaEgxMm9oTEZCZVZBUXJYRjMxVS0xQmpXdk9jUHpaTXJONDZsQWs5QjBSZ3NCVHBzalFmejhTYUN5c2pDYWNscUpZU0RLd3pfME9fY0MzeEZLaGxhN0hLbTN0a1VWWXBfRERZXzNKTkFYNzVWT3NoZ3Z4R0Z5OUh0c1RkZkJNRmtteFpYT096bWY4blVGOEhvUTg?oc=5",
-          "date": "2026-12-04T07:03:00Z"
-        },
-        {
           "source": "Google News — Guardian AU Cyber",
           "title": "Woolworths hack: cyber criminal attack compromises personal details of up to 14 million Australians - The Guardian",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc29BNFV4S1N0S3ltb0M3aDB2akxWYm9JOXFEM3hUWndKTVBEdDhfdmxvUnpDS1ZhcFJFNEVMZmtsWG1mMGc3b0wtYWNxUUM1cmxITG1tZWZSTmY2QWNTWllVbkZGWXZfWTNIVVU0cUV3MnVOY2dTSVNWa2dlenh4TFBnOXBGOFlwbFVicFFhRDB1VkZqLU1rUnlEYjFfdlBZZFgwc3p2TTdqelhPN05RLVliaEEyeC1ScnVpa3pfVFc5X2pIMHBoYzZJSjBycVpmdWhJRUtR?oc=5",
           "date": "2026-12-04T05:27:00Z"
         }
       ],
-      "latest": "2026-12-04T08:38:40Z"
+      "latest": "2026-12-04T06:16:00Z"
     },
     {
       "source": "Australian Cyber Security Magazine",
@@ -649,17 +476,6 @@
       ]
     },
     {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "American Bar Association battles AI-powered cyberattack - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVnZxaDV0MUpzSXZIMVpkdlJiZG5ObjdfYzRxLWpnSDNqcldCdERvZTEydjdKUnpFTklTVll0UGhtV0c3ZFN3LUZLMmlHWnVYMHRSaVk0Nk9PbUN5TF8wbUlncFJ6Skh2d1gyVUczNkZtY2JEbHowOWpXMTJsZjNxZkE1RmtuZmpWMXlMenFiRjhrVG53M3pGZWpIOUt0NGVzNGlTSGN3?oc=5",
-      "summary": "American Bar Association battles AI-powered cyberattack BleepingComputer",
-      "date": "2026-12-03T21:39:06Z",
-      "tags": [
-        "Cyber",
-        "AI & Tools"
-      ]
-    },
-    {
       "source": "Dark Reading",
       "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
       "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
@@ -690,17 +506,6 @@
       ]
     },
     {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZW1CYWtEQzU4VXl5THkwVDU0d1I0U1pqNEhaTzVKTWpwRGUzSVJSbHlSUFhwRXJqT2tFb2N6YlNzYVpnVEhKVnlMNWs2Q2ZXN0xPdXFDSmFWWUFhWjMwb2ZTU3psNW42eTRBWmdVWmotUU1DNndDeC03SkZBdXNodnhUOVRkMGt1ZFNsdFpvbElIRDdyRzJvT2Y3RzF6amU2U05LU2RDRnlBXzAtdlJxa21NczF6MFNnRjI0?oc=5",
-      "summary": "Device-code phishing campaign plants rogue devices in 305 Entra tenants BleepingComputer",
-      "date": "2026-12-03T14:14:17Z",
-      "tags": [
-        "Cyber",
-        "Scams"
-      ]
-    },
-    {
       "source": "Dark Reading",
       "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
@@ -709,16 +514,6 @@
       "tags": [
         "Cyber",
         "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzRjSWNOczZKc0tfakphUzVoVk1objJ2OEJTX2N0dkUyZk9QcjN0NDBud1RuWHlMWFFta0VpR2VWcmZBWjJGdkItdklSa21wTzhzTUphdDF2bWp3MU8xM0J1aWd4SkVFNFBlN2hrUWwzNWxIRmlFTnpwRmNLdTRPNWt6U2p1RmtXYmVfSUJqX0NjY0F5bERqUUlvX3lxQ3ZMeTNCOTdWdG5ra28xaXJCR2ZJMFAtQdIBuwFBVV95cUxNNjJYaTBWeVZ6bzRIMGdaMnBhQXlycUdnY1BuYUFXS1picEpKX3RPWEtQbkVFVEhQX3p4akk3dW1temM4WHVJYXVXMXU2U3h6Y0ZtM2ZIcVp3MW9VWUxrWGhXclJvcHJFeGtaSThpLVhnbUJYT25BOFFIUjg5RHdtX1lfeERhNEVjUTZBSDdOTWdoc3R5ZXpjNjgzRWJ4bGlDWFhpVnhycHpOeG5hc0F4NklSVDFXbk5fZ25F?oc=5",
-      "summary": "Osaic Wealth data breach impacts personal info of 3.3 million people BleepingComputer",
-      "date": "2026-12-02T22:32:39Z",
-      "tags": [
-        "Cyber"
       ]
     },
     {
@@ -737,16 +532,6 @@
       "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
       "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
       "date": "2026-12-02T20:53:15Z",
-      "tags": [
-        "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — The Register AU",
-      "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms - The Register",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOTdHeTg5bFNCS1dudDE4Ri0wM2lLX001UXhCMkQ2LXNmX0tsRmRjSTZFblZJMmNkc0FNQ0NBMUpjTFlHZWVId1hnVlcyREFocENoQUE1bnBTdmU2OU1sWVFTdzh3S0dtNEc0RXBSczFOM3p0WkFwVHR1V2RvUkdFNjVFM19EMEl5RGtQQTBRMXVHcjdhaXVtWmhndGdOSHVBMThDQzNQdHdCWVNjanlkYWNabTNxR3BBVWQtbElGemQzZHhwLU56Rks4VHV1Y0hlTFo4Z05XQ3phX0luZE9NMi0tWDU?oc=5",
-      "summary": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms The Register",
-      "date": "2026-12-02T20:23:33Z",
       "tags": [
         "AI & Tools"
       ]
@@ -845,31 +630,10 @@
     },
     {
       "source": "Google News — Guardian AU Cyber",
-      "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWVhMjg3bVhfUkRuTVVJNUJKSFR0bVNxaVRzUmNhWWFRMkJIcWV5Q3RvVG95TzlsZGhmZDBpOHdKVjd3d01QRHFoNmNqc3VieVc1d09vYmhLbnVvV0JGNi1rVDVwTjJ0ZWthNXYzamxEYWVUUzlJU1RjSm9QLThrSXRRcndDZ29PbTZrb0ZjUDQtMHZtZlpRSE9WQl9nd2tLNWhRUkNZWWZmYkJPd18wTWR3?oc=5",
-      "summary": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says The Guardian",
-      "date": "2026-12-01T20:07:00Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — The Register AU",
-      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems - The Register",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQW1TV3cxWjZUczB0eWJnUFBoVzFNY3hIT3ptOWlmWk1aVzNzZUVVNU5UZVBKQmJ4YjVTaXYxWmYxM25MWEJuRUVTd3lFSGtOQlRlNFFWWkh4c0dNZlNoWkVXaENDVVF4WDljb1h5SWVNOGVULVNvRGhSYUhHUWx0TlEwbnhzZ3FSblBoVEdKMzhlRGREWnZHOHYtcGhJTEtObGEwWlc3aHl5cWR3bjk1enBCZWUtXzlwUk5Mb2xTUXNNdWs3M2s3RnctejVZaVM5WGZINQ?oc=5",
-      "summary": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems The Register",
-      "date": "2026-12-01T19:15:38Z",
-      "tags": [
-        "Cyber",
-        "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — Guardian AU Cyber",
       "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYy1yQXNvcXZ5ZV80Ul9LOFlLempfSVY2TVYtQUM5cWdkWU13WWJwRE5UVVBqb0l4aU1Dck5zSWNpXzkyaEpfbHRTWWhsWFVhQTktOE5Pa1JOYmdHZXVSRjdob2ZPZ0JKU0FqaFFzUFFCam45QTF5RTR6aE81enJUOVZZMVhRR0NTTk5kUmNWU0hJNUtmNUxCRV9seEx4QUZTcUJWMjZmNU9WZW1qZVFhVE5SeEVSdDNvT1oxNG1YV3c?oc=5",
       "summary": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours The Guardian",
-      "date": "2026-12-01T18:07:00Z",
+      "date": "2026-12-01T08:00:00Z",
       "tags": [
         "AI & Tools"
       ]
@@ -969,16 +733,6 @@
       "date": "2026-11-30T08:00:00Z",
       "tags": [
         "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Turnitin confirms student data exposed in education platform breach - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekpTT2dwNXlESExkLXJqZnJXZVM4QUhBOGNrZV9Nal9LbE5sbHJXOEJnN2ZjNlJlMGZWUEV0am90U3VpZS0tSDkzOWdQYlFoNmxieG05elUtaWJSa1hLd1p0QUp5WExkM0dCUlNoWEo4Yl9UclEybEpVWm1CODZiaDBvLVllQzcteDV0Zk1wbkJqRTFLNU41dUNGbkpBWW1mLU1pR0hCU1VTaW1hRkxRZDZPd3lzUQ?oc=5",
-      "summary": "Turnitin confirms student data exposed in education platform breach BleepingComputer",
-      "date": "2026-11-30T08:00:00Z",
-      "tags": [
-        "Cyber"
       ]
     },
     {
