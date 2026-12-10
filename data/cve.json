@@ -1,7 +1,61 @@
 {
-  "last_updated": "2026-12-09T11:02:22Z",
+  "last_updated": "2026-12-10T09:27:40Z",
   "count": 10,
   "items": [
+    {
+      "id": "CVE-2026-23871",
+      "name": "Meta Platforms WhatsApp",
+      "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an…",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+    },
+    {
+      "id": "CVE-2026-52910",
+      "name": "Linux Kernel",
+      "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can…",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+    },
+    {
+      "id": "CVE-2026-142748",
+      "name": "Microsoft .NET Framework",
+      "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted…",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+      "id": "CVE-2026-145717",
+      "name": "F5 BIG-IP APM",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI)…",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+    },
+    {
+      "id": "CVE-2026-144435",
+      "name": "F5 AI Guardrails and Red Team",
+      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an…",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+    },
+    {
+      "id": "CVE-2026-131530",
+      "name": "Cisco Secure Email Gateway",
+      "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing…",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+    },
     {
       "id": "CVE-2026-145693",
       "name": "Microsoft Exchange Server",
@@ -37,60 +91,6 @@
       "due_date": "2026-12-07",
       "ransomware": "Unknown",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
-    },
-    {
-      "id": "CVE-2026-87887",
-      "name": "Acronis Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "date_added": "2026-12-03",
-      "due_date": "2026-12-17",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
-    },
-    {
-      "id": "CVE-2026-125160",
-      "name": "TYPO3 TYPO3 CMS",
-      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the…",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-14",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
-    },
-    {
-      "id": "CVE-2026-61500",
-      "name": "Rejetto HTTP File Server (HFS)",
-      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie…",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-03",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-      "id": "CVE-2026-120705",
-      "name": "OSGeo GeoServer",
-      "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch…",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-    },
-    {
-      "id": "CVE-2026-129243",
-      "name": "OSGeo GeoServer",
-      "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks…",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-      "id": "CVE-2026-136716",
-      "name": "Drupal Core",
-      "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the…",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     }
   ]
 }
