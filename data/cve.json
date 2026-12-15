@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-15T15:23:30Z",
+  "last_updated": "2026-12-15T19:24:47Z",
   "count": 10,
   "items": [
+    {
+      "id": "CVE-2026-142119",
+      "name": "ONLYOFFICE Workspace",
+      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of…",
+      "date_added": "2026-12-15",
+      "due_date": "2026-12-18",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+    },
+    {
+      "id": "CVE-2026-123903",
+      "name": "Broadcom VMware vCenter Server",
+      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service…",
+      "date_added": "2026-12-15",
+      "due_date": "2026-12-18",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    },
     {
       "id": "CVE-2026-140097",
       "name": "Vite Vite",
@@ -73,24 +91,6 @@
       "due_date": "2026-12-12",
       "ransomware": "Known",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-    },
-    {
-      "id": "CVE-2026-145717",
-      "name": "F5 BIG-IP APM",
-      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI)…",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-12",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
-    },
-    {
-      "id": "CVE-2026-144435",
-      "name": "F5 AI Guardrails and Red Team",
-      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an…",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-23",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
     }
   ]
 }
