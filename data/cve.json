@@ -1,96 +1,96 @@
 {
-  "last_updated": "2026-12-16T11:40:48Z",
+  "last_updated": "2026-12-17T01:46:39Z",
   "count": 10,
   "items": [
     {
-      "id": "CVE-2026-142119",
-      "name": "ONLYOFFICE Workspace",
-      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of…",
-      "date_added": "2026-12-15",
-      "due_date": "2026-12-18",
+      "id": "CVE-2022-32793",
+      "name": "Apple Multiple Products",
+      "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
     {
-      "id": "CVE-2026-123903",
-      "name": "Broadcom VMware vCenter Server",
-      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service…",
-      "date_added": "2026-12-15",
-      "due_date": "2026-12-18",
+      "id": "CVE-2022-26771",
+      "name": "Apple Multiple Products",
+      "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     },
     {
-      "id": "CVE-2026-140097",
-      "name": "Vite Vite",
-      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can…",
-      "date_added": "2026-12-11",
-      "due_date": "2026-12-14",
+      "id": "CVE-2024-3157",
+      "name": "Google Chromium",
+      "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     },
     {
-      "id": "CVE-2026-136858",
-      "name": "JetBrains TeamCity",
-      "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and…",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-13",
+      "id": "CVE-2026-120017",
+      "name": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     },
     {
-      "id": "CVE-2026-147577",
-      "name": "Fortinet FortiAnalyzer and FortiManager",
-      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted…",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-13",
+      "id": "CVE-2025-29927",
+      "name": "Vercel Next.js",
+      "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     },
     {
-      "id": "CVE-2026-0342",
-      "name": "Palo Alto Networks PAN-OS",
-      "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or…",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-24",
+      "id": "CVE-2026-86934",
+      "name": "Claris FileMaker Server",
+      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
     },
     {
-      "id": "CVE-2026-105519",
-      "name": "Microsoft Windows",
-      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network…",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-13",
+      "id": "CVE-2026-58072",
+      "name": "Veeam Service Provider Console",
+      "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
     },
     {
-      "id": "CVE-2026-23871",
-      "name": "Meta Platforms WhatsApp",
-      "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an…",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-23",
+      "id": "CVE-2026-58073",
+      "name": "Veeam Service Provider Console",
+      "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
     },
     {
-      "id": "CVE-2026-52910",
-      "name": "Linux Kernel",
-      "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can…",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-12",
+      "id": "CVE-2026-41225",
+      "name": "F5 BIG-IP",
+      "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
       "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
     },
     {
-      "id": "CVE-2026-142748",
-      "name": "Microsoft .NET Framework",
-      "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted…",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-12",
-      "ransomware": "Known",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+      "id": "CVE-2025-54249",
+      "name": "Adobe Experience Manager",
+      "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain…",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
     }
   ]
 }
