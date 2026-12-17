@@ -4,6 +4,17 @@ Decisions and changes, most recent first. The git log tells you *what* changed. 
 
 ---
 
+## November 2026 — Live doors
+
+**Changed**
+- Stay safe and Learn are now grids of boxes that each do something on the spot, instead of four doors with a line of text:
+  - Stay safe: the I've been scammed steps and phone numbers, the password crack-time checker, your Essential Eight progress, and what never to paste into AI. Steps and controls you've ticked on their own pages show as ticked here
+  - Learn: the word of the day, a one-question quiz, the tip of the day, the number one risk on each OWASP list, and practise picks filtered by who you are
+- Beside a side rail, the main column now fills the width, so there's no empty band between them at 1440p and up. Running text still stops at a readable length
+- Short pages keep the footer at the bottom of the screen
+
+---
+
 ## November 2026 — Using AI safely and Sources, restyled
 
 **Changed**

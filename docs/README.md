@@ -24,8 +24,8 @@ PseudoSec is a cyber security dashboard built for Australians — whether you're
 | **OWASP Top 10s** (`owasp.html`) | The top risks for websites, APIs and AI apps. |
 | **Exploited** (`exploited.html`) | The newest flaws attackers are using, from CISA's Known Exploited Vulnerabilities list, grouped by the day they were added, with a summary of what to do. |
 | **Play** (`play.html`) | Spot the scam: one message a day. Tap the parts that look suspicious, decide if it's a scam, and see which giveaways you found. Streak and rank are kept in your browser. |
-| **Stay safe** (`safe.html`) | Four doors: I've been scammed, Check a breach, Essential Eight, Using AI safely. |
-| **Learn** (`learn.html`) | Three doors (Glossary, OWASP, Practise), the word of the day and the tip of the day. |
+| **Stay safe** (`safe.html`) | Boxes that work on the spot: the scam steps and numbers, the crack-time checker, Essential Eight progress, what not to paste into AI. Each links to its full page. |
+| **Learn** (`learn.html`) | The word of the day, a one-question quiz, the tip of the day, the top OWASP risks and practise picks. |
 | **Practise** (`practise.html`) | Courses, free tools, safe places to practise, and Australian organisations, filtered by who it's for. |
 | **Using AI safely** (`ai-guide.html`) | What not to share with AI tools, how to write your own prompt, and 47 prompts that work in any AI chat tool |
 | **Sources and methods** (`sources.html`) | Where the data comes from, how stories are grouped and labelled, and what the site can't do (footer link) |
@@ -76,7 +76,8 @@ pseudosec/
 ├── sources.html            # Sources & methodology
 ├── definitions.html        # Redirect stub -> glossary.html
 ├── shared.css/js           # Design system, theme, nav, esc()/safeUrl(), Sydney-time dates, daily rotations
-├── learn.js                # Word and tip of the day
+├── learn.js                # Word and tip of the day, quiz, practise picks
+├── hubs.css/js             # Stay safe and Learn boxes; ticks from the guide pages
 ├── owasp.css               # OWASP page styles
 ├── guide.css               # Plain-English guide pages (help, breach, Essential Eight)
 ├── guide.js                # Tick-off steps and progress rail (help, Essential Eight)
