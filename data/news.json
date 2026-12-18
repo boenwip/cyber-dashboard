@@ -1,59 +1,128 @@
 {
-  "last_updated": "2026-12-17T12:50:38Z",
-  "count": 150,
+  "last_updated": "2026-12-18T00:27:29Z",
+  "count": 138,
   "items": [
+    {
+      "source": "Security Brief Australia",
+      "title": "GitLab 19.7 adds AI review, secret scanning & caps",
+      "link": "https://securitybrief.com.au/story/gitlab-19-7-adds-ai-review-secret-scanning-caps",
+      "summary": "New controls and security checks are meant to help teams using coding agents avoid hidden risks as GitLab 19.7 expands oversight across development workflows.",
+      "date": "2026-12-18T00:03:00Z",
+      "tags": [
+        "AI & Tools"
+      ]
+    },
+    {
+      "source": "Security Brief Australia",
+      "title": "11:11 Systems predictions: AI accountability, tech stacks, recovery testing",
+      "link": "https://securitybrief.com.au/story/11-11-systems-predictions-ai-accountability-tech-stacks-recovery-testing",
+      "summary": "Businesses in 2027 will be pushed to harden cyber defences and test recovery plans as AI agents and hybrid IT raise downtime risks.",
+      "date": "2026-12-17T23:08:00Z",
+      "tags": [
+        "AI & Tools"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "date": "2026-12-17T22:35:32Z",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "source": "Security Brief Australia",
+      "title": "Fortinet launches FortiAgent to unite network & security",
+      "link": "https://securitybrief.com.au/story/fortinet-launches-fortiagent-to-unite-network-security",
+      "summary": "The AI workspace could cut the time teams spend chasing outages and suspicious activity by combining evidence, diagnosis and approved fixes in one place.",
+      "date": "2026-12-17T22:33:00Z",
+      "tags": [
+        "AI & Tools"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "date": "2026-12-17T21:30:07Z",
+      "tags": [
+        "Cyber",
+        "AI & Tools"
+      ]
+    },
+    {
+      "source": "iTnews",
+      "title": "Canadian researchers find Israeli-made hacking tool capable of spying on WeChat users",
+      "link": "https://www.itnews.com.au/news/canadian-researchers-find-israeli-made-hacking-tool-capable-of-spying-onwechat-users-631192?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "Inadvertently-exposed infrastructure provides clues.",
+      "date": "2026-12-17T20:54:00Z",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "source": "Security Brief Australia",
+      "title": "Miggo launches AI attack tool to test app defences",
+      "link": "https://securitybrief.com.au/story/miggo-launches-ai-attack-tool-to-test-app-defences",
+      "summary": "Security teams can now test whether autonomous attackers could breach their apps, as Miggo's A2S2 aims to confirm and fix weaknesses in under an hour.",
+      "date": "2026-12-17T19:44:09Z",
+      "tags": [
+        "Cyber",
+        "AI & Tools"
+      ]
+    },
+    {
+      "source": "Security Brief Australia",
+      "title": "EnterpriseDB unveils agent governance for Postgres AI",
+      "link": "https://securitybrief.com.au/story/enterprisedb-unveils-agent-governance-for-postgres-ai",
+      "summary": "Businesses scrutinising autonomous software agents can now enforce and audit permissions inside Postgres, with EnterpriseDB claiming 100% governance accuracy.",
+      "date": "2026-12-17T19:36:00Z",
+      "tags": [
+        "AI & Tools",
+        "Compliance"
+      ]
+    },
+    {
+      "source": "Google News — Guardian AU Cyber",
+      "title": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data? - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeEV3VmsxSHNlRUhMWE9xc3NreGpTamVUV0pNTlVTVlVvWGlKRTVVSFhfUVIyZUdvX09fZUdUSzUtXzNyUzh6dXNPMm1xSkdHSjhsWFBZeDZpcXFWSlZxdWNERDVMcXZiOHg5YXpDZU5KTUp4ZTM5Q0xCcmZKZEtFZmo2X2o2NXZaWHRaNlpTT1RCNENNdGpfWkJuLThOeVJRZGlHS0N1M1RtaWVKaFE0RXBDc2hwVi02NFNmNHc5QmQyalJiaWp6cnVJUkE2enVyNWxEUVl1WnpQNy0wYzRlbnBlOA?oc=5",
+      "summary": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data? The Guardian",
+      "date": "2026-12-17T15:42:00Z",
+      "tags": [
+        "Cyber"
+      ]
+    },
     {
       "source": "ACSC (via Google News)",
       "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVIRWlFNVQxd1ZjMHc1UDBxbmRLNFZnZm5zc2R3TEc3emxxdHJuaElKWlJfc196YU5Nd0hGUTdlVzBuU0ZJeTcwOExkS252cUpvYXBOem1FQTdCanBfMlM0VUhrSGZtVTNHSnZVTnpZQ3hEUC1sWTR1WHJGRmpBbEhBQnN3bkJiUl9PWTNfWEdNQzNaQjZZ?oc=5",
       "summary": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD Cyber.gov.au",
-      "date": "2026-12-17T09:53:10Z",
+      "date": "2026-12-17T12:00:00Z",
       "tags": [
         "Cyber"
       ],
-      "official": true
+      "official": true,
+      "coverage": [
+        {
+          "source": "Australian Cyber Security Magazine",
+          "title": "Critical Cisco firewall vulnerability under active exploitation",
+          "link": "https://australiancybersecuritymagazine.com.au/critical-cisco-firewall-vulnerability-under-active-exploitation/?utm_source=rss&utm_medium=rss&utm_campaign=critical-cisco-firewall-vulnerability-under-active-exploitation&utm_source=rss&utm_medium=rss&utm_campaign=critical-cisco-firewall-vulnerability-under-active-exploitation",
+          "date": "2026-12-16T23:40:43Z"
+        }
+      ],
+      "latest": "2026-12-17T12:00:00Z"
     },
     {
-      "source": "Security Brief Australia",
-      "title": "Reco adds OpenShell integration to curb rogue AI agents",
-      "link": "https://securitybrief.com.au/story/reco-adds-openshell-integration-to-curb-rogue-ai-agents",
-      "summary": "The tool aims to stop agents making unauthorised changes or disclosures in enterprise apps by checking each request against user rights and policy.",
-      "date": "2026-12-17T09:15:00Z",
+      "source": "Google News — The Register AU",
+      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in - The Register",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEkxTDhMM2xxeWtSYS1qUWJDWWNjbng1OUJjTDRuekQzQ3I4eEg4REZpZWZYSmEtaUcwQ0NySW1icm1SQnRPc1JnVHNjNVdBWWhMWDZvRzNabkw5RGRBaWZpTzh3bWZkV0V2eU5UYjNyeU5hOERJZ0VTUWNMQnF0UWM4RnhEZ3I2VVBpRFFVdElnLWxkTWlPbmhIangxdHpoRVJSNmZ1bjlHNG1EWHJuTlp0NWpTb0lY?oc=5",
+      "summary": "Hackers net Liverpool FC fans' personal data in Yotpo break-in The Register",
+      "date": "2026-12-17T11:43:00Z",
       "tags": [
-        "AI & Tools"
-      ]
-    },
-    {
-      "source": "Security Brief Australia",
-      "title": "Microsoft sign-in links used in phishing via support cases",
-      "link": "https://securitybrief.com.au/story/microsoft-sign-in-links-used-in-phishing-via-support-cases",
-      "summary": "Phishing lures can survive in support queues for days, exposing multiple staff to the same Microsoft redirect chain across shared work tools.",
-      "date": "2026-12-17T09:15:00Z",
-      "tags": [
-        "Cyber",
-        "Scams"
-      ]
-    },
-    {
-      "source": "Security Brief Australia",
-      "title": "Checkmarx adds Anthropic Claude Mythos to Fusion SAST",
-      "link": "https://securitybrief.com.au/story/checkmarx-adds-anthropic-claude-mythos-to-fusion-sast",
-      "summary": "The update is aimed at helping security teams spot more vulnerabilities in software as AI-generated code swells and false positives remain a concern.",
-      "date": "2026-12-17T08:15:00Z",
-      "tags": [
-        "Cyber",
-        "AI & Tools"
-      ]
-    },
-    {
-      "source": "Security Brief Australia",
-      "title": "Red Hat AI 3.6 adds controls for autonomous agents",
-      "link": "https://securitybrief.com.au/story/red-hat-ai-3-6-adds-controls-for-autonomous-agents",
-      "summary": "Large organisations can now isolate autonomous agents and govern tool access more tightly as Red Hat AI 3.6 targets security and compliance risks.",
-      "date": "2026-12-17T08:00:00Z",
-      "tags": [
-        "AI & Tools",
-        "Compliance"
+        "Cyber"
       ]
     },
     {
@@ -61,7 +130,7 @@
       "title": "Assisted living facility fined after food, hygiene and license breaches - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX2wxd3hzSXZoSlVYa0FWbnNjR21CMUxQakpsV2Q2ck8tWFhHMTZ5LWpzc0s0YTNsNjRqYW1QSy16eEctNFNab0FLTWFCYnJmTkYwVFVMSzhKUkZHVWEzeWwyMjAxZ1dmbmg1SU1GcjhibE5qazlkc0tsQ3VxUDRDUnU1RnA0SlZBeU1RQ0F0dExjRnNteVhXd05sVHhDVkN6?oc=5",
       "summary": "Assisted living facility fined after food, hygiene and license breaches ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-17T07:54:51Z",
+      "date": "2026-12-17T07:57:40Z",
       "tags": [
         "Cyber",
         "Compliance"
@@ -78,31 +147,11 @@
       ]
     },
     {
-      "source": "Google News — ABC Tech",
-      "title": "Chinese state-owned grain company fined for illegal Australian wheat trading - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWtGYkl6Y0UzRGhPeWh6bGVrN2NqMVBIOXhQcVViYWRuc19vaDFabzU0S01YVTZ2aktmWDV5SXgza0VTRGdMTkVVX1N4SFFZcEhLeU1KOGZ4QVJscXlQdTVIWGt0WXZLdFQxcE5OYnpNTTVGRUs5ZmRSLXNteXlYc1A0U2JxRTlRNVVmM0diRTdERWZ0WlRhQXRxQlpkSTM5NXFTUnFpaXFQWTZiOG0xZVVNQQ?oc=5",
-      "summary": "Chinese state-owned grain company fined for illegal Australian wheat trading ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-17T05:37:58Z",
-      "tags": [
-        "Compliance"
-      ]
-    },
-    {
       "source": "Australian Cyber Security Magazine",
       "title": "nib hit by cyber breach as Burke warns of accelerating attacks",
       "link": "https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks&utm_source=rss&utm_medium=rss&utm_campaign=nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks",
       "summary": "Australian health insurer nib has confirmed a cybersecurity breach involving personal information belonging to customers of its former international travel insurance business, World Nomads, as the Federal Government warns of [...]",
       "date": "2026-12-17T04:45:10Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — ABC Tech",
-      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
-      "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-17T04:25:54Z",
       "tags": [
         "Cyber"
       ]
@@ -125,28 +174,6 @@
       "date": "2026-12-17T04:01:15Z",
       "tags": [
         "Scams"
-      ]
-    },
-    {
-      "source": "Security Brief Australia",
-      "title": "In 2027, Small Businesses Will Pay For Breaches That Weren't Theirs",
-      "link": "https://securitybrief.com.au/story/in-2027-small-businesses-will-pay-for-breaches-that-weren-t-theirs",
-      "summary": "Australian small businesses may face supplier scams and outage losses in 2027, with cyber policies often missing cover for either.",
-      "date": "2026-12-17T03:44:00Z",
-      "tags": [
-        "Cyber",
-        "Scams"
-      ]
-    },
-    {
-      "source": "Security Brief Australia",
-      "title": "Crown urges Asia-Pacific firms to put data governance first",
-      "link": "https://securitybrief.com.au/story/crown-urges-asia-pacific-firms-to-put-data-governance-first",
-      "summary": "Weak oversight of enterprise data is leaving many Asia-Pacific companies unable to trust or explain AI-driven decisions, Crown says.",
-      "date": "2026-12-17T02:30:00Z",
-      "tags": [
-        "AI & Tools",
-        "Compliance"
       ]
     },
     {
@@ -201,26 +228,6 @@
       ]
     },
     {
-      "source": "Australian Cyber Security Magazine",
-      "title": "Critical Cisco firewall vulnerability under active exploitation",
-      "link": "https://australiancybersecuritymagazine.com.au/critical-cisco-firewall-vulnerability-under-active-exploitation/?utm_source=rss&utm_medium=rss&utm_campaign=critical-cisco-firewall-vulnerability-under-active-exploitation&utm_source=rss&utm_medium=rss&utm_campaign=critical-cisco-firewall-vulnerability-under-active-exploitation",
-      "summary": "Rapid7 has published an emergent threat response to a critical remote code execution vulnerability (CVE-2026-131524) affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software. [...]",
-      "date": "2026-12-16T23:40:43Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — ABC Tech",
-      "title": "Australians urged to only 'buy what you need' amid rise in cyber attacks - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU1c2MlR2cE9pVGtDOXJITmc5eDFZaGZfdzYzeEM4cHJRd3ZJakp4a2o0d2g1R05HblJaMl9MMjVXaHpkUEk4R3RLZEQzQ0pSVl9OUlppcnJMbnVncGtnT1J0R3dHUUtvMWVMTWpVVXR6OGJsaXJZYTJnaHA4TGFrQVlHLUVleHNRemFHYk1JM25Ja3ZiOEhPUF81aEFnT2l1ekxiMFhEVUE?oc=5",
-      "summary": "Australians urged to only 'buy what you need' amid rise in cyber attacks ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-16T23:18:15Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
       "source": "Dark Reading",
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
       "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
@@ -229,16 +236,6 @@
       "tags": [
         "Cyber",
         "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — ABC Tech",
-      "title": "Inside the briefing given to Woolworths staff after cyber attack - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWg5NkMzRGJJX2Zfa1Q4Q01mWGJ4TUh6OV94ZjQwb3hzTWFCYlZHb0x4WmZFSjVQRkFPSDF6OFJJelkwUVNnUGVJTlRheDY2dnBSSGhINU4wcXEtR2g2U1BkdDlLTS1GZm9VTV83NS1YWC1BUlVjQmdEclJ6bjJzalhiZEZxWjNqR1BaRWt5RlNReXFHdlNPbC1JWDFPbWQ5?oc=5",
-      "summary": "Inside the briefing given to Woolworths staff after cyber attack ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-16T20:50:38Z",
-      "tags": [
-        "Cyber"
       ]
     },
     {
@@ -314,16 +311,6 @@
       ]
     },
     {
-      "source": "Google News — ABC Tech",
-      "title": "Woolworths delays online shopping restart until 2027 after cyber attacks - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzVhZS11aWdCc2R4ZXZyUEJsbDgtd0c4Ry05cmxzdVNuNU5WSVlwalBIRVBtRllHRDJVejFPSmVzX1BzUEpFVTRYc3hxY0RSV3FERWpQd0FsRnpuUzd4QzNoTFZGeWNOd0JBRlZ3bDdrZkl1Tmhhdmt3bUprbTNMR2F1eU1uMnpPV0Q2d0FmVVZUZG92M0lKdEJPLXIzZUk0cG1R?oc=5",
-      "summary": "Woolworths delays online shopping restart until 2027 after cyber attacks ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-16T06:35:13Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
       "source": "Google News — Guardian AU Cyber",
       "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWxOeGIyMU5GQlNXOWNwb1dnWVM2Yk1nd2xVdThSWFZwWEJuSVVFY2YxTnh1azA5bzczSWpUemlnWjhuRkFwcy1uMzBFWEtLNk90UUVObmZhNF9tVXdwZmsweGlGRGpoakU2RzFJTXYwYUFPb2o0LVlMNUtOYlJieUJBYzhmNUJQSTNqbFJFS1BubmZZQWNIcFBkd3I4WFljbUZFTA?oc=5",
@@ -377,14 +364,24 @@
       ]
     },
     {
-      "source": "Australian Cyber Security Magazine",
-      "title": "NSW Police takes online services offline following suspected third-party data breach",
-      "link": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/?utm_source=rss&utm_medium=rss&utm_campaign=nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach&utm_source=rss&utm_medium=rss&utm_campaign=nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach",
-      "summary": "The NSW Police Force has temporarily suspended a range of public-facing digital services following the discovery of a suspected data breach involving a third-party technology provider. In a statement issued [...]",
-      "date": "2026-12-16T02:04:07Z",
+      "source": "Google News — ABC Tech",
+      "title": "Legal Aid NSW, NSW Police website latest victims of cyber attacks - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3N1Zy1zNTlQaUdQX2tOLTloME55X0ZoOV9BLUFBaklMYVNtdE9QWDZrZVVvY1hrWXlqaGFjanB4TjNUR1FxNm9kcVNhZ3ppSWcyMUtJVk9WaUVSaF9qaGtLc2J4YzVzTGdLaUhrWFd5ZFRwMk44ZEtfR0loMWxDTnVucGRqYVFtU1Q3SWVMWFhrS3RNM0c4OXB6NVZNMklla1hkMFVXTzdOcmJBNU9SZg?oc=5",
+      "summary": "Legal Aid NSW, NSW Police website latest victims of cyber attacks ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "2026-12-15T05:01:35Z",
       "tags": [
-        "Cyber"
-      ]
+        "Cyber",
+        "AI & Tools"
+      ],
+      "coverage": [
+        {
+          "source": "Australian Cyber Security Magazine",
+          "title": "NSW Police takes online services offline following suspected third-party data breach",
+          "link": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/?utm_source=rss&utm_medium=rss&utm_campaign=nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach&utm_source=rss&utm_medium=rss&utm_campaign=nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach",
+          "date": "2026-12-16T02:04:07Z"
+        }
+      ],
+      "latest": "2026-12-16T02:04:07Z"
     },
     {
       "source": "iTnews",
@@ -424,16 +421,6 @@
       "date": "2026-12-16T00:08:53Z",
       "tags": [
         "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — Guardian AU Cyber",
-      "title": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data? - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeEV3VmsxSHNlRUhMWE9xc3NreGpTamVUV0pNTlVTVlVvWGlKRTVVSFhfUVIyZUdvX09fZUdUSzUtXzNyUzh6dXNPMm1xSkdHSjhsWFBZeDZpcXFWSlZxdWNERDVMcXZiOHg5YXpDZU5KTUp4ZTM5Q0xCcmZKZEtFZmo2X2o2NXZaWHRaNlpTT1RCNENNdGpfWkJuLThOeVJRZGlHS0N1M1RtaWVKaFE0RXBDc2hwVi02NFNmNHc5QmQyalJiaWp6cnVJUkE2enVyNWxEUVl1WnpQNy0wYzRlbnBlOA?oc=5",
-      "summary": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data? The Guardian",
-      "date": "2026-12-15T23:18:00Z",
-      "tags": [
-        "Cyber"
       ]
     },
     {
@@ -565,14 +552,24 @@
       "latest": "2026-12-15T11:14:19Z"
     },
     {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUpOSThfZVhHTUJZb3UzRFZ5ZklNaXl2cGZxeG5ZeDJzcmo0UlhiZ0pwc2lNUmtOSUxWNl9rVl9KTjR4VE1tZTVYWEJWOU1Ba1lYeXJ0c01raU1LRVNkTEdiOGVZTlVXNGpFbkh5VUV0RTAwS2p2d0cyWS11RVJYZGFMUkdKSHRCQWVXLVhTM1ZEMHNLclA3bDJDdWt3dVFZYkNDUGsxRWhJeUFtbDRCa0NlZDY?oc=5",
-      "summary": "Hackers automate NemesIIS exploitation with self-spreading malware BleepingComputer",
-      "date": "2026-12-15T08:55:30Z",
+      "source": "Dark Reading",
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+      "date": "2026-12-14T22:32:08Z",
       "tags": [
-        "Cyber"
-      ]
+        "Cyber",
+        "AI & Tools"
+      ],
+      "coverage": [
+        {
+          "source": "Google News — Bleeping Computer AU",
+          "title": "Hackers automate NemesIIS exploitation with self-spreading malware - BleepingComputer",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUpOSThfZVhHTUJZb3UzRFZ5ZklNaXl2cGZxeG5ZeDJzcmo0UlhiZ0pwc2lNUmtOSUxWNl9rVl9KTjR4VE1tZTVYWEJWOU1Ba1lYeXJ0c01raU1LRVNkTEdiOGVZTlVXNGpFbkh5VUV0RTAwS2p2d0cyWS11RVJYZGFMUkdKSHRCQWVXLVhTM1ZEMHNLclA3bDJDdWt3dVFZYkNDUGsxRWhJeUFtbDRCa0NlZDY?oc=5",
+          "date": "2026-12-15T08:55:30Z"
+        }
+      ],
+      "latest": "2026-12-15T08:55:30Z"
     },
     {
       "source": "Google News — Guardian AU Cyber",
@@ -638,14 +635,13 @@
       ]
     },
     {
-      "source": "Dark Reading",
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-      "date": "2026-12-14T22:32:08Z",
+      "source": "Google News — Guardian AU Cyber",
+      "title": "How Russian hackers are targeting UK infrastructure – The Latest - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYVk1LWtNTi1WeW1iTkE2ZGxEMklEcTZLdkVRNGp5YzVVZEx3YVE5SW5pY3J0Q0FRMWk3dF9WQ3lkaUdfZDVDUkpUM1NOMm4zUFYtaExOUElNTTBqRHZnc0ZLN1J4NVZqWFRfbVR2UURsZGtXeTl1Zm4zUzc5UFRZR2pEbTlXYm1mYTViSXFmbFl0VnpSS0FVWF81TTFIOUZCWTcwcV90WnRHS2tqM1d5b1BLSGxtSDlMUHdJbFhGakE?oc=5",
+      "summary": "How Russian hackers are targeting UK infrastructure – The Latest The Guardian",
+      "date": "2026-12-14T22:43:00Z",
       "tags": [
-        "Cyber",
-        "AI & Tools"
+        "Cyber"
       ]
     },
     {
@@ -691,16 +687,6 @@
     },
     {
       "source": "Google News — Guardian AU Cyber",
-      "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU04VURzQ0VlN1VCRWV5QnZ4aDk0QzlNcmRmcVVvWDFSOXZSR29tMldaUDhDdEdmWDcxaUczbGtLNzNIM2FISDRxd29EQjQ5YThSZExHaERvS3NWT0E0elRQRjZaZzd0RWdUVDF4UlRUbUd5cUlsa1ZmRGlaUU5GSllJQlBfRTdxMXhheUwyOHBBRlZuRTRDLXBmdmVtUk1GNXZYdg?oc=5",
-      "summary": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal The Guardian",
-      "date": "2026-12-14T17:00:00Z",
-      "tags": [
-        "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — Guardian AU Cyber",
       "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ2FfTWFCanVTTlVlR2hUT3lJRm1GU1RIeGJ5dlJzOEhTcHFQWTNueF80cmd6MThjTEt5blpNQWZpVzFJRWk2VTV0YjdKMmJFOU12NGlBYzdZTko1cDFmMGx6dEVCbVFha1BQWUtDRHA1UmF4alc1UDVwN05JWENZOXhOWS1CMnpBeVY3eFRaUW55ejFZRVR5U28zUFNUbzVOWG1jYkd3OHItcXpIT05rZDJ6aFoxTjluS3Q1OU04Tk1zbkU5NTlSVWJpeThaX01oRWc?oc=5",
       "summary": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite The Guardian",
@@ -711,9 +697,9 @@
     },
     {
       "source": "Google News — Guardian AU Cyber",
-      "title": "First Thing: G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit - The Guardian",
+      "title": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU14N0Q1T1luRnRVYU1CQlpxY2VWQlZ0dmFYYlM4S2JEaDFpWG1PNzFCQlVVSHFOZFk0aFhKZDFMeW1VTmU4NFB0cW1VVC1iakp6QlAwWVF1Vk5MNEt4dUtfa0pzS05XYmNvSkZMMm9sNjFKanhUNVhYcmxfdHNvYXBmTE52aGZackRTWHdnVWlybjNNaF9FdnZaSE9tV0ppT2c?oc=5",
-      "summary": "First Thing: G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit The Guardian",
+      "summary": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing The Guardian",
       "date": "2026-12-14T12:45:00Z",
       "tags": [
         "AI & Tools"
@@ -741,22 +727,13 @@
     },
     {
       "source": "Google News — ABC Tech",
-      "title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0t0azN0bmJPclM3bk9JVnFYblAzOVU3bWlQUjRFTnUxUWpFUUFkcEpDaEkxNVRGQzg0NUE3alJVSXdRMjctOV9jaFFnQi1pckdWSGQ4T09sY0pGdnpPanFFcXdWYTRPYVJKT01jVGZEQUJaMVpZSy03bWJyZDMxZEZEdTEyWHBZSnk1WkM5cGJBNkE?oc=5",
-      "summary": "British PM accuses Russia of cyber attack on the UK's energy infrastructure ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-14T09:46:07Z",
+      "title": "How the Woolworths hack has left fresh produce with nowhere to go - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRHFpX1UwYUtoQmY0UWcwZ0kxdTdiM1FNeFZzX0tNLTA3ZWp0Si1BMmVxOThteXdVWDNwd1dfVkdiWGhEcE5Sd0k2ODZaSHdKTmtPeFl3SGxDcGFud2lQOGJHLUktRjRPYW9MQlZDSjNzV2hwWlgxQ1dwck1uVjhWOWFqaXUzS3plVlQ5TTg0SjlmTE9rZTdGWGEtelJMcVZOUjJ5TDlCb1Frck5YcVpxalQ5X3ZFb1Y1NXRFNUZ4NTZfQQ?oc=5",
+      "summary": "How the Woolworths hack has left fresh produce with nowhere to go ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "2026-12-14T08:27:06Z",
       "tags": [
         "Cyber"
-      ],
-      "coverage": [
-        {
-          "source": "Google News — Guardian AU Cyber",
-          "title": "UK accuses Russia of launching major cyber-attack on energy sector - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLXdTYXVrSkxDcjMyVU5fRU9hMFk3Q3BDM1VXdlplZFBJQ19VaW5KU0FqcVZ5T2tYVnF0SEhxM3F0YmlCNnJYcWplZ0lHN1FGNVlxV2hZWVNpam9hUVdkR1VMSnhld0p5VE54aGxSeGRIZ1Q0VTllQmoxN3RXeUtIZ0lhUnFhM29YVEJsTHpMbHF2dVhlLU4zcXNXdDFReHlGSGVyZG9RcFpmU3NwM0hEaVFySEYtanRu?oc=5",
-          "date": "2026-12-14T07:00:00Z"
-        }
-      ],
-      "latest": "2026-12-14T09:46:07Z"
+      ]
     },
     {
       "source": "Google News — ABC Tech",
@@ -764,6 +741,16 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHlLQkthUkRyeDhja05GVjhELXNDRjczXzdNM0pXTXF5UDdyQUNtdVVuelVId3Bna0pabGtDSS04d25XUTUtSXdQOWVGUHFNQ0JncGtUTXlhd19KZ25UUUo0Vmt4LXVZanNfOFRBOGpYOGV3NG0yaEJvOTFOeXdicHY2UVhkWHB0MjlJLS1LR0xmZXhPOEx5Y2NBSWRkbmNQVWRlcFV1aw?oc=5",
       "summary": "Fruit piles up at Perth's biggest market as Woolworths hack bites ABC News & Headlines – Australian Broadcasting Corporation",
       "date": "2026-12-14T08:08:48Z",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
+      "source": "Google News — Guardian AU Cyber",
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLXdTYXVrSkxDcjMyVU5fRU9hMFk3Q3BDM1VXdlplZFBJQ19VaW5KU0FqcVZ5T2tYVnF0SEhxM3F0YmlCNnJYcWplZ0lHN1FGNVlxV2hZWVNpam9hUVdkR1VMSnhld0p5VE54aGxSeGRIZ1Q0VTllQmoxN3RXeUtIZ0lhUnFhM29YVEJsTHpMbHF2dVhlLU4zcXNXdDFReHlGSGVyZG9RcFpmU3NwM0hEaVFySEYtanRu?oc=5",
+      "summary": "UK accuses Russia of launching major cyber-attack on energy sector The Guardian",
+      "date": "2026-12-14T07:00:00Z",
       "tags": [
         "Cyber"
       ]
@@ -789,6 +776,16 @@
       ]
     },
     {
+      "source": "Google News — ABC Tech",
+      "title": "Businesses could lose $50k a week due to Woolworths cyber attack - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnMtVXl2dDNCVjNkeVJ2NzlXQk92bURPMFdaQmI5YXZkNHVXTjBQZEdhZVlXMW5kaHV0Mko5ejNqd3d3OFVQMFZDWmtRcFJkYlVsVVRFNHE4V2lGbWdVdlI4VkVVNDlja1A2WTdwQ3gwNzlfZ3Rfa3JmNlRjQVNlMXB1YVVrWW9uTGdVaThrR1NpZG40Xy1ad3dzdWk?oc=5",
+      "summary": "Businesses could lose $50k a week due to Woolworths cyber attack ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "2026-12-14T03:30:40Z",
+      "tags": [
+        "Cyber"
+      ]
+    },
+    {
       "source": "Australian Cyber Security Magazine",
       "title": "Australia Post acknowledges reports of stolen records advertised on dark web",
       "link": "https://australiancybersecuritymagazine.com.au/australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web/?utm_source=rss&utm_medium=rss&utm_campaign=australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web&utm_source=rss&utm_medium=rss&utm_campaign=australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web",
@@ -797,6 +794,17 @@
       "tags": [
         "Cyber",
         "Scams"
+      ]
+    },
+    {
+      "source": "Google News — ABC Tech",
+      "title": "Cyber attack targets IT systems of Tasmania Legal Aid service - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd1pXOG1xYlhhdjMwZU0zREdfWUt0eFRMWGU1Qm14Z21wcm0yUk5EczlIRTFIZWtQbmktWTVDb1l1U09ya2Z5QUJEdTM3LVRxcUF1MlZ1aTZhaUVaYVNKaVBfRWd4TUs3SmJPdHdfdVJIeTIzRFJhTEY2NXBIUWVzWDZxcUdrN09tR1VMTDdaUlBWVjN0cFNYdlJ1N2piaWhLZjFGT1lGcVVUZDFjZ1I2RXFHbw?oc=5",
+      "summary": "Cyber attack targets IT systems of Tasmania Legal Aid service ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "2026-12-14T02:51:27Z",
+      "tags": [
+        "Cyber",
+        "AI & Tools"
       ]
     },
     {
@@ -870,17 +878,6 @@
       "date": "2026-12-12T18:53:28Z",
       "tags": [
         "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — ABC Tech",
-      "title": "Australia has reached a 'tipping point' of AI hacks - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWxIVEU3dVlOR3dubU9mSS1DQnlzdTVzaXQ5aDFZa21idF9pSC1kTDBJNmFMLU1aVVBlNlR5akhwWDQ3QjNxZmc5ZnF2V1g3cFN1UHg2aFhvdTR3QnN6YW9aM2RwcU9vMnppQTBYZm1PWnNoTFdwSTlfcGZlQzF4OFhmdFY2YVVz?oc=5",
-      "summary": "Australia has reached a 'tipping point' of AI hacks ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-12T18:34:59Z",
-      "tags": [
-        "Cyber",
-        "AI & Tools"
       ]
     },
     {
@@ -974,11 +971,11 @@
       ]
     },
     {
-      "source": "iTnews",
-      "title": "Microsoft rushes out second IIS fix for another exploited bug",
-      "link": "https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "Out-of-band emergency update follows patch for exploited NemesIIS vulnerability.",
-      "date": "2026-12-11T00:01:00Z",
+      "source": "Dark Reading",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+      "date": "2026-12-11T18:26:41Z",
       "tags": [
         "Cyber"
       ],
@@ -993,24 +990,14 @@
       "latest": "2026-12-11T19:31:02Z"
     },
     {
-      "source": "ACSC (via Google News)",
-      "title": "Further critical vulnerabilities in Microsoft web applications",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1U5Qi05UGxnMGNxTlItRWw4dHhtUm81ejlscTl4TERyakRFd2JZYW5UdXZscjIxR2hiV2dEVXUwNlU3a2tPY2RaUlJEdllZTzNCV19aajJYOFktYjY2UU5ndHphclB3MS03RDdYLUNhaUMxUnZnRmF4ZVdTZmZSa2FvRWZHY25jRV9uTW1xWkRhd0t1RzZlYg?oc=5",
-      "summary": "Further critical vulnerabilities in Microsoft web applications Cyber.gov.au",
-      "date": "2026-12-11T12:00:00Z",
+      "source": "Google News — ABC Tech",
+      "title": "Ominous global warnings as AI shakes security foundations of the internet - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnEtRlBfWHFSMjdPb2ZJQXFsRy1HREkxc0RkUFlSRXNrRFAyWUtpdzd1UXFtZUFjUW41Nk5qOTJtNjB0ZTlvU3dOdkF1MDZxTGhnZ0pYbXlkZVVPY2l3S1Jtam1pdEZwcGlfc0VacGRCdHkwejUwd2ZWR0otcUx4R1U0YkVYT21NdVl5OUYwSkNNbnBVZlF5czhhSVNjX1RtQ1RGbQ?oc=5",
+      "summary": "Ominous global warnings as AI shakes security foundations of the internet ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "2026-12-11T18:32:42Z",
       "tags": [
-        "Cyber"
-      ],
-      "official": true,
-      "coverage": [
-        {
-          "source": "Dark Reading",
-          "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-          "date": "2026-12-11T18:26:41Z"
-        }
-      ],
-      "latest": "2026-12-11T18:26:41Z"
+        "AI & Tools"
+      ]
     },
     {
       "source": "Dark Reading",
@@ -1054,14 +1041,15 @@
       ]
     },
     {
-      "source": "iTnews",
-      "title": "David Jones customer information system breached",
-      "link": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "Joins retail casualty list in wave of cyberattacks.",
-      "date": "2026-12-11T11:12:00Z",
+      "source": "ACSC (via Google News)",
+      "title": "Further critical vulnerabilities in Microsoft web applications",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1U5Qi05UGxnMGNxTlItRWw4dHhtUm81ejlscTl4TERyakRFd2JZYW5UdXZscjIxR2hiV2dEVXUwNlU3a2tPY2RaUlJEdllZTzNCV19aajJYOFktYjY2UU5ndHphclB3MS03RDdYLUNhaUMxUnZnRmF4ZVdTZmZSa2FvRWZHY25jRV9uTW1xWkRhd0t1RzZlYg?oc=5",
+      "summary": "Further critical vulnerabilities in Microsoft web applications Cyber.gov.au",
+      "date": "2026-12-11T12:00:00Z",
       "tags": [
         "Cyber"
-      ]
+      ],
+      "official": true
     },
     {
       "source": "Google News — Bleeping Computer AU",
@@ -1094,41 +1082,11 @@
       ]
     },
     {
-      "source": "Google News — ABC Tech",
-      "title": "What to know about the hacks on Australian businesses - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1VIUWxWZl9RbmRwdHA3czdRQlRnTER6TUc3NXU5MXgzR0xCTkw5akhtMzY5S2lvR0NlU0lLc0h2bWplSHRGbXZuU014Zi1rV3UzcUhIbk8ydTFMa1JDVnlyS0loN0ZoOUo0OU9BQXdTYzlLSjhlaFBVRzM0RG9FNGhFTXBiSk13bUlQVzJFbF9XbjlzVHZmTGM0RFJkeVFfOGc?oc=5",
-      "summary": "What to know about the hacks on Australian businesses ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-11T04:29:14Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — ABC Tech",
-      "title": "Motives behind cyber attacks are more than just data - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR01QeHpvb3F0WXdhQUVKT2dvczkyU2RWY0tSMldmV09jdWdHX0hwNlVnbjBYZ0s3bC1wUFNEOWdaN1E2VkVfbldnVzNQVEl4eU5ZWi1vVlJfT3lHdkVPbXE4b3doX0hLSmNKNEs0YkFLS2drTnR4bS1Mc1BtdDRPUThtNE10VTVUTEdQUTdUZ2l1RDdhLXh5LUpIZXhrejB4R2dtS2EtQml5SjlYRWc?oc=5",
-      "summary": "Motives behind cyber attacks are more than just data ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-11T02:51:55Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
       "source": "Australian Cyber Security Magazine",
       "title": "Attorney-General’s Department Confirms Cyber Breach of Family Dispute Resolution Register",
       "link": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/?utm_source=rss&utm_medium=rss&utm_campaign=attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register&utm_source=rss&utm_medium=rss&utm_campaign=attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register",
       "summary": "Australia’s Attorney-General’s Department (AGD) has confirmed a cybersecurity incident involving unauthorised access to personal information held within its Family Dispute Resolution (FDR) Register. In a statement issued on 10 December [...]",
       "date": "2026-12-11T01:37:21Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "iTnews",
-      "title": "A-G's Dept reveals breach of practitioner register",
-      "link": "https://www.itnews.com.au/news/a-gs-dept-reveals-breach-of-practitioner-register-631056?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "Used in family dispute resolution.",
-      "date": "2026-12-11T01:29:00Z",
       "tags": [
         "Cyber"
       ]
@@ -1175,16 +1133,6 @@
       ]
     },
     {
-      "source": "Google News — Guardian AU Cyber",
-      "title": "Morning Mail: Chalmers promises ‘tough decisions’, businesses on hack alert, long lost Le Carré - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0JaOEJVaXBZeWc0YUJrSTFoMFZ4aDdHRHlOaFg4U2FjWTlpN1NCdmpLYU5oanVHbnpZME5KQjhGM0hHZEdJVTB5RzB4MWhTUnFwN21pM05rZFlkeExRTHljYU9sODB5aVNlQ1R0YXhDWHIzRzlBLTFMLWs3MV9wUkJxa0RmOUVP?oc=5",
-      "summary": "Morning Mail: Chalmers promises ‘tough decisions’, businesses on hack alert, long lost Le Carré The Guardian",
-      "date": "2026-12-10T20:10:00Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
       "source": "Google News — ABC Tech",
       "title": "Sensitive court documents accessed in 'sophisticated' phishing attack - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdE1Ta0lCclpmMmdLWGVIanQwaHplODdyQ3NVTDJVTTVVNC1rTFBJWVRTSi1KdUhycEw4ZXFxM3dIZTRCNWNGbjdYZmdEWFdYZDZ5TkplcktaSXdudUV1OWFTS1FiSWRBbUpPQ2JKQUNiX1FrSVJTcFE5WmRSVTJmYWUydERhOGdPSUY0RE13WXA?oc=5",
@@ -1211,16 +1159,6 @@
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
       "date": "2026-12-10T16:33:02Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Google News — Bleeping Computer AU",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNOQVZPajBmV3N2RmJtaTl3NDZ5ZEktaHg1SEo0Wld0WmY0aW10RDZjMzJVOGdPZkhLN3cwdWp4S0VGMllDRVliLTA2RmhnRzJxVENkSEdTMWRKaW82MnNjRDVvYWRnazFNTElPNzB1VnpiSTlaZjRnc2pTbnRFaWpOWTRMS25NQm1NczdiNDk0cTg5T05ieDF5cTNuSi1vRnRsNFBISFh5UQ?oc=5",
-      "summary": "Nestlé confirms cyberattack impacting customer, partner data BleepingComputer",
-      "date": "2026-12-10T14:04:41Z",
       "tags": [
         "Cyber"
       ]
@@ -1300,7 +1238,7 @@
       "title": "Outdoor supplies website hacked exposing customer data - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMXBYb21yWld4VkZJZ25UMWRiM1FFbGx0dnZlOGRNTmczUnJrejRJVUVyNlJWeFBQV0ZsMGg4UExHTkFHekFESERnYUR2TlBJU2t0MF92OWJOZTRFVWxVejVXQ29TN0hrbFZmczhCY3phSVJzOHdJN2pTcUpoTF9heXZsVDNBOUp1UkUzbWg2LWJSOUdhemduR014R3JzY3lZTnJxcGNLRENxckt2REJQNXNn?oc=5",
       "summary": "Outdoor supplies website hacked exposing customer data ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-10T01:29:25Z",
+      "date": "2026-12-10T01:28:07Z",
       "tags": [
         "Cyber"
       ]
@@ -1327,16 +1265,6 @@
       ]
     },
     {
-      "source": "Google News — ABC Tech",
-      "title": "Woolworths shoppers hit by scam emails as experts call for stronger penalties - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXdHengtWlZnb2xKbEtuUjV0amloU2dDUFJPb2J0SEMwYURxZ3pjcnZiemJFQ0lKcUtJQ0drODFlZ0lsLWhieUw1TS1hSnVxRlpScjNjbU9qMllVQnlRVXFoTlNJcVg0S2dnNmZENWhTeG96R2ozcUxzODRRWG1oQk5CMlRaOVdETUNUejdxNEYtYkxjVEJFUkhGYXhmUG1KcnVSZ2VB?oc=5",
-      "summary": "Woolworths shoppers hit by scam emails as experts call for stronger penalties ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-09T18:00:00Z",
-      "tags": [
-        "Scams"
-      ]
-    },
-    {
       "source": "Dark Reading",
       "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
@@ -1354,16 +1282,6 @@
       "date": "2026-12-09T15:41:45Z",
       "tags": [
         "AI & Tools"
-      ]
-    },
-    {
-      "source": "Google News — Guardian AU Cyber",
-      "title": "Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQm9yZ2pEMmZnVGx4U1RLQUcyUGhmTkhzTGd4Zkp2SmZINDBBNlExX2lpd0J6dkY5UTRsUUhzbHhVN0JzeFVVbHkzbUZNNFdtT2N5dFdvTmRDT3VxMDlpbVdnWHJSa3JtRFFWV2QxQ21uZlRsTWRULXAzVXB0d3YwMEt0ZkJUOVBhbEZES1JueDR2YUV5QkpucmEydU5sUm02MGMtcldjT3lWUW03RWdVRVpTLTZQUDhORHc5TUt3bWREZzVwOHFUNmN0dGNLcjBUdmFLUjFuS2ozMlcz?oc=5",
-      "summary": "Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks The Guardian",
-      "date": "2026-12-09T08:00:00Z",
-      "tags": [
-        "Cyber"
       ]
     },
     {
@@ -1404,16 +1322,17 @@
       "date": "2026-12-09T00:42:14Z",
       "tags": [
         "Cyber"
-      ],
-      "coverage": [
-        {
-          "source": "Dark Reading",
-          "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-          "date": "2026-12-08T22:35:06Z"
-        }
-      ],
-      "latest": "2026-12-09T00:42:14Z"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
+      "date": "2026-12-08T22:35:06Z",
+      "tags": [
+        "Cyber"
+      ]
     },
     {
       "source": "Dark Reading",
@@ -1464,7 +1383,16 @@
       "date": "2026-12-08T08:00:00Z",
       "tags": [
         "Cyber"
-      ]
+      ],
+      "coverage": [
+        {
+          "source": "Australian Cyber Security Magazine",
+          "title": "Woolworths cyber breach escalates as hackers advertise millions of customer records for sale",
+          "link": "https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/?utm_source=rss&utm_medium=rss&utm_campaign=woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale&utm_source=rss&utm_medium=rss&utm_campaign=woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale",
+          "date": "2026-12-08T04:48:23Z"
+        }
+      ],
+      "latest": "2026-12-08T08:00:00Z"
     },
     {
       "source": "Troy Hunt Blog",
@@ -1472,16 +1400,6 @@
       "link": "https://www.troyhunt.com/weekly-update-533/",
       "summary": "It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the details of that LifeStance breach are already a little hazy. Things have gone nuts in data breach land just since then, and I won't delve into that",
       "date": "2026-12-08T07:33:31Z",
-      "tags": [
-        "Cyber"
-      ]
-    },
-    {
-      "source": "Australian Cyber Security Magazine",
-      "title": "Woolworths cyber breach escalates as hackers advertise millions of customer records for sale",
-      "link": "https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/?utm_source=rss&utm_medium=rss&utm_campaign=woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale&utm_source=rss&utm_medium=rss&utm_campaign=woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale",
-      "summary": "The cybersecurity incident affecting Woolworths Group has escalated, with hackers claiming to have obtained the personal information of 10.3 million Australian customers and offering the stolen data for sale on [...]",
-      "date": "2026-12-08T04:48:23Z",
       "tags": [
         "Cyber"
       ]
@@ -1583,36 +1501,6 @@
       "date": "2026-12-04T03:25:03Z",
       "tags": [
         "AI & Tools"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-      "date": "2026-12-03T21:47:22Z",
-      "tags": [
-        "AI & Tools"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-      "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-      "date": "2026-12-03T21:23:04Z",
-      "tags": [
-        "Compliance"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "What We Missed: 1Password Breached Via GitHub Account",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-      "date": "2026-12-03T20:50:06Z",
-      "tags": [
-        "Cyber"
       ]
     }
   ]

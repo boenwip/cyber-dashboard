@@ -1,7 +1,34 @@
 {
-  "last_updated": "2026-12-17T12:50:46Z",
+  "last_updated": "2026-12-18T00:27:35Z",
   "count": 10,
   "items": [
+    {
+      "id": "CVE-2026-151754",
+      "name": "Barracuda Networks Email Security Gateway (ESG)",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating…",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "id": "CVE-2026-154269",
+      "name": "Drupal Core",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote…",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "id": "CVE-2026-133146",
+      "name": "Ping Identity PingAM",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended…",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
     {
       "id": "CVE-2022-32793",
       "name": "Apple Multiple Products",
@@ -64,33 +91,6 @@
       "due_date": "2026-12-19",
       "ransomware": "Unknown",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
-    },
-    {
-      "id": "CVE-2026-58073",
-      "name": "Veeam Service Provider Console",
-      "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and…",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
-    },
-    {
-      "id": "CVE-2026-41225",
-      "name": "F5 BIG-IP",
-      "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create…",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
-    },
-    {
-      "id": "CVE-2025-54249",
-      "name": "Adobe Experience Manager",
-      "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain…",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
     }
   ]
 }
