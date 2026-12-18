@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-18T00:27:35Z",
-  "count": 40,
+  "last_updated": "2026-12-18T05:01:44Z",
+  "count": 39,
   "items": [
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome for Android Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html",
+      "summary": "Hi, everyone! We've just released Chrome 159 (159.0.8154.112) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements…",
+      "date": "2026-12-18T01:40:52Z"
+    },
     {
       "source": "Google Workspace Updates",
       "tool": "Google Workspace",
@@ -53,6 +61,14 @@
     {
       "source": "Google News — Claude Updates",
       "tool": "Claude",
+      "title": "Claude will now let you trigger tasks and write emails by voice - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhnRWxvZXFBMkdKeXpZLW1Sc1ZTZlc2cnkzb05PeTV5dWVwSFFaRTF2dzZsVTZ6eTNRN3Z3RGZjak9TWTdaMUlmWnU4dy1MYUtRTUpCYlBHSWlibDhDLUYyWkhiVWZFUU94RW5rcU1uWTdHdDg4Q2tua0VvTnp1MllyczhJWWM2dUxtOUlST05tcjJtRHZXWExmaWZ1M2s?oc=5",
+      "summary": "Claude will now let you trigger tasks and write emails by voice TechCrunch",
+      "date": "2026-12-17T18:00:08Z"
+    },
+    {
+      "source": "Google News — Claude Updates",
+      "tool": "Claude",
       "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
       "summary": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch CNBC",
@@ -91,22 +107,6 @@
       "date": "2026-12-16T19:45:09Z"
     },
     {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Chrome for Android Update",
-      "link": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_084193630.html",
-      "summary": "Hello Everyone! We've just released Chrome 160 (160.0.8195.60) for Android to a small percentage of users. It'll become available on Google Play over the next few days. You can find more details…",
-      "date": "2026-12-16T19:12:47Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Early Stable Update for Desktop",
-      "link": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_0238121502.html",
-      "summary": "The Stable channel has been updated to 160.0.8195.44/.45 for Windows , Mac as part of our early stable release to a small percentage of users. A full list of changes in this build is available in the…",
-      "date": "2026-12-16T18:51:41Z"
-    },
-    {
       "source": "Claude Code Releases",
       "tool": "Claude",
       "title": "v2.1.349",
@@ -141,14 +141,6 @@
     {
       "source": "Google News — ChatGPT Updates",
       "tool": "AI Tools",
-      "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmp0a0hITG1objZvblJrQ2pfM01Ia2Z1eGZueHYxNXdXd0hWbmZ3R2RoN1VZOElERWQta1Bmb2NDeGEyLVdKa19fTjZpd2NrRVctVnY5b2JLUWdzRWdxend6elZvZmpFQzA0QWlDMENCRGU5NnJQSjN4cWxETm5zZUhHT0N1TEQxUHdUVDFGYk5wUmdfSDBKc2VXbEdjb0FlUi0zTXhsc2s3blRZRlY0R1BieHhyQ1E?oc=5",
-      "summary": "OpenAI claims its new ChatGPT feature is better at using your computer than you PC Gamer",
-      "date": "2026-12-15T11:02:22Z"
-    },
-    {
-      "source": "Google News — ChatGPT Updates",
-      "tool": "AI Tools",
       "title": "OpenAI launches Skydive as 'fastest way for AI to operate a computer' - The National",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjBKTktTWVZCZjlCZzRrYjRmQ1RsaWYxMTRtdGZsR0FxY1V3bGJBLS1fd3lWTm9QUzE3MnBTVExqOEN1dmVFYkgtMXM2VHpCU09wMDQxeXFkWFo2UTZacW1QRG1kUHBCTUFvWFpQZF90TWFaenRYT1MxZ2txa1J2Yi1CS1dZeUl1V1hXRWtkT1A3Y1c0a2Nud0phY2x3cTV6dHNKMnhJRDhtNU51YzE5QmlQbWNDUnY5c2VUaWE2LVVkVEU2VkdrWg?oc=5",
       "summary": "OpenAI launches Skydive as 'fastest way for AI to operate a computer' The National",
@@ -161,6 +153,14 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5",
       "summary": "Anthropic Economic Index data release: December 2026 Anthropic",
       "date": "2026-12-15T10:12:09Z"
+    },
+    {
+      "source": "Google News — ChatGPT Updates",
+      "tool": "AI Tools",
+      "title": "Meet Skydive - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5",
+      "summary": "Meet Skydive OpenAI",
+      "date": "2026-12-14T16:47:37Z"
     },
     {
       "source": "Google News — Microsoft 365",
@@ -177,14 +177,6 @@
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
       "summary": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? Fello AI",
       "date": "2026-12-12T08:00:00Z"
-    },
-    {
-      "source": "Google News — Canva Updates",
-      "tool": "Canva",
-      "title": "Canva prepares for second act with new AI tool to fuel turnaround - AFR",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamlnZllOZjVDd2ltSGFqRlYzbUdSdnIxenQ0dEc3NVcza3dIVFlpYkZlSENKcFRvTEdyUlBYTTY3bTRWTDZUaC14NXNySVhOQVpEaGQxckp1WGZjdGprWmVqM1NfM3BKcWRSZXNkMC1kU2ZrSEtyYkNGaUNkV09ubmpNVzNBZHZxanVCUFQzcXJRNGZKZldwY3h3bE96QVNPZmZKdHVyRHZGY3dVSnBLdlFEbw?oc=5",
-      "summary": "Canva prepares for second act with new AI tool to fuel turnaround AFR",
-      "date": "2026-12-09T08:00:00Z"
     },
     {
       "source": "Google News — Canva Updates",
@@ -211,6 +203,14 @@
       "date": "2026-12-02T08:00:00Z"
     },
     {
+      "source": "Google News — Canva Updates",
+      "tool": "Canva",
+      "title": "Free Graphic Design Software: 8 Best Tools for 2026 - Shopify",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVDdobU5Gd2NCSXh4X3pUNDAyUnBaLWlmYTh3VTJnWmFuRTU2RUV5SGYxMW9WY1FHVGpTeDFzUW9MVGRxRmd1NmJScEE1RkhxMkVGOFIySkNKb3pXR1ZQcUNaQUxteXFCX2FMSg?oc=5",
+      "summary": "Free Graphic Design Software: 8 Best Tools for 2026 Shopify",
+      "date": "2026-12-02T08:00:00Z"
+    },
+    {
       "source": "Google News — Microsoft 365",
       "tool": "Microsoft 365",
       "title": "Word, Excel, and Outlook for Life at Just $40 This Cyber Monday - Entrepreneur",
@@ -233,14 +233,6 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mb0ZURWF5NXJLYnd1bmRTdDFfWTF1eW01U1pMdkhVZlV5dnJxWHZaRUN2V0ZQSXRRdWxHQ3dVSmZYdFpHdTFGRnp6VnBpVGJadVpwbHVIUDdMakwwWi02Tng4VQ?oc=5",
       "summary": "What is Microsoft 365 (formerly Office 365)? What's included One.com",
       "date": "2026-11-26T08:00:00Z"
-    },
-    {
-      "source": "Google News — Claude Updates",
-      "tool": "Claude",
-      "title": "When will Claude Opus 5.6 come out? Anthropic has set no date; here's what its past launches show - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSF9uZmdpQmRaUmlvb0xXdDVNOFFhZXVoN3A1eUI5Q2pqcVFSRDI1TThTWXZXSVRGV0pxUE05WFpIeHVGZ25JOWF4WUhPa3A4WUx4bHlnWld3dDZJbVFRbW1uS0NEam9tV2dKbEhnOWVuc1FHNVRNZlNvVXJIWFZSUVFjTnFaWW4tcG1KRS05Yk01S29UZVR2SkdqaDY0LVlYXzhYSFNlQ1JTRU0yX0E?oc=5",
-      "summary": "When will Claude Opus 5.6 come out? Anthropic has set no date; here's what its past launches show Nacionale",
-      "date": "2026-11-25T08:00:00Z"
     },
     {
       "source": "Google News — Claude Updates",
@@ -285,42 +277,42 @@
     {
       "source": "Microsoft 365 Blog",
       "tool": "Microsoft 365",
+      "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "summary": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code. The post Copilot at Microsoft Ignite: Expanding what’s…",
+      "date": "2026-11-17T18:05:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "What AI at work really costs",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
+      "summary": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work. The post…",
+      "date": "2026-11-16T16:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
+      "summary": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot. The post Bringing Claude models in Microsoft Copilot into the EU Data Boundary…",
+      "date": "2026-11-05T16:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
+      "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
+      "summary": "Discover Microsoft Copilot for finance, purpose-built skills for accounting, capital markets, and broader finance work. The post Microsoft Copilot for finance: Purpose-built for the way finance teams…",
+      "date": "2026-10-29T15:00:00Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "tool": "Microsoft 365",
       "title": "The AI advantage your company can keep",
       "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/",
       "summary": "New research across more than 200 enterprises looks at how shared knowledge can help companies coordinate their agents—and turn lessons from their work into an operational edge. The post The AI…",
       "date": "2026-10-27T16:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Bringing CRM into the flow of work and agents into business process for sales and service teams",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/",
-      "summary": "The traditional boundaries of business applications are disappearing. For decades, people went to their customer relationship management (CRM) to find customer context, take action, and move work…",
-      "date": "2026-10-08T15:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Introducing the new Copilot with Home, Code and Autopilot",
-      "link": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
-      "summary": "We’re reimagining Microsoft Copilot to enable work as it evolves and to help expand what every individual and every organization can accomplish in the flow of human ambition. The post Introducing the…",
-      "date": "2026-09-25T12:07:25Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Building the system for AI at work",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/09/23/building-the-system-for-ai-at-work/",
-      "summary": "There's no shortage of sound and fury in AI right now. The post Building the system for AI at work appeared first on Microsoft Copilot Blog .",
-      "date": "2026-09-23T15:00:00Z"
-    },
-    {
-      "source": "Microsoft 365 Blog",
-      "tool": "Microsoft 365",
-      "title": "Introducing Microsoft 365 G7: Intelligence + Trust for the mission ahead",
-      "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/us-government/2026/09/15/introducing-microsoft-365-g7-intelligence-trust-for-the-mission-ahead/",
-      "summary": "Microsoft 365 G7 brings AI, Copilot, agent governance, security, and compliance together to help government agencies modernize securely. The post Introducing Microsoft 365 G7: Intelligence + Trust…",
-      "date": "2026-09-15T15:00:00Z"
     }
   ]
 }
