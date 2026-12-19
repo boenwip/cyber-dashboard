@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-18T11:08:37Z",
-  "count": 39,
+  "last_updated": "2026-12-19T04:56:20Z",
+  "count": 40,
   "items": [
+    {
+      "source": "Google Workspace Updates",
+      "tool": "Google Workspace",
+      "title": "Google Workspace Weekly Recap - December 18, 2026",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html",
+      "summary": "Easily view your Google Calendar in another time zone We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone…",
+      "date": "2026-12-18T22:31:56Z"
+    },
+    {
+      "source": "Google Workspace Updates",
+      "tool": "Google Workspace",
+      "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+      "summary": "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways…",
+      "date": "2026-12-18T22:14:01Z"
+    },
+    {
+      "source": "Google Workspace Updates",
+      "tool": "Google Workspace",
+      "title": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+      "summary": "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over…",
+      "date": "2026-12-18T21:07:37Z"
+    },
+    {
+      "source": "Claude Code Releases",
+      "tool": "Claude",
+      "title": "v2.1.353",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn…",
+      "date": "2026-12-18T20:34:55Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Stable Channel Update for ChromeOS / ChromeOS Flex",
+      "link": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
+      "summary": "The Stable channel is being updated to OS version 16868.42.0 (Browser version 158.0.8127.138) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a…",
+      "date": "2026-12-18T20:33:17Z"
+    },
+    {
+      "source": "Google Workspace Updates",
+      "tool": "Google Workspace",
+      "title": "Choose from 200+ regional voices for voiceovers in Google Vids",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+      "summary": "We're adding 186 new regional preset voices to voiceovers in Google Vids . Vids now offers 216 preset voices across 84 languages and 47 regions, such as Dallas English, Montreal French, and Tokyo…",
+      "date": "2026-12-18T18:54:16Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome Dev for Desktop Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_0214075180.html",
+      "summary": "The Dev channel has been updated to 162.0.8222.0 for Windows, Mac and Linux. A partial list of changes is available in the Git log . Interested in switching release channels? Find out how . If you…",
+      "date": "2026-12-18T16:58:32Z"
+    },
+    {
+      "source": "Google Workspace Updates",
+      "tool": "Google Workspace",
+      "title": "Introducing Gemini Helium in Google Workspace",
+      "link": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "summary": "Starting today, we are bringing Gemini Helium , our newest model for best-in-class intelligence with speed and efficiency, to Google Workspace customers in the Gemini app and across select features…",
+      "date": "2026-12-18T16:41:46Z"
+    },
+    {
+      "source": "Google Chrome Releases",
+      "tool": "Google Chrome",
+      "title": "Chrome Dev for Android Update",
+      "link": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0422599747.html",
+      "summary": "Hi everyone! We've just released Chrome Dev 162 (162.0.8222.0) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features…",
+      "date": "2026-12-18T14:13:32Z"
+    },
     {
       "source": "Google Chrome Releases",
       "tool": "Google Chrome",
@@ -11,12 +83,12 @@
       "date": "2026-12-18T01:40:52Z"
     },
     {
-      "source": "Google Workspace Updates",
-      "tool": "Google Workspace",
-      "title": "View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps",
-      "link": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
-      "summary": "Earlier this year , we bridged the gap between code and collaboration by introducing the ability to view, edit, and co-author Markdown (.md or .markdown) files natively inside Google Docs and preview…",
-      "date": "2026-12-17T19:41:52Z"
+      "source": "Google News — Claude Updates",
+      "tool": "Claude",
+      "title": "FlashProve Update: 30x Faster Proofs of Model Inference - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1RwTEtjeDhHLUdWS3MwdG9sbTVGYjFaY1NpQy15R0lZWUF2OVh4TjVVbmxYeFZyd3pIRDh1cVNoeThHTl96SW5pSUVlMzNpWVBkY3B1LV8xUTFycGw5UnIwdk5VS0phQTBZclRybHFsWXU1NDJOaF93QW5hb1FXVXBMRF9DTHl1MEJLMm9ybjFyMkNZaXBPeThWZkVPclVpLW9od21JU3NSMll1M2I5OW1GTy1qQktxcWRfZXgxQWJabnRaR00yT1ZZTlhaQQ?oc=5",
+      "summary": "FlashProve Update: 30x Faster Proofs of Model Inference explainx.ai",
+      "date": "2026-12-18T00:00:00Z"
     },
     {
       "source": "Google Chrome Releases",
@@ -27,36 +99,12 @@
       "date": "2026-12-17T19:39:45Z"
     },
     {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Stable Channel Update for Desktop",
-      "link": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
-      "summary": "The Stable channel has been updated to 159.0.8154.112/.113 for Windows and Mac and 159.0.8154.112 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is…",
-      "date": "2026-12-17T19:38:19Z"
-    },
-    {
-      "source": "Google Chrome Releases",
-      "tool": "Google Chrome",
-      "title": "Long Term Support Channel Update for ChromeOS",
-      "link": "https://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html",
-      "summary": "A new LTS-150 version 150.0.7871.323 (Platform Version: 16700.74.0), is being rolled out for most ChromeOS devices. This version includes selected security fixes including: 496008447 High…",
-      "date": "2026-12-17T19:23:17Z"
-    },
-    {
       "source": "Claude Code Releases",
       "tool": "Claude",
       "title": "v2.1.352",
       "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull…",
       "date": "2026-12-17T18:35:15Z"
-    },
-    {
-      "source": "Google Workspace Updates",
-      "tool": "Google Workspace",
-      "title": "Filter data to a single value in one click in Google Sheets",
-      "link": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
-      "summary": "Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu , simply hover over any item and click the Only button to show just…",
-      "date": "2026-12-17T18:32:44Z"
     },
     {
       "source": "Google News — Claude Updates",
@@ -73,22 +121,6 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
       "summary": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch CNBC",
       "date": "2026-12-17T18:00:01Z"
-    },
-    {
-      "source": "Google Workspace Updates",
-      "tool": "Google Workspace",
-      "title": "Stream Google Workspace audit log events directly to Google Cloud Logging",
-      "link": "https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
-      "summary": "To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in near real time…",
-      "date": "2026-12-17T17:28:43Z"
-    },
-    {
-      "source": "Google Workspace Updates",
-      "tool": "Google Workspace",
-      "title": "Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids",
-      "link": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
-      "summary": "We're upgrading how you turn a Google Doc or PDF into a video with Google Vids . You now have more control over the type of video you create, its duration, and how it looks. Vids also pulls images…",
-      "date": "2026-12-17T16:51:58Z"
     },
     {
       "source": "Claude Code Releases",
@@ -115,36 +147,12 @@
       "date": "2026-12-16T18:15:07Z"
     },
     {
-      "source": "Google Workspace Updates",
-      "tool": "Google Workspace",
-      "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
-      "link": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
-      "summary": "We’re now including Gemini for business , Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. Gemini for…",
-      "date": "2026-12-16T17:36:05Z"
-    },
-    {
       "source": "Google News — Canva Updates",
       "tool": "Canva",
       "title": "Canva expands video creation tools with YouTube Shorts, Dream Lab updates - marketech apac",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEFNR0dxNDF3VTJRSE0yTjYtM0xIaTluVkxvVVBwQUJfOENuZVIycDRFZFJQcUxKenBGQ0lybHF3OWV5RGFaWU84OW85RXhtLTU0SXZFa2pVRzE5SndTYThSQlFvcWhsTzhIU2lNdG80Nkg0WjQ3VWdYdGN4WTlyQ0VUTHFrT043c2NodlpIZ3BzRE94enZZbU41YUUwamQ3NkE?oc=5",
       "summary": "Canva expands video creation tools with YouTube Shorts, Dream Lab updates marketech apac",
       "date": "2026-12-16T15:20:47Z"
-    },
-    {
-      "source": "Claude Code Releases",
-      "tool": "Claude",
-      "title": "v2.1.348",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in…",
-      "date": "2026-12-15T20:07:02Z"
-    },
-    {
-      "source": "Google News — ChatGPT Updates",
-      "tool": "AI Tools",
-      "title": "ChatGPT just added a feature nobody asked for — and I'd turn it off immediately - Tom's Guide",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFpaLU9PWHBpOVpVdlppRlZzaEV0Y2trczd2VEQxU3Q1dllpSzRPMHVBczU2WG5zYUE2S1lENnM5M0lNZWF4WVpMRm14aXVva21mbW1laW5DMkg0YUJ4WlhoMGFQdUh2TzlaNC05V2lMOTFKTko1aFBHQThIdHBCYmVSVDhUZ2hJX0QwZ0pyN2RDX3JfSkhCaE5aUEk3ZTlzaTUyRmtuX0lMalIxTHd4TWJMVQ?oc=5",
-      "summary": "ChatGPT just added a feature nobody asked for — and I'd turn it off immediately Tom's Guide",
-      "date": "2026-12-15T13:07:42Z"
     },
     {
       "source": "Google News — ChatGPT Updates",
@@ -163,6 +171,22 @@
       "date": "2026-12-15T10:12:09Z"
     },
     {
+      "source": "Google News — ChatGPT Updates",
+      "tool": "AI Tools",
+      "title": "Meet Skydive - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5",
+      "summary": "Meet Skydive OpenAI",
+      "date": "2026-12-14T20:21:50Z"
+    },
+    {
+      "source": "Google News — ChatGPT Updates",
+      "tool": "AI Tools",
+      "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmRCTGlCRVNTUVlxbkx6OVVGb01xbF90eVdhZWFoaXRzclR4X2RYVGdpY3lTeUVuMDRseHRGSk5GZkZnNjhxSDFaQ0tYSFhpZUQ4aEM4a092MUhOMkx4dDk4aUhRQWVPRjBJcEV3TW54OG96SEtXSGJuQW9pMWtRRC01UXVHWG5tbXJnQ1RZTmJlWk5HNWVkWm5MXzU4dFZ4a1hXQWZKSURrRWg4ZGFfSDYwM0s2N0hyZWRQRHhKR05nZw?oc=5",
+      "summary": "OpenAI Will Let Users Control Computers by Voice at Human Speed Bloomberg",
+      "date": "2026-12-14T19:00:09Z"
+    },
+    {
       "source": "Google News — Microsoft 365",
       "tool": "Microsoft 365",
       "title": "You Can Get This Microsoft Office 2024 Lifetime License on Sale for A$75 Right Now - Lifehacker",
@@ -171,28 +195,12 @@
       "date": "2026-12-13T00:01:56Z"
     },
     {
-      "source": "Google News — Claude Updates",
-      "tool": "Claude",
-      "title": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
-      "summary": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? Fello AI",
-      "date": "2026-12-12T08:00:00Z"
-    },
-    {
-      "source": "Google News — Canva Updates",
-      "tool": "Canva",
-      "title": "New tech features for Oct-Nov 2026: Excel, Copilot, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++ - ICAEW.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnVxdmJUcFFNYWExaXo5a1FpdkY1eTFYeDFDYlZVb1cyZ1lPNmpmOHdGUWZhVWViWDNoM1IyZGpSWkM3NTJhS2JGQnU0Ml9mbHdtamVjcENIZGluaXBhVzVCMkotTmVzU1hDcmp3a1FMU2F3em1PcE1sWHliOEZUUlE3U2NkU0FvWmE1aDgyV21sTDY0V2Y2RTY2Qmd0ZndUYXF1VU05ZTJfazVubjRFNlFSZU9NdlBTTUtUMk1nLXo?oc=5",
-      "summary": "New tech features for Oct-Nov 2026: Excel, Copilot, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++ ICAEW.com",
-      "date": "2026-12-09T11:04:41Z"
-    },
-    {
-      "source": "Google News — Canva Updates",
-      "tool": "Canva",
-      "title": "Canva unveils 'breakthrough' new AI assistant – but can it turn the company around after a 'profoundly difficult' year? - Creative Bloq",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRVlrU1hyTzRMaE83UHl3bzNZQTBjdk1CbFFVT2ZReFRGSmZFaXFDSEpxR3pUNDZOdlNyODk0YlNMT3ZyN1p4MUMtcVFkZUIxVExKQV95cVVMUUk5a3djYlNTaVhUWWg1Z2M0N0RTZm1vRFIxX25KYkVTSW5DSGd3bjI0dzloYXVfaXUxM0tUSFJZRmJUVjhzbW9ETXJqcl9KTldYMWVkQUVqQ3BYeGtyTkdlVGhlZnBVMzFTcFJxejZ5V1NoZWRSQU80NkppUElocDI5Ym5nanYyNThHSzVr?oc=5",
-      "summary": "Canva unveils 'breakthrough' new AI assistant – but can it turn the company around after a 'profoundly difficult' year? Creative Bloq",
-      "date": "2026-12-08T08:00:00Z"
+      "source": "Google News — Microsoft 365",
+      "tool": "Microsoft 365",
+      "title": "Microsoft is downgrading Microsoft 365 Apps for Windows 10 users, freezing features - Neowin",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWC01ajNmR0VHRjgybGdxZlk4djRHNDhieFJ0T2hGMkQxeW5NVW0yMjh3OGlqNk9fRDRsUVBwLTFWTXdjRF9CTktYajVIRFNKbXh3Zm9fYXgxYUstMzJhNWV6cWgyNnVYTzhjcGF6QVpTb0Q5OWZPQnd0U1JicERoZHNaVHlvZHo3WWJvalJKMi1femFVV3BvTm9Tb0NfWVd6MjJGRWJaVmZKR3hDNU94WQ?oc=5",
+      "summary": "Microsoft is downgrading Microsoft 365 Apps for Windows 10 users, freezing features Neowin",
+      "date": "2026-12-10T08:00:00Z"
     },
     {
       "source": "Google News — Canva Updates",
@@ -200,7 +208,7 @@
       "title": "Canva Enhances Craft, Allows Users to Add Reference Images for Custom Designs - Small Business Trends",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkdGVXEzNnVfU1B2U2JvQ2hRcUQwOC00RGhsZnphRWhodGhfTGxjSThxME1JYXp0UHg3MUhfNEZWN2ZkM3A3WnlvOFZ1Y0xZcWJxQ0tkUUYwNFNkWDZoSG82emVwYTM4bExhQkcxLVRsSDhhN1FjTC11UXRhM05PTTl4YzAzUmxQUVl0ekZrNnA5Z25BYlZHdkh6QWtzR3VBSnRRQXN4OA?oc=5",
       "summary": "Canva Enhances Craft, Allows Users to Add Reference Images for Custom Designs Small Business Trends",
-      "date": "2026-12-04T22:01:07Z"
+      "date": "2026-12-04T08:00:00Z"
     },
     {
       "source": "Google News — ChatGPT Updates",
@@ -208,6 +216,14 @@
       "title": "Bringing dots to more people in ChatGPT - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
       "summary": "Bringing dots to more people in ChatGPT OpenAI",
+      "date": "2026-12-02T08:00:00Z"
+    },
+    {
+      "source": "Google News — Canva Updates",
+      "tool": "Canva",
+      "title": "Free Graphic Design Software: 8 Best Tools for 2026 - Shopify",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVDdobU5Gd2NCSXh4X3pUNDAyUnBaLWlmYTh3VTJnWmFuRTU2RUV5SGYxMW9WY1FHVGpTeDFzUW9MVGRxRmd1NmJScEE1RkhxMkVGOFIySkNKb3pXR1ZQcUNaQUxteXFCX2FMSg?oc=5",
+      "summary": "Free Graphic Design Software: 8 Best Tools for 2026 Shopify",
       "date": "2026-12-02T08:00:00Z"
     },
     {
@@ -243,14 +259,6 @@
       "date": "2026-11-24T08:00:00Z"
     },
     {
-      "source": "Google News — Microsoft 365",
-      "tool": "Microsoft 365",
-      "title": "Black Friday showed up early with Windows 11 Pro and Office 2024 for $45 - Boing Boing",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVpQSUVObUVXN0U1UHJoVFE2Vzd1UEQzLS0wWV9wX2xydzcxVm1BZVUzRmdnTERHMTFVRE5UanJXOVRsVHM4NkUtQjRZS1VkWmQyWndhNm1wMWJ0VHlVS01mLTk1bnk5VVl0ejYzQmllbkVyMC1FU2pYLV8xanRWdHM3dlpnLXpxZ3NGNGotb0FzVnJTVjNrSmVacTR6Y2xiaHVaR2RhQ3hyM0k0VnBv0gG0AUFVX3lxTE9xWE5wc3NFSncta184bFg5T1BGQ3ZXN0RxdF8tQml4MjZ4OVBZODR5bUVJa1o3SERxQ0NqUURiejUwZ2dqYXc4UTY1NHZVQllITXVOcHk4SWRDLUV3c0c2VGszSUJHRVpYQzFOb0lUaFVnRWNGa1pfRmtUaXlfd3lseEcxQUxYWlQyN2RpbnpqdDlaOHJtNmY2WldGd01PaXhnZXBHVk9YTC1pYlNtN0xtalNrZA?oc=5",
-      "summary": "Black Friday showed up early with Windows 11 Pro and Office 2024 for $45 Boing Boing",
-      "date": "2026-11-22T08:00:00Z"
-    },
-    {
       "source": "Google News — ChatGPT Updates",
       "tool": "AI Tools",
       "title": "OpenAI Removes ChatGPT Dictation Time Limit With New Live Transcription Feature - ChannelNews.com.au",
@@ -259,12 +267,12 @@
       "date": "2026-11-20T08:00:00Z"
     },
     {
-      "source": "Google News — ChatGPT Updates",
-      "tool": "AI Tools",
-      "title": "ChatGPT's New Live Dictation Feature Raises Privacy Concerns - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDVsa0phckFDTm9XLUNKWXJjY3ZFLUdOSmJIRDJBdTJyOXRlZ3NFdng2OE1JZU9PSFhreEdFeWpDV1NGMXNQUWRPWGpmMGhEMHFkdmFiQkxCc3RGbDh0ZlR1OEY5OThYeGp4RThzbUVXa25SLUVLTkJ0dFg1d21RS1hGeFUzVDV1cXdyM2hQRmFFZ2NFeEcxbjhtc1BjNDFHVktCbEwzTQ?oc=5",
-      "summary": "ChatGPT's New Live Dictation Feature Raises Privacy Concerns Gizmodo",
-      "date": "2026-11-19T08:00:00Z"
+      "source": "Google News — Canva Updates",
+      "tool": "Canva",
+      "title": "Canva lets designers turn off generative AI tools in subtle shift from pure AI hype - SmartCompany",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalYzc2o3NzNKdUcxMWdDZGd0NEdkd1FFSE10Sl9WSlUzRkpJWjIwQkhyRU1LU2RDMXN1TmZXbmpRUW5IT3FlTkoxR19sTnZXSERBQTFneW41OG5mZ3JuYkJvRl9QSlVqS3B0OEpqVmVRbXlCZTVWU2duV3JqeHpteGFvVDF5em9MQzBvenhGVGFzMDdDZnhCODQwdGc?oc=5",
+      "summary": "Canva lets designers turn off generative AI tools in subtle shift from pure AI hype SmartCompany",
+      "date": "2026-11-20T08:00:00Z"
     },
     {
       "source": "Google News — Canva Updates",
