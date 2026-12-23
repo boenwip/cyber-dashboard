@@ -1,11 +1,29 @@
 {
-  "last_updated": "2026-12-22T14:32:10Z",
+  "last_updated": "2026-12-23T01:16:41Z",
   "count": 10,
   "items": [
     {
+      "id": "CVE-2026-138442",
+      "name": "ServiceNow ServiceNow AI Platform",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script…",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "id": "CVE-2026-145459",
+      "name": "Apple iOS and iPadOS",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
       "id": "CVE-2026-152070",
       "name": "Acronis Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "date_added": "2026-12-18",
       "due_date": "2027-01-01",
       "ransomware": "Unknown",
@@ -73,24 +91,6 @@
       "due_date": "2026-12-21",
       "ransomware": "Unknown",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
-    },
-    {
-      "id": "CVE-2026-155111",
-      "name": "Mitel MiCollab",
-      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to…",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-    },
-    {
-      "id": "CVE-2026-155112",
-      "name": "Mitel MiCollab",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within…",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
     }
   ]
 }
