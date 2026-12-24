@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-24T01:23:18Z",
+  "last_updated": "2026-12-24T05:52:09Z",
   "count": 40,
   "items": [
+    {
+      "source": "Claude Code Releases",
+      "tool": "Claude",
+      "title": "v2.1.358",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+      "date": "2026-12-24T03:55:01Z"
+    },
     {
       "source": "Claude Code Releases",
       "tool": "Claude",
@@ -51,6 +59,14 @@
       "date": "2026-12-22T01:52:35Z"
     },
     {
+      "source": "Google News — ChatGPT Updates",
+      "tool": "AI Tools",
+      "title": "OpenAI rolls out live video & voice tools in Australia - IT Brief Australia",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3ZwWTFUdzFTSVVTYkRLa1Ntdk0xTHZfanJ2bG5IWHltN0JyUmNJY1g4Mi1KMW1iMUE3Nko3Szg3bDVHZG4zN2hKUVQ5X1RYQmJ5Nk1XaWFCV0F3UlcwUWxiRmRlYnRRQWEyS3hYSXp1VE1kZjRWN0J4Q25EblhKMXhzUGt0Q2VH?oc=5",
+      "summary": "OpenAI rolls out live video & voice tools in Australia IT Brief Australia",
+      "date": "2026-12-22T00:43:00Z"
+    },
+    {
       "source": "Claude Code Releases",
       "tool": "Claude",
       "title": "v2.1.354",
@@ -83,6 +99,14 @@
       "date": "2026-12-21T18:20:26Z"
     },
     {
+      "source": "Google News — Canva Updates",
+      "tool": "Canva",
+      "title": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say - G2 Learn Hub",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WTmRhdGI1N1lDOUdaV2l0SmtaTWt0SUNOWGEtUkt3YzJKTENTSXNWbFFnTmNLVF9kZktiVVlOQzR6X3Jpcy1TR3Itc0hYb2vSAV9BVV95cUxQUGxZel8xNF8xZHk0NTRqSUxXQ21pUDFrN1BjY2JybXdvOUxWMWdJaUJOZzBONVpNRnRwa0dMZDNhX0g3VzdWUkl3c25KRjFBZk9RekYzMnpMVmNDQ3VRaw?oc=5",
+      "summary": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say G2 Learn Hub",
+      "date": "2026-12-19T13:37:05Z"
+    },
+    {
       "source": "Google News — ChatGPT Updates",
       "tool": "AI Tools",
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
@@ -113,14 +137,6 @@
       "link": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
       "summary": "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over…",
       "date": "2026-12-18T21:07:37Z"
-    },
-    {
-      "source": "Claude Code Releases",
-      "tool": "Claude",
-      "title": "v2.1.353",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn…",
-      "date": "2026-12-18T20:34:55Z"
     },
     {
       "source": "Google Chrome Releases",
@@ -171,14 +187,6 @@
       "date": "2026-12-18T01:40:52Z"
     },
     {
-      "source": "Google News — Canva Updates",
-      "tool": "Canva",
-      "title": "Canva expands video creation tools with YouTube Shorts, Dream Lab updates - marketech apac",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEFNR0dxNDF3VTJRSE0yTjYtM0xIaTluVkxvVVBwQUJfOENuZVIycDRFZFJQcUxKenBGQ0lybHF3OWV5RGFaWU84OW85RXhtLTU0SXZFa2pVRzE5SndTYThSQlFvcWhsTzhIU2lNdG80Nkg0WjQ3VWdYdGN4WTlyQ0VUTHFrT043c2NodlpIZ3BzRE94enZZbU41YUUwamQ3NkE?oc=5",
-      "summary": "Canva expands video creation tools with YouTube Shorts, Dream Lab updates marketech apac",
-      "date": "2026-12-16T15:20:47Z"
-    },
-    {
       "source": "Google News — ChatGPT Updates",
       "tool": "AI Tools",
       "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you - PC Gamer",
@@ -219,27 +227,19 @@
       "date": "2026-12-10T08:00:00Z"
     },
     {
-      "source": "Google News — ChatGPT Updates",
-      "tool": "AI Tools",
-      "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates - Search Engine Roundtable",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CT1I4ZTU0MFZGRnNiVDhzRE8wYV9hUkswb3BIZGtBcmNjMU9DblhlekRBcm9rUHRjMF83aVZNRkl6WUVWYW54UUhTQjhYZmF5c0NKUDFjOHJpbmxteC1wZ19HU0RRRy15VHgw?oc=5",
-      "summary": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates Search Engine Roundtable",
-      "date": "2026-12-10T08:00:00Z"
-    },
-    {
-      "source": "Google News — Canva Updates",
-      "tool": "Canva",
-      "title": "New tech features for Oct-Nov 2026: Excel, Copilot, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++ - ICAEW.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnVxdmJUcFFNYWExaXo5a1FpdkY1eTFYeDFDYlZVb1cyZ1lPNmpmOHdGUWZhVWViWDNoM1IyZGpSWkM3NTJhS2JGQnU0Ml9mbHdtamVjcENIZGluaXBhVzVCMkotTmVzU1hDcmp3a1FMU2F3em1PcE1sWHliOEZUUlE3U2NkU0FvWmE1aDgyV21sTDY0V2Y2RTY2Qmd0ZndUYXF1VU05ZTJfazVubjRFNlFSZU9NdlBTTUtUMk1nLXo?oc=5",
-      "summary": "New tech features for Oct-Nov 2026: Excel, Copilot, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++ ICAEW.com",
-      "date": "2026-12-09T11:04:41Z"
-    },
-    {
       "source": "Google News — Canva Updates",
       "tool": "Canva",
       "title": "Canva prepares for second act with new AI tool to fuel turnaround - AFR",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamlnZllOZjVDd2ltSGFqRlYzbUdSdnIxenQ0dEc3NVcza3dIVFlpYkZlSENKcFRvTEdyUlBYTTY3bTRWTDZUaC14NXNySVhOQVpEaGQxckp1WGZjdGprWmVqM1NfM3BKcWRSZXNkMC1kU2ZrSEtyYkNGaUNkV09ubmpNVzNBZHZxanVCUFQzcXJRNGZKZldwY3h3bE96QVNPZmZKdHVyRHZGY3dVSnBLdlFEbw?oc=5",
       "summary": "Canva prepares for second act with new AI tool to fuel turnaround AFR",
+      "date": "2026-12-09T08:00:00Z"
+    },
+    {
+      "source": "Google News — Canva Updates",
+      "tool": "Canva",
+      "title": "Canva releases Cora, one AI agent to rule them all on the design platform - Startup Daily",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSHF0WUFfTlQ1OGdDR25oZHBtSGRkOHpQbE1XTHVHOF8xb3pDQ1dfN0FXajYySW1zN0t6eEZib1VDd2phNFRUZ0lPbF9KZUlEOU5GY2I4YXliU2xOZUxPWERqR3YtVGJkSE1XZ2RGczQ4THBUVklMTkFFcHpxdFMwdVJkclpVcGpUQjJ5bjlkNUNNSHNxQlozMlZSOTQ5Y2c5elNfMVhocC03RXZhalVSSWpLdklZb290VWhFTFM4Q2RBTmp2RVI1b1hESTdLcWhtMDliVERlNU55ZDFTbmJwd0NFcw?oc=5",
+      "summary": "Canva releases Cora, one AI agent to rule them all on the design platform Startup Daily",
       "date": "2026-12-09T08:00:00Z"
     },
     {
@@ -261,10 +261,10 @@
     {
       "source": "Google News — Microsoft 365",
       "tool": "Microsoft 365",
-      "title": "How to get Microsoft Office for Mac without the subscription - Macworld",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUEZNY25HeklPQXhmZlk5Rm5PU3lEOWpGdFZQaWJ3ejE1NVR6aUVOckh0NllyQndkVkRNbkw0MVliRVJtUjkyLUR2NUlhMm9hcWJiRG1oUXh4UHRMWFNjYVBSVjFSaTNvS0NYRmw0TTRvZlRzMkFlS0d1cElYbzI1OEdwU08yM2hJazZ3eTRJRFFSYmVsaThaNzB0aVBuUWRtc0lkLUxvdjhxQQ?oc=5",
-      "summary": "How to get Microsoft Office for Mac without the subscription Macworld",
-      "date": "2026-12-01T08:00:00Z"
+      "title": "Does a MacBook come with Microsoft Office? - Macworld",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGV3N2VHazZYajQ0R3JwdVJ3MVhhZ3ByRE1GUW5pdnk1M2RLeVM0QXRjWTdRcEJSazdwU2pWdXB2ejNnZXUwY0p0MTluS1lRc3dzS1V2c0x0SFZXdnRXbmRoR0Z6Rlh0bjZjOGFwMnQ5MzFnMzZqZDR6bE5HTnJRbnQ4dGZnbzgxelg3TXJfRzQ?oc=5",
+      "summary": "Does a MacBook come with Microsoft Office? Macworld",
+      "date": "2026-12-03T08:00:00Z"
     },
     {
       "source": "Google News — Microsoft 365",
