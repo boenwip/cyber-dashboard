@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-29T15:43:49Z",
+  "last_updated": "2026-12-30T01:51:48Z",
   "count": 10,
   "items": [
+    {
+      "id": "CVE-2026-161211",
+      "name": "Validator Nu.Validator",
+      "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web…",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    },
+    {
+      "id": "CVE-2026-52728",
+      "name": "pluginsGLPI GenericObject",
+      "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can…",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    {
+      "id": "CVE-2020-15175",
+      "name": "GLPI Project / Teclib GLPI",
+      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that…",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    },
+    {
+      "id": "CVE-2026-149358",
+      "name": "CAREL boss Supervisors",
+      "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in…",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    },
     {
       "id": "CVE-2026-152654",
       "name": "SonicWall SMA1000 Appliances",
@@ -55,42 +91,6 @@
       "due_date": "2026-12-26",
       "ransomware": "Unknown",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-    },
-    {
-      "id": "CVE-2026-144980",
-      "name": "Six Apart Movable Type",
-      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-    },
-    {
-      "id": "CVE-2026-138442",
-      "name": "ServiceNow ServiceNow AI Platform",
-      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script…",
-      "date_added": "2026-12-22",
-      "due_date": "2026-12-25",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-    },
-    {
-      "id": "CVE-2026-145459",
-      "name": "Apple iOS and iPadOS",
-      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "date_added": "2026-12-22",
-      "due_date": "2026-12-25",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
-    },
-    {
-      "id": "CVE-2026-152070",
-      "name": "Acronis Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "date_added": "2026-12-18",
-      "due_date": "2027-01-01",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     }
   ]
 }
