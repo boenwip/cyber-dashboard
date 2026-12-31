@@ -719,6 +719,21 @@ KEV_SOURCES = [
 ]
 
 
+# Things people have at home or in a pocket. Without this, one busy day of business software pushes
+# an exploited iPhone flaw off the list (22 December 2026).
+HOME_PRODUCT = re.compile(
+    r"^(apple|mozilla|samsung|whatsapp|meta whatsapp|tp-link|d-link|netgear|asus|linksys|rarlab|7-zip|signal)\b"
+    r"|chrom(e|ium)|android|pixel|microsoft (windows|office|edge|defender)(?!.*server)", re.I)
+
+
+def vendor_fix(notes):
+    """The vendor's own advisory: the first link in CISA's notes that isn't CISA's or NVD's."""
+    for url in re.findall(r"https://[^\s;,]+", notes or ""):
+        if not host_matches(url, {"cisa.gov", "nist.gov"}):
+            return url
+    return ""
+
+
 def kev_item(v):
     cve_id = v.get("cveID", "")
     vendor = (v.get("vendorProject") or "").strip()
@@ -726,10 +741,14 @@ def kev_item(v):
     if product.lower().startswith(vendor.lower() + " "):   # "Trellix" + "Trellix HX Console"
         vendor = ""
     desc = (v.get("shortDescription") or v.get("vulnerabilityName") or "").strip()
+    name = " ".join(x for x in (vendor, product) if x)
     return {
         "id":          cve_id,
-        "name":        " ".join(x for x in (vendor, product) if x),
-        "description": truncate(desc, 200),
+        "name":        name,
+        "home":        bool(HOME_PRODUCT.search(name)),
+        "cwes":        v.get("cwes") or [],
+        "fix":         vendor_fix(v.get("notes")),
+        "description": truncate(desc, 400),
         "date_added":  v.get("dateAdded", ""),
         "due_date":    v.get("dueDate", ""),
         "ransomware":  v.get("knownRansomwareCampaignUse", "Unknown"),
@@ -737,8 +756,10 @@ def kev_item(v):
     }
 
 
-def fetch_cves(limit=10):
-    """Return the `limit` most recently added entries in the CISA KEV catalog."""
+def fetch_cves(limit=30, home_days=60):
+    """The `limit` newest entries in the CISA KEV catalog, plus any from the last `home_days`
+    in everyday products (phones, browsers, home routers)."""
+    home_since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=home_days)).strftime("%Y-%m-%d")
     for url in KEV_SOURCES:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
@@ -746,7 +767,8 @@ def fetch_cves(limit=10):
                 data = json.loads(resp.read().decode("utf-8"))
             vulns = data.get("vulnerabilities", [])
             vulns.sort(key=lambda x: x.get("dateAdded", ""), reverse=True)
-            cves = [kev_item(v) for v in vulns[:limit] if v.get("cveID")]
+            items = [kev_item(v) for v in vulns if v.get("cveID")]
+            cves = [c for i, c in enumerate(items) if i < limit or (c["home"] and c["date_added"] >= home_since)]
             if cves:
                 print(f"    Fetched {len(cves)} CVEs from CISA KEV")
                 return cves

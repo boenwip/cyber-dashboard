@@ -20,7 +20,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlparse
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-PAGES = ["index.html", "play.html", "exploited.html", "stories.html", "year.html", "help.html", "breach.html", "safe.html", "learn.html", "essential-eight.html", "glossary.html", "owasp.html", "practise.html", "ai-guide.html", "sources.html"]
+PAGES = ["index.html", "play.html", "exploited.html", "stories.html", "year.html", "help.html", "breach.html", "leaked.html", "safe.html", "learn.html", "essential-eight.html", "glossary.html", "owasp.html", "practise.html", "ai-guide.html", "sources.html"]
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 
 failures = []
@@ -220,6 +220,7 @@ if cve:
     check("data/cve.json: every CVE has an id", all(re.match(r"^CVE-\d{4}-\d+$", i.get("id", "")) for i in items))
     check("data/cve.json: no invented severity", not any("severity" in i for i in items))
     check_items("data/cve.json", items, [], ["description", "name"])
+    check_items("data/cve.json (vendor fixes)", items, [], [], link_key="fix")
 
 report = load_json("data/annual_report.json")
 if report:

@@ -66,7 +66,7 @@ function render() {
   document.getElementById('filters').innerHTML = FILTERS.map(function (g) {
     var n = g.tools ? tools.length : stories.filter(g.test).length;
     if (!n && g !== f) return '';
-    return '<a href="#' + g.key + '"' + (g === f ? ' aria-current="true"' : '') + '>' + esc(g.label) + ' <span>' + n + '</span></a>';
+    return '<a class="pill" href="#' + g.key + '"' + (g === f ? ' aria-current="true"' : '') + '>' + esc(g.label) + ' <span>' + n + '</span></a>';
   }).join('');
   var groups = [];
   items.slice().sort(function (a, b) { return (when(b) || 0) - (when(a) || 0); }).forEach(function (s) {
