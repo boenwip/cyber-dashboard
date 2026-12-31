@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-30T14:01:21Z",
+  "last_updated": "2026-12-31T01:40:13Z",
   "count": 10,
   "items": [
+    {
+      "id": "CVE-2026-107105",
+      "name": "Trellix Trellix HX Console",
+      "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+    },
+    {
+      "id": "CVE-2026-149566",
+      "name": "Broadcom VMware vCenter",
+      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+    },
+    {
+      "id": "CVE-2026-13403",
+      "name": "Trellix Trellix HX Console",
+      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+    },
+    {
+      "id": "CVE-2026-107101",
+      "name": "Trellix Trellix HX Console",
+      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+    },
+    {
+      "id": "CVE-2026-94182",
+      "name": "PaperCut PaperCut NG/MF",
+      "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+    },
+    {
+      "id": "CVE-2026-160616",
+      "name": "PaperCut PaperCut NG/MF",
+      "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
+    },
+    {
+      "id": "CVE-2026-160618",
+      "name": "PaperCut NG/MF",
+      "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
+    },
+    {
+      "id": "CVE-2026-160619",
+      "name": "PaperCut MF",
+      "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application…",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+    },
     {
       "id": "CVE-2026-161211",
       "name": "Validator Nu.Validator",
@@ -19,78 +91,6 @@
       "due_date": "2027-01-01",
       "ransomware": "Unknown",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
-    },
-    {
-      "id": "CVE-2020-15175",
-      "name": "GLPI Project / Teclib GLPI",
-      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that…",
-      "date_added": "2026-12-29",
-      "due_date": "2027-01-01",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
-    },
-    {
-      "id": "CVE-2026-149358",
-      "name": "CAREL boss Supervisors",
-      "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in…",
-      "date_added": "2026-12-29",
-      "due_date": "2027-01-01",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
-    },
-    {
-      "id": "CVE-2026-152654",
-      "name": "SonicWall SMA1000 Appliances",
-      "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the…",
-      "date_added": "2026-12-28",
-      "due_date": "2026-12-31",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
-    },
-    {
-      "id": "CVE-2026-139968",
-      "name": "Six Apart Movable Type",
-      "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
-      "date_added": "2026-12-28",
-      "due_date": "2026-12-31",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
-    },
-    {
-      "id": "CVE-2026-155261",
-      "name": "Rocket Software Rocket Terminal Emulator",
-      "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the…",
-      "date_added": "2026-12-28",
-      "due_date": "2026-12-31",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
-    },
-    {
-      "id": "CVE-2026-156442",
-      "name": "Quantum CatDV",
-      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application…",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
-    },
-    {
-      "id": "CVE-2026-156441",
-      "name": "Quantum CatDV",
-      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account…",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-    },
-    {
-      "id": "CVE-2026-125615",
-      "name": "Six Apart Movable Type",
-      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a…",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
     }
   ]
 }
