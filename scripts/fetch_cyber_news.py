@@ -761,22 +761,57 @@ def fetch_cves(limit=10):
 # FEATURED STORY
 # -------------------------------------------------------
 
-def select_featured(items, days=3):
-    """Today's story: the recent story covered by the most distinct outlets (stories
-    are already grouped by stories.py). Falls back to the newest story on a quiet day."""
-    if not items:
+# What a member of the public in Australia most needs to see first. Plain points, so the order can be
+# explained: more outlets, Australian, affects people directly; opinion and AI business news go last.
+AU_STORY = re.compile(
+    r"\b(australian?s?|aussies?|nsw|victorian?|queensland|tasmanian?|canberra|sydney|melbourne|brisbane|perth|adelaide"
+    r"|mygov|medicare|ato|centrelink|asic|oaic|afp|telstra|optus|woolworths|coles|bunnings|kmart|qantas|nib|medibank)\b", re.I)
+HITS_PEOPLE = re.compile(r"\b(customers?|passengers?|patients?|guests?|jobseekers?|data breach|stolen|stole|scam\w*|leak(ed|s)?|exploited)\b", re.I)
+OPINION = re.compile(
+    r"\b(predictions?|forecasts?|crystal ball|recommendations|weekly update|soap box|part (one|two|three)|podcast"
+    r"|worst place to|bright spots|what leaders|how (to|we)|why)\b|\bon ai\b|\?$", re.I)
+
+
+def distinct_outlets(s):
+    return len({stories.outlet(s)} | {stories.outlet(c) for c in s.get("coverage", [])})
+
+
+def story_score(s):
+    title = s.get("title", "")
+    text = title + " " + (s.get("summary") or "")
+    return (3 * (distinct_outlets(s) - 1)
+            + (3 if s.get("official") else 0)
+            + (3 if AU_STORY.search(title) else 1 if AU_STORY.search(text) else 0)
+            + (1 if HITS_PEOPLE.search(title) else 0)
+            - (2 if OPINION.search(title) else 0)
+            - (2 if "Cyber" not in s.get("tags", []) and "Scams" not in s.get("tags", []) else 0))
+
+
+def select_top(items, count=5):
+    """The home page's stories, best first: the last 3 days, topped up from the last 7 when it's quiet.
+    At most two from one outlet, so one busy feed can't fill the page."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+
+    def when(s):
+        return s.get("latest") or s.get("date") or ""
+
+    top = []
+    for days in (3, 7, 36500):
+        cutoff = iso_utc(now - datetime.timedelta(days=days))
+        for s in sorted((s for s in items if when(s) >= cutoff), key=lambda s: (story_score(s), when(s)), reverse=True):
+            if len(top) == count:
+                return top
+            if s not in top and sum(stories.outlet(t) == stories.outlet(s) for t in top) < 2:
+                top.append(s)
+    return top
+
+
+def select_featured(items):
+    """Today's story: the first of select_top()."""
+    top = select_top(items, 1)
+    if not top:
         return None
-    import datetime as dt
-    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-    def outlets(s):
-        return len({s.get("source", "")} | {c.get("source", "") for c in s.get("coverage", [])})
-
-    recent = [s for s in items if (s.get("latest") or s.get("date") or "") >= cutoff] or items
-    best = max(recent, key=lambda s: (outlets(s), s.get("latest") or s.get("date") or ""))
-    if outlets(best) < 2:
-        best = items[0]
-    count = outlets(best)
+    best, count = top[0], distinct_outlets(top[0])
     print('    Featured: {}... ({} source{})'.format(best.get('title', '')[:60], count, '' if count == 1 else 's'))
     return {
         'title':        best.get('title', ''),
@@ -851,7 +886,7 @@ def main():
     print("\n=== Selecting featured article ===")
     featured = select_featured(news)
     if featured:
-        save_json({"featured": featured}, "data/briefing.json")
+        save_json({"featured": featured, "top": [s["link"] for s in select_top(news)]}, "data/briefing.json")
 
     print_breakdown("Tag breakdown", [t for a in news for t in a["tags"]])
     print_breakdown("Official threat levels", [a.get("threat", "Not stated") for a in news if a.get("official")],
