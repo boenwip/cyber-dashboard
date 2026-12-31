@@ -143,8 +143,16 @@ function legacyCopy(text) {
   }
 }
 
+// Dated notices take themselves down: <p data-until="2027-01-04T12:00:00+11:00">
+function hideExpired() {
+  document.querySelectorAll('[data-until]').forEach(function (el) {
+    if (Date.now() >= Date.parse(el.getAttribute('data-until'))) el.hidden = true;
+  });
+}
+
 // ── INIT ────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', function() {
+  hideExpired();
   syncThemeButton();
   var themeBtn = document.getElementById('theme-btn');
   if (themeBtn) themeBtn.addEventListener('click', toggleTheme);

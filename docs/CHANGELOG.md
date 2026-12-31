@@ -4,6 +4,20 @@ Decisions and changes, most recent first. The git log tells you *what* changed. 
 
 ---
 
+## January 2027 — Review: fixes to feeds, facts and notices
+
+**Fixed**
+- The home page's five stories are now picked and ordered by the pipeline: how many outlets, Australian relevance, who it affects. On quiet days it used to show whatever was newest
+- Story grouping without the AI (the Anthropic credit ran out on 29 December) now follows the same rules as with it: one article per outlet, three days apart at most, shared names
+- Vendor press releases, reader callouts and "breached the standards" stories no longer reach the feed. The Guardian and BleepingComputer are read directly
+- Fact-check of every page: OWASP's 2026 list for AI apps, ASD Essentials (launched October 2026), 15-character passwords, dead links on Practise, unsupported "most" and "number one" claims removed
+- Exploited says whose deadline it shows: US government agencies
+
+**Added**
+- Holiday closure notices for Scamwatch and IDCARE. Anything with `data-until="…"` hides itself after that time, so dated notices can't go stale
+
+---
+
 ## November 2026 — Using AI safely and Sources, restyled
 
 **Changed**
