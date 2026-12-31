@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="shared.css">
 <link rel="stylesheet" href="swoop.css">
 <link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="hubs.css">
 </head>
 <body>
 
@@ -45,17 +46,67 @@
   </div>
 </header>
 
-<main id="main" class="guide">
+<main id="main" class="guide hub">
   <div class="masthead">
     <h1>Stay safe</h1>
-    <p>What do you need?</p>
+    <p>Pick what's happening. Each box works on its own.</p>
   </div>
-  <ul class="doors">
-      <li class="door-now"><a href="help.html"><b>I've been scammed</b><span>What to do first, in order, and who to call.</span></a></li>
-      <li><a href="breach.html"><b>Check a breach</b><span>Is my email in a leak? And how fast could my password be cracked?</span></a></li>
-      <li><a href="essential-eight.html"><b>Essential Eight</b><span>Eight basics that stop most attacks, with a self-check.</span></a></li>
-      <li><a href="ai-guide.html"><b>Using AI safely</b><span>What not to share with AI tools, and prompts that work.</span></a></li>
-  </ul>
+  <div class="bento">
+    <section class="tile tile--main span-5 tall">
+      <h2><a href="help.html">I've been scammed</a></h2>
+      <p class="sub">Money or card details involved? Call your bank now, on the number on your card. Then:</p>
+      <ol class="checks" data-progress="help">
+        <li>Stop all contact</li>
+        <li>Contact your bank or payment provider</li>
+        <li>Secure your accounts</li>
+        <li>Report it</li>
+        <li>If you shared ID, get support</li>
+        <li>Watch for a second scam</li>
+      </ol>
+      <div class="calls">
+        <a href="tel:1300292371">ReportCyber<b>1300 292 371</b></a>
+        <a href="tel:1800595160">IDCARE, if you shared ID<b>1800 595 160</b></a>
+      </div>
+      <a class="go" href="help.html" id="help-note">Open the full checklist</a>
+    </section>
+    <section class="tile span-4">
+      <h2><a href="breach.html">Check a breach</a></h2>
+      <div class="crack">
+            <label for="crack-input">How fast could a made-up password be cracked?</label>
+            <input id="crack-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="64">
+            <span class="crack-meter"><i id="crack-fill"></i></span>
+            <p class="crack-time" id="crack-time" aria-live="polite">–</p>
+            <p class="crack-tip" id="crack-tip"></p>
+            <button type="button" class="btn btn--quiet" id="crack-try">Try four random words</button>
+          </div>
+      <a class="go" href="breach.html">Is my email in a data leak?</a>
+    </section>
+    <section class="tile span-3">
+      <h2><a href="essential-eight.html">Essential Eight</a></h2>
+      <ul class="e8" data-progress="e8">
+        <li>Application Control</li>
+        <li>Patch Applications</li>
+        <li>Office macros</li>
+        <li>App hardening</li>
+        <li>Admin privileges</li>
+        <li>Patch Operating Systems</li>
+        <li>Multi-factor</li>
+        <li>Regular Backups</li>
+      </ul>
+      <a class="go" href="essential-eight.html" id="e8-note">Check your eight</a>
+    </section>
+    <section class="tile tile--choc span-7">
+      <h2><a href="ai-guide.html">Using AI safely</a></h2>
+      <p class="sub">Never paste these into an AI chat tool:</p>
+      <ul class="never">
+        <li>Passwords and codes</li>
+        <li>Client or patient details</li>
+        <li>Tax File Numbers</li>
+        <li>Contracts and board papers</li>
+      </ul>
+      <a class="go" href="ai-guide.html">What's safe, and prompts that work</a>
+    </section>
+  </div>
 </main>
 <nav class="tabbar" aria-label="Sections">
   <a href="index.html">Today</a>
@@ -71,5 +122,7 @@
 </footer>
 
 <script src="shared.js"></script>
+<script src="crack.js"></script>
+<script src="hubs.js"></script>
 </body>
 </html>
