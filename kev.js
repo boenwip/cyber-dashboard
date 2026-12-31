@@ -14,7 +14,9 @@ var KEV_CAN = [
   ['Use harmful code hidden in the product', [506]],
   ['Get around a built-in protection', [20, 41, 116, 345, 347, 356, 693, 1021]]
 ];
+// The description wins where it says so: the category alone called an iPhone takeover "read its database"
 function kevCan(c) {
+  if (/arbitrary (code|command|OS command)|(code|command) execution|execute (arbitrary |OS |malicious )?(code|command)/i.test(c.description || '')) return KEV_CAN[0][0];
   var n = (c.cwes || []).map(function (w) { return +String(w).replace('CWE-', ''); });
   for (var i = 0; i < KEV_CAN.length; i++) if (KEV_CAN[i][1].some(function (x) { return n.indexOf(x) > -1; })) return KEV_CAN[i][0];
   return 'See the details';
