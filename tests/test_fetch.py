@@ -334,3 +334,24 @@ def test_old_tool_updates_dropped(monkeypatch):
     monkeypatch.setattr(f, "TOOL_FEEDS", [{"name": "Blog", "tool": "Tool", "url": "x"}])
     monkeypatch.setattr(f, "fetch_feed", lambda *a, **k: f.feedparser.FeedParserDict({"entries": [old, new]}))
     assert [u["title"] for u in f.fetch_tool_updates()] == ["New release"]
+
+
+def story(title, hours=1, source="BleepingComputer", tags=("Cyber",), **kw):
+    now = f.datetime.datetime.now(f.datetime.timezone.utc)
+    return dict(title=title, source=source, link="https://example.com/" + title, tags=list(tags),
+                date=f.iso_utc(now - f.datetime.timedelta(hours=hours)), **kw)
+
+
+def test_top_stories_put_australian_breaches_ahead_of_newer_ai_business_news():
+    items = [story("Agentic AI adoption grows", 1, "Dark Reading", ["AI & Tools"]),
+             story("Vim flaw allows command execution", 2),
+             story("Woolworths customers warned after cyber-attack", 40, "iTnews")]
+    assert f.select_top(items)[0]["title"].startswith("Woolworths")
+    assert f.select_featured(items)["title"].startswith("Woolworths")
+
+
+def test_top_stories_limit_one_outlet_and_prefer_recent():
+    items = [story("Flaw %d" % i, i) for i in range(1, 5)] + [story("Old Australian customers breach", 24 * 5, "iTnews")]
+    top = f.select_top(items, 3)
+    assert [s["title"] for s in top] == ["Flaw 1", "Flaw 2", "Old Australian customers breach"]
+    assert f.select_top([]) == [] and f.select_featured([]) is None
