@@ -5,6 +5,22 @@ Format: decision → why. Newest first within each session.
 
 ---
 
+## Session: 2026-11-30 — Live doors
+
+### Hubs do the job, not just point to it
+**Decision:** Stay safe and Learn are grids where each box works on its own (steps, numbers, the crack checker, a quiz) and links on to the full page.
+**Why:** at 1440p the old doors left most of the screen empty and the pages felt generic. The owner compared three mockups (Live doors, Console, Editorial) and chose Live doors.
+
+### The column fills the space beside the rail
+**Decision:** `.with-rail` is `1fr` plus the rail, not a 50rem column pushed apart from it; paragraphs keep a 72ch limit.
+**Why:** `space-between` lined the rail up with the header but left a 300–700px empty band in the middle on wide screens.
+
+### Today's quiz asks yesterday's word
+**Decision:** Learn's quiz question uses the previous day's word, with two other glossary terms as wrong answers.
+**Why:** the word of the day sits in the next box, so asking it would give the answer away.
+
+---
+
 ## Session: 2026-11-24 — AI Guide and Sources restyle
 
 ### Prompts fold away

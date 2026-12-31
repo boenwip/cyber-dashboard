@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="The glossary, the OWASP Top 10s and places to practise, plus a word and a tip for today.">
+<meta name="description" content="A word, a quiz and a tip for today, the OWASP Top 10s and places to practise.">
 <meta property="og:title" content="Learn — pseudosec.">
-<meta property="og:description" content="The glossary, the OWASP Top 10s and places to practise, plus a word and a tip for today.">
+<meta property="og:description" content="A word, a quiz and a tip for today, the OWASP Top 10s and places to practise.">
 <meta property="og:image" content="https://boenwip.github.io/cyber-dashboard/assets/logo/og-image.png">
 <meta property="og:url" content="https://boenwip.github.io/cyber-dashboard/learn.html">
 <meta property="og:type" content="website">
@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="shared.css">
 <link rel="stylesheet" href="swoop.css">
 <link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="hubs.css">
 </head>
 <body>
 
@@ -45,36 +46,56 @@
   </div>
 </header>
 
-<main id="main" class="guide">
+<main id="main" class="guide hub">
   <div class="masthead">
     <h1>Learn</h1>
-    <p>Words, risks and places to practise</p>
+    <p>A word, a quiz and a tip for today, and where to go next.</p>
   </div>
-  <div class="with-rail">
-  <div class="col">
-    <ul class="doors">
-        <li><a href="glossary.html"><b>Glossary</b><span>Cyber security words in plain English, with a quiz.</span></a></li>
-        <li><a href="owasp.html"><b>OWASP Top 10s</b><span>The biggest risks in websites, APIs and AI apps.</span></a></li>
-        <li><a href="practise.html"><b>Practise</b><span>Courses, free tools and safe places to try your skills.</span></a></li>
-    </ul>
-  </div>
-  <aside class="rail">
-    <div class="rail-box today">
-      <p class="rail-head">Word of the day</p>
-      <p class="today-word" id="wotd-term"></p>
-      <p id="wotd-def"></p>
-      <p><a id="wotd-link" href="glossary.html">See it in the glossary</a></p>
-    </div>
-    <div class="rail-box today">
-      <p class="rail-head">Tip of the day</p>
-      <p class="today-tip" id="tip-title"></p>
-      <p id="tip-text"></p>
-      <details class="all-tips">
-        <summary>All ten tips</summary>
-        <ol id="tips"></ol>
-      </details>
-    </div>
-  </aside>
+  <div class="bento">
+    <section class="tile tile--main span-5 tall">
+      <p class="sub">Word of the day</p>
+      <p class="word" id="wotd-term"></p>
+      <p class="word-def" id="wotd-def"></p>
+      <a class="go" id="wotd-link" href="glossary.html">See it in the glossary</a>
+    </section>
+    <section class="tile span-4">
+      <h2><a href="glossary.html">Quick quiz</a></h2>
+      <p class="quiz-q" id="quiz-q"></p>
+      <div class="quiz-opts" id="quiz-opts"></div>
+      <p hidden><span id="quiz-done" aria-live="polite"></span> <a href="glossary.html#quiz">Ten more in the glossary</a></p>
+    </section>
+    <section class="tile tile--choc span-3">
+      <p class="sub">Tip of the day</p>
+      <p class="tip-title" id="tip-title"></p>
+      <p class="sub" id="tip-text"></p>
+    </section>
+    <section class="tile span-4">
+      <h2><a href="owasp.html">OWASP Top 10s</a></h2>
+      <p class="sub">The number one risk on each list:</p>
+      <ul class="ow">
+        <li><code>A01</code><span><a href="owasp.html#web">Broken access control</a> · websites</span></li>
+        <li><code>API1</code><span><a href="owasp.html#api">Broken object level authorisation</a> · APIs</span></li>
+        <li><code>LLM01</code><span><a href="owasp.html#llm">Prompt injection</a> · AI apps</span></li>
+      </ul>
+    </section>
+    <section class="tile span-3">
+      <h2><a href="practise.html">Practise</a></h2>
+      <div class="who-btns" role="group" aria-label="Show me things for">
+        <button type="button" data-who="me" aria-pressed="true">Just me</button>
+        <button type="button" data-who="biz" aria-pressed="false">My business</button>
+        <button type="button" data-who="career" aria-pressed="false">A career</button>
+      </div>
+      <ul class="picks-mini">
+        <li data-for="me"><a href="play.html">Spot the scam</a><span>One message a day, here on pseudosec.</span></li>
+        <li data-for="me biz"><a href="https://www.cyber.gov.au/learn-and-engage" target="_blank" rel="noopener noreferrer">ACSC Learn and Engage</a><span>The government's plain-English guides.</span></li>
+        <li data-for="me"><a href="https://haveibeenpwned.com" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a><span>Is your email in a data breach?</span></li>
+        <li data-for="biz" hidden><a href="https://www.cyberwarden.com.au" target="_blank" rel="noopener noreferrer">Cyber Warden</a><span>Free training for small business owners. About 40 minutes.</span></li>
+        <li data-for="biz" hidden><a href="https://mxtoolbox.com" target="_blank" rel="noopener noreferrer">MXToolbox</a><span>Check your domain's email settings.</span></li>
+        <li data-for="career" hidden><a href="https://tryhackme.com" target="_blank" rel="noopener noreferrer">TryHackMe</a><span>Guided labs in your browser, from the basics up.</span></li>
+        <li data-for="career" hidden><a href="https://picoctf.org" target="_blank" rel="noopener noreferrer">picoCTF</a><span>Beginner puzzles from Carnegie Mellon University.</span></li>
+      </ul>
+      <a class="go" href="practise.html">Everything on Practise</a>
+    </section>
   </div>
 </main>
 <nav class="tabbar" aria-label="Sections">

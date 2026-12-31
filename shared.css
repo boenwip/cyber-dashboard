@@ -122,7 +122,9 @@ body[data-topic="learn"] { --flood: #f5c4e3; }
 .t-acsc  { --m: #6fe0b8; }
 
 /* ── BASE ── */
+/* Short pages keep the footer at the bottom of the screen instead of halfway up it */
 body {
+  display: flex; flex-direction: column; min-height: 100vh;
   background: var(--bg);
   color: var(--text);
   font-family: var(--sans);
@@ -197,6 +199,7 @@ button { font: inherit; color: inherit; }
 .chip--high { background: var(--high-bg); color: var(--high); }
 .chip--adv  { background: var(--adv-bg);  color: var(--adv); }
 
+body > main { flex: 1 0 auto; }
 [id] { scroll-margin-top: calc(var(--hdr) + 16px); }
 
 /* ── FOOTER ── */
@@ -224,8 +227,8 @@ button { font: inherit; color: inherit; }
 .rail { display: grid; gap: 14px; align-content: start; max-width: 50rem; }
 .rail-box { padding: 20px 22px; border-radius: 20px; background: var(--surface); }
 @media (min-width: 1100px) {
-  /* The rail's right edge lines up with the header's */
-  .with-rail { grid-template-columns: minmax(0, 50rem) minmax(17rem, 26rem); justify-content: space-between; column-gap: clamp(40px, 5vw, 120px); }
+  /* The column takes the room the rail doesn't, so there's no empty band between them; the rail's right edge lines up with the header's */
+  .with-rail { grid-template-columns: minmax(0, 1fr) minmax(17rem, 24rem); column-gap: clamp(32px, 3vw, 56px); }
   .rail { position: sticky; top: calc(var(--hdr) + 24px); }
 }
 @media (max-width: 1099px) {
