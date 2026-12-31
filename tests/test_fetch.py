@@ -286,3 +286,51 @@ def test_fallback_skips_ordinary_site_pages():
     for raw in ["ASD Essentials | CGA - Australian Cyber Security", "Submit a Report - Australian Cyber Security",
                 "Glossary - Australian Cyber Security", "Small Business Hub - Australian Cyber Security"]:
         assert f.build_article(f.ACSC_FALLBACK_FEED, entry(raw)) is None
+
+
+# ── December 2026 integrity findings ───────────────────────
+
+TRADE = {"name": "Security Brief Australia", "url": "https://securitybrief.com.au/feed", "trade": True}
+PRESS = {"name": "iTnews", "url": "https://www.itnews.com.au/RSS/rss.ashx"}
+
+
+def test_breaching_a_rule_is_not_a_cyber_story():
+    assert "Cyber" not in f.get_topic_tags("abc victorian election night coverage didn't breach standards")
+    assert "Cyber" not in f.get_topic_tags("high court finds demolition plan breached duty to residents")
+    assert "Cyber" in f.get_topic_tags('nib breach hits "internal document storage system"')
+    assert "Cyber" in f.get_topic_tags("optus breached the privacy act after hackers took customer records")
+
+
+def test_ai_story_needs_security_not_just_threat_or_risk():
+    assert f.get_topic_tags("from ai crash to el niño: five threats to the global economy in 2027") == []
+
+
+def test_vendor_announcements_dropped_from_trade_press_only():
+    assert f.build_article(TRADE, entry("Jurin AI launches offline cybersecurity service for firms")) is None
+    assert f.build_article(TRADE, entry("Meta removes 21,700 scam accounts in Myanmar crackdown")) is not None
+    assert f.build_article(PRESS, entry("AFP launches ransomware taskforce")) is not None
+
+
+def test_newsroom_housekeeping_dropped():
+    assert f.build_article(PRESS, entry("Australian reader callout: tell us your experience with cyber-attacks")) is None
+    assert f.build_article(PRESS, entry("SUPPORT CYBER JOURNALISM")) is None
+
+
+def test_google_news_publisher_suffix_removed_exactly():
+    e = entry("Bank hacked - what we know - ABC News & Headlines – Australian Broadcasting Corporation", source="https://www.abc.net.au")
+    e["source"]["title"] = "ABC News & Headlines – Australian Broadcasting Corporation"
+    assert f.build_article(GNEWS, e)["title"] == "Bank hacked - what we know"
+
+
+def test_kev_name_does_not_repeat_the_vendor():
+    assert f.kev_item({"cveID": "CVE-2026-1", "vendorProject": "Trellix", "product": "Trellix HX Console"})["name"] == "Trellix HX Console"
+
+
+def test_old_tool_updates_dropped(monkeypatch):
+    old, new = entry("Old release"), entry("New release")
+    now = f.datetime.datetime.now(f.datetime.timezone.utc)
+    old["published_parsed"] = (now - f.datetime.timedelta(days=90)).timetuple()
+    new["published_parsed"] = (now - f.datetime.timedelta(days=2)).timetuple()
+    monkeypatch.setattr(f, "TOOL_FEEDS", [{"name": "Blog", "tool": "Tool", "url": "x"}])
+    monkeypatch.setattr(f, "fetch_feed", lambda *a, **k: f.feedparser.FeedParserDict({"entries": [old, new]}))
+    assert [u["title"] for u in f.fetch_tool_updates()] == ["New release"]

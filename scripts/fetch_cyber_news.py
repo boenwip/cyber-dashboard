@@ -83,7 +83,17 @@ BLOCKED_TITLE_KEYWORDS = [
     "bachelor", "bachelorette", "reality tv", "kardashian", "taylor swift",
     "rebel wilson", "celebrity", "actress", "leaked photo", "influencer",
     "tiktok star", "youtube star",
+    # Newsroom housekeeping, not news
+    "reader callout", "tell us your experience", "– cartoon", "- cartoon", "letters - the guardian",
+    "support cyber journalism", "webinar:",
 ]
+
+# Trade press republishes vendor announcements ("X launches Y", "X named a leader"). Applied only to
+# feeds marked "trade": the same words from iTnews or the ABC are usually a real story.
+VENDOR_PR = re.compile(
+    r"\b(launch(es|ed)?|unveils?|introduces|debuts?|rolls out|partners? (with|to)|partnership|teams up"
+    r"|appoints?|hires|promotes|(is )?named|recogni[sz]ed|tops|wins?|awarded|raises \$|secures \$|funding"
+    r"|acquires?|expands|extends|integrates?|achieves|certification|joins|opens)\b", re.I)
 
 def host_matches(link, domains):
     """True if the link's hostname is one of `domains` or a subdomain of one.
@@ -152,11 +162,13 @@ NEWS_FEEDS = [
     # ── Australian Cyber & Tech News (direct RSS — always trusted) ──
     {
         "name": "Australian Cyber Security Magazine",
-        "url": "https://australiancybersecuritymagazine.com.au/feed"
+        "url": "https://australiancybersecuritymagazine.com.au/feed",
+        "trade": True,
     },
     {
         "name": "Security Brief Australia",
-        "url": "https://securitybrief.com.au/feed"
+        "url": "https://securitybrief.com.au/feed",
+        "trade": True,
     },
     {
         "name": "iTnews",
@@ -175,7 +187,8 @@ NEWS_FEEDS = [
     },
     {
         "name": "Risky Business",
-        "url": "https://risky.biz/feeds/risky-business/"
+        "url": "https://risky.biz/feeds/risky-business/",
+        "trusted": True,
     },
     {
         "name": "Dark Reading",
@@ -184,6 +197,16 @@ NEWS_FEEDS = [
     {
         "name": "Krebs on Security",
         "url": "https://krebsonsecurity.com/feed/"
+    },
+    # Direct feeds come before the Google News searches of the same outlets: they carry a real
+    # summary and a direct link, and deduplicate() keeps the first copy.
+    {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/technology/data-computer-security/rss"
+    },
+    {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/feed/"
     },
     # ── Google News: site-scoped queries only (vetted outlets) ──
     {
@@ -219,11 +242,12 @@ NEWS_FEEDS = [
 # prefixes, so these items are marked official with NO threat level — the site
 # shows them as ACSC items without inventing a severity.
 # The search can't be limited to the alerts section by path (alert URLs no longer
-# share one Google indexes), so it searches the whole site by keyword and
+# share one Google indexes), so it searches the whole site for the last 14 days (the
+# alert bar's window; without a limit Google fills its 100 results with old pages) and
 # build_article() keeps only alert-like headlines (ACSC_ALERT_WORDS).
 ACSC_FALLBACK_FEED = {
     "name": "ACSC (via Google News)",
-    "url": "https://news.google.com/rss/search?q=site:cyber.gov.au+(vulnerability+OR+vulnerabilities+OR+exploitation+OR+alert+OR+advisory+OR+risks)&hl=en-AU&gl=AU&ceid=AU:en",
+    "url": "https://news.google.com/rss/search?q=site:cyber.gov.au+when:14d&hl=en-AU&gl=AU&ceid=AU:en",
     "official": True,
     "severity_known": False,
 }
@@ -292,6 +316,7 @@ TOPIC_TAG_RULES = [
             "unauthorised access", "unauthorized access", "credentials",
             "security controls", "zero-day", "spyware", "botnet", "ddos",
             "infostealer", "backdoor", "extortion", "data theft",
+            "security weakness", "security flaw", "code execution",
         ]
     },
     {
@@ -474,13 +499,20 @@ def _keyword_regex(keywords):
     return re.compile(r"(?<![a-z0-9])(?:" + alts + r")(?:s|es|ed|d|ing)?(?![a-z0-9])")
 
 
+# "Breach" of a rule rather than a system ("didn't breach standards", "breached the Privacy Act").
+# Removed before Cyber matching, so the word only counts when something was broken into.
+RULE_BREACH = re.compile(
+    r"\bbreach(?:es|ed|ing)?\s+(?:of\s+)?(?:[\w'’-]+\s+){0,3}?"
+    r"(?:standards?|codes?|contracts?|rules?|laws?|acts?|duty|duties|trust|guidelines|conditions|orders?|bail|regulations?)\b")
+
 for _rule in TOPIC_TAG_RULES:
     _rule["regex"] = _keyword_regex(_rule["keywords"])
 
 # AI news is in scope only when it's about security: attacks, misuse, safety, risk.
 # Product launches and business adoption stories ("agentic AI at work") are not.
 AI_SECURITY_CONTEXT = _keyword_regex([
-    "security", "cyber", "cybersecurity", "attack", "attacker", "threat", "risk",
+    # No bare "threat" or "risk": "five threats to the global economy" is not security news.
+    "security", "cyber", "cybersecurity", "attack", "attacker",
     "safety", "misuse", "abuse", "jailbreak", "prompt injection", "guardrail",
     "rogue", "escape", "containment", "misalignment", "incident", "privacy",
     "vulnerability", "vulnerabilities", "defender",
@@ -488,6 +520,7 @@ AI_SECURITY_CONTEXT = _keyword_regex([
 
 
 def get_topic_tags(combined):
+    combined = RULE_BREACH.sub(" ", combined)
     tags = [rule["tag"] for rule in TOPIC_TAG_RULES if rule["regex"].search(combined)]
     if tags == ["AI & Tools"] and not AI_SECURITY_CONTEXT.search(combined):
         return []
@@ -552,7 +585,7 @@ ACSC_INDEX_PAGES = {"alerts and advisories", "homepage | cyber.gov.au", "report"
 # ("Glossary", "Small Business Hub"). Only headlines that read like an alert are kept.
 ACSC_ALERT_WORDS = re.compile(
     r"vulnerab|exploit|compromise|advisory|alert|threat|malicious|malware|ransomware"
-    r"|risks?\b|protecting|targeting|actors?\b|attack|campaign|breach", re.I)
+    r"|risks?\b|protecting|target(ing|ed)|actors?\b|attack|campaign|breach|scam|impersonat|incident", re.I)
 
 # Publisher suffixes Google News appends to cyber.gov.au headlines
 ACSC_GNEWS_SUFFIX = re.compile(
@@ -575,7 +608,13 @@ def build_article(feed, entry):
         return None
     if feed["url"].startswith("https://news.google.com") and not is_approved_gnews(entry):
         return None
+    # Google News appends " - Publisher" and names that publisher in <source>, so remove exactly that.
+    publisher = (entry.get("source") or {}).get("title", "")
+    if publisher and not official:
+        title = title.removesuffix(" - " + publisher).strip()
     if LISTING_PAGE.search(title):
+        return None
+    if feed.get("trade") and VENDOR_PR.search(title):
         return None
 
     combined = (title + " " + summary).lower()
@@ -664,7 +703,8 @@ def fetch_tool_updates():
                 "date":    parse_date(entry),
             })
 
-    return sort_newest_first(all_updates)
+    # Slow blogs reach back months in five entries; an old release note isn't an update
+    return sort_newest_first(filter_old_articles(all_updates, days=45))
 
 
 # -------------------------------------------------------
@@ -683,6 +723,8 @@ def kev_item(v):
     cve_id = v.get("cveID", "")
     vendor = (v.get("vendorProject") or "").strip()
     product = (v.get("product") or "").strip()
+    if product.lower().startswith(vendor.lower() + " "):   # "Trellix" + "Trellix HX Console"
+        vendor = ""
     desc = (v.get("shortDescription") or v.get("vulnerabilityName") or "").strip()
     return {
         "id":          cve_id,

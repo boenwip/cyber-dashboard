@@ -102,6 +102,21 @@ def test_failed_ai_call_falls_back_to_words(tmp_path):
     assert method == "words"
 
 
+def test_word_fallback_has_the_same_guards_as_the_ai_path(tmp_path, monkeypatch):
+    # 2026-12-29: with the API out of credit, these three became one "2 source" lead story
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    arts = [
+        art("Home Affairs Cyber Incident Forces Government Services Offline", "Australian Cyber Security Magazine", "2026-12-20T01:00:00Z"),
+        art("Jurin AI launches offline cybersecurity service for firms", "Security Brief Australia", "2026-12-28T01:00:00Z"),
+        art("NSW Police takes online services offline following suspected third-party data breach", "Australian Cyber Security Magazine", "2026-12-16T01:00:00Z"),
+    ]
+    assert st.choose_groups(arts, cache_path=str(tmp_path / "g.json")) == ([], "words")
+
+
+def test_an_outlets_direct_and_google_feeds_are_one_outlet():
+    assert st.outlet({"source": "Google News — Guardian AU Cyber"}) == st.outlet({"source": "The Guardian"})
+
+
 # ── Building stories ───────────────────────────────────────
 
 def test_build_stories_collapses_group_and_prefers_direct_feed_as_lead():

@@ -288,7 +288,10 @@ def choose_groups(articles, client=None, cache_path=GROUPS_FILE, month=None):
         groups = ai_groups(articles, client, spend)
     method = "ai"
     if groups is None:
-        groups, method = word_groups(articles), "words"
+        # Same guards as the AI path: one article per outlet, 3-day spread, a shared name
+        groups = validate_groups({"groups": word_groups(articles)}, len(articles), [outlet(a) for a in articles],
+                                 [a.get("date") for a in articles], subject_words(articles))
+        method = "words"
     save_cache(fp, groups, method, articles, cache_path, spend)
     return groups, method
 
@@ -306,8 +309,13 @@ REPUTATION = [
 ]
 
 
+# The Google News search of an outlet we also read directly is the same outlet, not a second source
+SAME_OUTLET = {"Guardian AU Cyber": "The Guardian", "Bleeping Computer AU": "BleepingComputer"}
+
+
 def outlet(a):
-    return a.get("source", "").replace("Google News — ", "")
+    name = a.get("source", "").replace("Google News — ", "")
+    return SAME_OUTLET.get(name, name)
 
 
 def reputation(a):
