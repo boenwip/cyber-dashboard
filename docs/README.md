@@ -126,7 +126,7 @@ It runs on every push to `main` (except docs-only changes), on demand, and on th
 
 | Window (Sydney time, AEST or AEDT) | Schedule |
 |---|---|
-| Weekdays 8am–6:30pm | Every 30 minutes |
+| Weekdays 8am–6:30pm | Every 30 minutes (planned; GitHub skips many runs, so expect a few a day) |
 | Weekends | Every 8 hours |
 
 GitHub runs schedules on a best-effort basis, so gaps can be longer. Actions are pinned to commit SHAs with least-privilege permissions. All dates in the data are ISO 8601 UTC; the browser shows them in Sydney time.

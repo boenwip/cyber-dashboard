@@ -55,7 +55,7 @@ function render(r) {
   text('source', 'From the ' + r.title);
   showCount();
   text('how', 'ASD received ' + r.reports_per_year.toLocaleString('en-AU') + ' cybercrime reports in FY' + r.fy +
-    ', about one every ' + r.report_interval + '. This spreads that rate across the current financial year. Most cybercrime is never reported at all.');
+    ', about one every ' + r.report_interval + '. This spreads that rate across the current financial year. ASD says most cybercrime probably goes unreported.');
   document.getElementById('fy-day').textContent = fyDay();
   document.getElementById('stats').innerHTML = (r.stats || []).map(stat).join('');
   text('crimes', r.top_crimes);

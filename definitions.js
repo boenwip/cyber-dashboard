@@ -7,7 +7,7 @@ var DEFINITIONS = [
   {
     term: "Phishing",
     short: "A scam where attackers pretend to be someone you trust to steal your information.",
-    full: "Phishing is when a cybercriminal sends you a message — usually an email — pretending to be a trusted organisation like your bank, the ATO, or Australia Post. The goal is to trick you into clicking a link, entering your login details, or opening an attachment that installs malware. It remains the number one attack method used against Australians.",
+    full: "Phishing is when a cybercriminal sends you a message — usually an email — pretending to be a trusted organisation like your bank, the ATO, or Australia Post. The goal is to trick you into clicking a link, entering your login details, or opening an attachment that installs malware. Phishing was the most common technique in the incidents ASD's ACSC responded to in FY2025–26, seen in 39% of them.",
     example: "You receive an email from 'anz-secure@anz-alerts.com' asking you to verify your account. The domain isn't really ANZ — it just looks similar.",
     level: "beginner"
   },
@@ -21,7 +21,7 @@ var DEFINITIONS = [
   {
     term: "Two-Factor Authentication",
     short: "A second security check beyond your password — usually a code sent to your phone.",
-    full: "Two-factor authentication (2FA) means logging in requires two things: something you know (your password) and something you have (a code from your phone or authenticator app). Even if a criminal steals your password, they still can't access your account without that second factor. Enabling 2FA on your email and banking accounts is the single most effective thing most Australians can do to improve their security.",
+    full: "Two-factor authentication (2FA) means logging in requires two things: something you know (your password) and something you have (a code from your phone or authenticator app). Even if a criminal steals your password, they still can't access your account without that second factor. Start with your email and banking accounts. A passkey or an authenticator app is stronger than a code sent by text message.",
     example: "After entering your password, your bank sends a 6-digit code to your mobile. You enter that code to complete the login.",
     level: "beginner"
   },
@@ -35,29 +35,29 @@ var DEFINITIONS = [
   {
     term: "Social Engineering",
     short: "Manipulating people into revealing information or taking actions they shouldn't.",
-    full: "Social engineering attacks exploit human psychology rather than technical vulnerabilities. Attackers build trust, create urgency, or exploit authority to get someone to hand over credentials, transfer money, or install software. It's far easier to convince a person to click a link than to hack through a firewall. Most data breaches begin with some form of social engineering.",
+    full: "Social engineering attacks exploit human psychology rather than technical vulnerabilities. Attackers build trust, create urgency, or exploit authority to get someone to hand over credentials, transfer money, or install software. It's far easier to convince a person to click a link than to hack through a firewall.",
     example: "Someone calls your IT department claiming to be a new employee who's locked out. They sound stressed and convincing — and the help desk resets their password without verification.",
     level: "beginner"
   },
   {
     term: "VPN",
     short: "A Virtual Private Network encrypts your internet connection to protect your privacy.",
-    full: "A VPN (Virtual Private Network) creates an encrypted tunnel between your device and the internet. Anyone monitoring your network — like your internet provider, hackers on public Wi-Fi, or your employer — can't see what you're doing. VPNs are especially important on public networks like airport or cafe Wi-Fi. Note: a VPN protects your connection, not your device — it won't stop malware.",
-    example: "Connecting to airport Wi-Fi is risky. With a VPN running, your connection is encrypted and can't be read by others on the same network.",
+    full: "A VPN (Virtual Private Network) creates an encrypted tunnel between your device and the internet. Your internet provider, or anyone snooping on the same Wi-Fi, can't see which sites you visit. The VPN company can, so choose one you trust. Most websites and apps already encrypt what you send, so a VPN is an extra layer rather than a must. It protects your connection, not your device: it won't stop malware or scams.",
+    example: "You connect to airport Wi-Fi with a VPN running. Others on the same network can see that you're using a VPN, but not which sites you visit.",
     level: "beginner"
   },
   {
     term: "Data Breach",
     short: "When private information is accessed, stolen, or exposed without permission.",
-    full: "A data breach occurs when sensitive information — passwords, credit card numbers, health records, personal details — is accessed by someone who shouldn't have it. Breaches can be caused by hacking, insider threats, lost devices, or accidentally leaving data publicly accessible. Australia's Notifiable Data Breaches scheme requires organisations to report significant breaches to the OAIC.",
+    full: "A data breach occurs when sensitive information — passwords, credit card numbers, health records, personal details — is accessed by someone who shouldn't have it. Breaches can be caused by hacking, insider threats, lost devices, or accidentally leaving data publicly accessible. Under Australia's Notifiable Data Breaches scheme, organisations covered by the Privacy Act must tell the OAIC and the people affected when a breach is likely to cause serious harm. Most small businesses (turnover of $3 million or less) aren't covered.",
     example: "A retailer's database is hacked and 2 million customer email addresses and hashed passwords are stolen and posted online.",
     level: "beginner"
   },
   {
     term: "Password Manager",
     short: "An app that securely stores and generates strong passwords for all your accounts.",
-    full: "A password manager stores all your passwords in an encrypted vault, protected by one strong master password. It can generate long, random, unique passwords for every site — so you never reuse passwords. This is critical because password reuse is how a breach at one small site can lead to your bank account being compromised. Recommended options include Bitwarden (free, open-source), 1Password, and Dashlane.",
-    example: "Instead of using 'fluffy2018' everywhere, your password manager generates 'kX$9mP#2nQvL' for each site and remembers it automatically.",
+    full: "A password manager stores all your passwords in an encrypted vault, protected by one strong master password. It can generate long, random, unique passwords for every site — so you never reuse passwords. This is critical because password reuse is how a breach at one small site can lead to your bank account being compromised. Well-known options include Bitwarden (open source, with a free plan) and 1Password (paid). Most phones and browsers also have one built in.",
+    example: "Instead of using 'fluffy2018' everywhere, your password manager generates 'kX$9mP#2nQvL7w@R' for each site and remembers it automatically.",
     level: "beginner"
   },
   {
@@ -77,21 +77,21 @@ var DEFINITIONS = [
   {
     term: "Encryption",
     short: "Scrambling data so only authorised parties can read it.",
-    full: "Encryption transforms readable data into unreadable ciphertext using mathematical algorithms and a key. Only someone with the correct decryption key can reverse it. Modern encryption (AES-256, RSA) is practically unbreakable with current technology. Your banking app, WhatsApp messages, and HTTPS websites all use encryption to protect your data in transit.",
+    full: "Encryption transforms readable data into unreadable ciphertext using mathematical algorithms and a key. Only someone with the correct decryption key can reverse it. Modern encryption such as AES-256, used properly, can't practically be broken today. ASD wants organisations to move off older public-key methods such as RSA by the end of 2030, before quantum computers can break them. Your banking app, WhatsApp messages, and HTTPS websites all use encryption to protect your data in transit.",
     example: "When you send a message on WhatsApp, it's encrypted on your phone and can only be decrypted on the recipient's device — WhatsApp itself can't read it.",
     level: "beginner"
   },
   {
     term: "Business Email Compromise",
     short: "A scam where attackers impersonate executives or suppliers to fraudulently transfer money.",
-    full: "Business Email Compromise (BEC) is one of the most financially damaging cybercrimes. Attackers either hack into or spoof a business email account — often a CEO or financial controller — and instruct an employee to transfer funds urgently. The requests seem legitimate and often come with plausible context. In FY2024–25 BEC fraud with a financial loss made up 15% of cybercrime reports from Australian businesses, and large businesses' total BEC losses rose 138% (ASD Annual Cyber Threat Report 2024–25).",
+    full: "Business Email Compromise (BEC) is one of the most financially damaging cybercrimes. Attackers either hack into or spoof a business email account — often a CEO or financial controller — and instruct an employee to transfer funds urgently. The requests seem legitimate and often come with plausible context. In December 2025 ASD's ACSC found over 400 look-alike domains impersonating Australian construction companies, used to send fraudulent payment emails (ASD Annual Cyber Threat Report 2025–26).",
     example: "An accounts payable officer receives an email appearing to come from the CEO's address: 'I'm in a meeting, can you urgently process this $85,000 payment to our new supplier — details attached.'",
     level: "beginner"
   },
   {
     term: "Multi-Factor Authentication",
     short: "Using two or more different types of proof to verify your identity before login.",
-    full: "Multi-factor authentication (MFA) extends two-factor authentication to potentially include more factors: something you know (password), something you have (phone/token), and something you are (fingerprint, face ID). MFA is the most effective defence against account takeover. The ACSC strongly recommends enabling MFA on all critical accounts — email, banking, cloud storage, and social media.",
+    full: "Multi-factor authentication (MFA) extends two-factor authentication to potentially include more factors: something you know (password), something you have (phone/token), and something you are (fingerprint, face ID). MFA is one of the most effective defences against account takeover. The ACSC recommends turning it on wherever you can, and using a passkey where one is offered. Start with email, banking, cloud storage and social media.",
     example: "Logging into your work system requires your password, then approving a push notification on your phone, then scanning your fingerprint.",
     level: "beginner"
   },
@@ -133,7 +133,7 @@ var DEFINITIONS = [
   {
     term: "Attack Surface",
     short: "The total number of entry points through which an attacker could try to get in.",
-    full: "Your attack surface is everything exposed to potential attackers — every device, application, open port, employee account, and third-party integration. As organisations grow, the attack surface expands. Reducing your attack surface (by removing unused services, applying least privilege, and keeping software updated) is a core principle of defence. Remote work significantly expanded attack surfaces for most Australian organisations.",
+    full: "Your attack surface is everything exposed to potential attackers — every device, application, open port, employee account, and third-party integration. As organisations grow, the attack surface expands. Reducing your attack surface (by removing unused services, applying least privilege, and keeping software updated) is a core principle of defence.",
     example: "A small business with 10 employees has 10 laptops, 10 email accounts, a cloud accounting system, and a website. Each represents a potential entry point.",
     level: "intermediate"
   },
@@ -147,7 +147,7 @@ var DEFINITIONS = [
   {
     term: "Darknet",
     short: "Encrypted, anonymous parts of the internet often used for illegal activity.",
-    full: "The darknet (often called dark web) is a part of the internet that requires special software like Tor to access and is not indexed by search engines. While it has legitimate privacy uses, it's also where stolen data, malware, and criminal services are bought and sold. Australian data breaches frequently result in stolen credentials appearing on darknet marketplaces within days.",
+    full: "The darknet (often called dark web) is a part of the internet that requires special software like Tor to access and is not indexed by search engines. While it has legitimate privacy uses, it's also where stolen data, malware, and criminal services are bought and sold. Details stolen from Australians in data breaches are held to ransom, sold or published online.",
     example: "After a company's database is breached, security researchers find millions of Australian customer records for sale on a darknet forum for $500.",
     level: "intermediate"
   },
@@ -161,7 +161,7 @@ var DEFINITIONS = [
   {
     term: "Supply Chain Attack",
     short: "Attacking a target by first compromising a trusted third-party supplier or tool they use.",
-    full: "Supply chain attacks target the less-secure elements in an organisation's trusted relationships. Rather than attacking a well-defended target directly, criminals compromise a software vendor, managed service provider, or hardware supplier, then use that trusted access to reach the real target. In the 2020 SolarWinds attack, about 18,000 organisations installed a tampered software update; attackers then went after a much smaller set of high-value targets, including US government agencies. Australia's healthcare and government sectors are frequently targeted via this method.",
+    full: "Supply chain attacks target the less-secure elements in an organisation's trusted relationships. Rather than attacking a well-defended target directly, criminals compromise a software vendor, managed service provider, or hardware supplier, then use that trusted access to reach the real target. In the 2020 SolarWinds attack, up to 18,000 organisations installed a tampered software update; attackers then went after a much smaller set of high-value targets, including US government agencies.",
     example: "An accounting firm uses a popular bookkeeping plugin. Attackers compromise the plugin's update server and push malicious code to all 10,000 users simultaneously.",
     level: "intermediate"
   },
@@ -183,13 +183,13 @@ var DEFINITIONS = [
     term: "Brute Force Attack",
     short: "Systematically trying every possible password combination until the correct one is found.",
     full: "Brute force attacks use automated tools to guess passwords by trying every possible combination. Simple passwords can be cracked in seconds with modern hardware. Dictionary attacks use wordlists of common passwords. Credential stuffing uses known password lists. Defences include account lockouts, rate limiting, CAPTCHA, and strong passwords. Length matters most: a long, random, unique password (or passphrase) is impractical to brute force, especially when the site stores passwords with a slow hashing algorithm.",
-    example: "An attacker runs software against a login page, trying 100,000 password combinations per second. The account has no lockout policy and is using 'Summer2024'.",
+    example: "An attacker runs software against a login page, trying thousands of common passwords. The account has no lockout policy and is using 'Summer2024'.",
     level: "beginner"
   },
   {
     term: "Endpoint",
     short: "Any device that connects to a network — laptops, phones, servers, printers.",
-    full: "An endpoint is any device that connects to your network: laptops, desktops, smartphones, tablets, servers, printers, and IoT devices. Each endpoint is a potential entry point for attackers. Endpoint security involves keeping these devices patched, running security software, enforcing encryption, and monitoring for suspicious behaviour. The explosion of remote work has significantly expanded the number of endpoints organisations need to secure.",
+    full: "An endpoint is any device that connects to your network: laptops, desktops, smartphones, tablets, servers, printers, and IoT devices. Each endpoint is a potential entry point for attackers. Endpoint security involves keeping these devices patched, running security software, enforcing encryption, and monitoring for suspicious behaviour.",
     example: "An employee's personal phone connects to the company Wi-Fi to read work email. That phone is now an endpoint — if it's compromised, it could provide access to company resources.",
     level: "beginner"
   },
@@ -203,28 +203,28 @@ var DEFINITIONS = [
   {
     term: "Threat Intelligence",
     short: "Information about current threats, attackers, and attack methods used to improve defences.",
-    full: "Threat intelligence is evidence-based knowledge about threats — who's attacking, how, why, and what they're targeting. It helps organisations prioritise defences, understand their risk landscape, and detect attacks faster. Sources include government agencies like the ACSC, commercial vendors, information sharing groups, and open-source research. Consuming good threat intelligence is what separates reactive security from proactive security.",
+    full: "Threat intelligence is evidence-based knowledge about threats — who's attacking, how, why, and what they're targeting. It helps organisations prioritise defences, understand their risk landscape, and detect attacks faster. Sources include government agencies like the ACSC, commercial vendors, information sharing groups, and open-source research.",
     example: "The ACSC publishes an advisory that a criminal group is actively targeting Australian aged care providers using a specific phishing template — providers can immediately check for and block it.",
     level: "intermediate"
   },
   {
     term: "Vulnerability",
     short: "A weakness in software, hardware, or process that could be exploited by an attacker.",
-    full: "A vulnerability is any weakness that could be exploited. It could be in software code (a bug that allows unexpected behaviour), hardware design, configuration (leaving default passwords), or process (no verification before resetting passwords). Vulnerabilities are assigned CVE numbers and scored by severity. The goal of security is to reduce vulnerabilities and ensure those that exist are mitigated before attackers can exploit them.",
+    full: "A vulnerability is any weakness that could be exploited. It could be in software code (a bug that allows unexpected behaviour), hardware design, configuration (leaving default passwords), or process (no verification before resetting passwords). Publicly known software and hardware flaws are given CVE numbers, and most are scored by severity.",
     example: "An unpatched web server runs Apache 2.4.49. A publicly known vulnerability (CVE-2021-41773) in that version allows attackers to read files outside the web root.",
     level: "intermediate"
   },
   {
     term: "Dark Web Monitoring",
     short: "Scanning darknet forums and markets for stolen data belonging to you or your organisation.",
-    full: "Dark web monitoring services continuously scan illicit forums, marketplaces, and data dumps for your email addresses, credentials, credit card numbers, or company data. When found, you're alerted so you can change passwords and take protective action before attackers exploit the stolen data. Services like HaveIBeenPwned (run by Australian Troy Hunt) provide free personal monitoring.",
+    full: "Dark web monitoring services continuously scan illicit forums, marketplaces, and data dumps for your email addresses, credentials, credit card numbers, or company data. When found, you're alerted so you can change passwords and take protective action before attackers exploit the stolen data. Have I Been Pwned, run by Australian Troy Hunt, will email you for free if your address turns up in a breach it knows about.",
     example: "A dark web monitoring service alerts a business that 200 employee email/password combinations from a third-party tool breach are being sold on a criminal forum.",
     level: "beginner"
   },
   {
     term: "CVE",
     short: "Common Vulnerabilities and Exposures — the standard system for naming security flaws.",
-    full: "CVE (Common Vulnerabilities and Exposures) is a public database of known security vulnerabilities, each assigned a unique identifier (e.g. CVE-2024-12345). Each CVE gets a CVSS score from 0-10 indicating severity. Critical vulnerabilities (9.0+) require immediate attention. The system allows vendors, security teams, and researchers to clearly communicate about specific flaws. The US CISA maintains a Known Exploited Vulnerabilities catalog of CVEs being actively used in attacks.",
+    full: "CVE (Common Vulnerabilities and Exposures) is a public database of known security vulnerabilities, each assigned a unique identifier (e.g. CVE-2024-12345). Most CVEs also get a CVSS score from 0 to 10 indicating severity. Critical vulnerabilities (9.0+) require immediate attention. The system allows vendors, security teams, and researchers to clearly communicate about specific flaws. The US CISA maintains a Known Exploited Vulnerabilities catalog of CVEs being actively used in attacks.",
     example: "You see 'CVE-2024-21413 (CVSS 9.8)' in a security alert. The number identifies the specific flaw; the score tells you it's critical and needs immediate patching.",
     level: "intermediate"
   },
@@ -238,7 +238,7 @@ var DEFINITIONS = [
   {
     term: "Identity Theft",
     short: "When someone uses your personal information to impersonate you for financial gain or fraud.",
-    full: "Identity theft occurs when criminals use your personal information — name, date of birth, Medicare number, driver's licence, Tax File Number — to open accounts, take out loans, access services, or commit fraud in your name. Recovery can take years. Australia's myGovID and Services Australia have specific processes for reporting and recovering from identity theft. Reporting to IDCARE (1800 595 160) is the recommended first step.",
+    full: "Identity theft occurs when criminals use your personal information — name, date of birth, Medicare number, driver's licence, Tax File Number — to open accounts, take out loans, access services, or commit fraud in your name. Recovery can take years. If it happens to you, contact your bank, change your passwords, report it to ReportCyber (cyber.gov.au/report), and ask IDCARE (1800 595 160) for a free recovery plan. If Medicare, Centrelink or myGov details are involved, also call Services Australia's Scams and Identity Theft Helpdesk (1800 941 126).",
     example: "Using details from a data breach, a criminal opens three credit cards in your name and racks up $40,000 in debt before you notice a credit inquiry you didn't make.",
     level: "beginner"
   },
@@ -252,22 +252,22 @@ var DEFINITIONS = [
   {
     term: "DDoS",
     short: "Distributed Denial of Service — overwhelming a server with traffic to make it unavailable.",
-    full: "A Distributed Denial of Service (DDoS) attack floods a target — website, server, or network — with so much fake traffic that it can't respond to legitimate requests. Attacks originate from thousands of compromised devices (a botnet). DDoS attacks are often used against financial services, critical infrastructure, and government. Australian organisations experience DDoS attacks regularly, with attacks becoming larger and more sophisticated each year.",
+    full: "A Distributed Denial of Service (DDoS) attack floods a target — website, server, or network — with so much fake traffic that it can't respond to legitimate requests. Attacks originate from thousands of compromised devices (a botnet). DDoS attacks are often used against financial services, critical infrastructure, and government. Network denial of service featured in 11% of the incidents ASD's ACSC responded to in FY2025–26.",
     example: "A bank's internet banking site receives 10 million fake requests per second from a botnet. The servers can't cope and legitimate customers can't log in.",
     level: "intermediate"
   },
   {
     term: "Essential Eight",
     short: "The ACSC's eight baseline security controls every Australian organisation should implement.",
-    full: "The Essential Eight is the Australian Signals Directorate's (ASD) prioritised set of mitigation strategies to protect against cyber threats. The eight controls are: application control, patch applications, configure Microsoft Office macro settings, user application hardening, restrict admin privileges, patch operating systems, multi-factor authentication, and regular backups. Organisations are assessed against three maturity levels. Non-corporate Commonwealth government entities are required to achieve Maturity Level Two under the Protective Security Policy Framework; other organisations choose a target level based on the threats they face. ASD is evolving the Essential Eight into a broader Essentials series.",
+    full: "The Essential Eight is the Australian Signals Directorate's (ASD) prioritised set of mitigation strategies to protect against cyber threats. The eight controls are: application control, patch applications, configure Microsoft Office macro settings, user application hardening, restrict admin privileges, patch operating systems, multi-factor authentication, and regular backups. Organisations are assessed against three maturity levels. Non-corporate Commonwealth government entities are required to achieve Maturity Level Two under the Protective Security Policy Framework; other organisations choose a target level based on the threats they face. ASD launched its successor, the ASD Essentials, in October 2026 and is maintaining both during the transition.",
     example: "An organisation implements all Essential Eight controls. When ransomware arrives via email, application control blocks it from executing, and recent backups mean no ransom payment is needed.",
     level: "intermediate"
   },
   {
     term: "Secure Password",
     short: "A password that is long, random, and unique to each account.",
-    full: "A secure password is at least 12 characters long, randomly generated, and never reused across different accounts. Length matters more than complexity — 'correct-horse-battery-staple' is stronger than 'P@ssw0rd!'. Passphrases (random words strung together) are both strong and memorable. The ACSC recommends using a password manager to generate and store unique passwords for every account.",
-    example: "'Tr0ub4dor&3' looks complex but is known from a famous comic strip. 'sunfish-trowel-runway-9' is longer, more random, and easier to remember.",
+    full: "A secure password is at least 15 characters long, unpredictable, and never reused across different accounts. Length matters more than symbols: a passphrase of four or more random, unrelated words is both strong and easy to remember, while 'P@ssw0rd!' falls almost instantly. The ACSC recommends a password manager to create and store a different password for every account, and a passkey instead of a password wherever one is offered.",
+    example: "'Tr0ub4dor&3' looks complex but is known from a famous comic strip. 'sunfish-trowel-runway-magnet' is longer, more random, and easier to remember.",
     level: "beginner"
   },
   {
@@ -287,7 +287,7 @@ var DEFINITIONS = [
   {
     term: "Backup",
     short: "Copies of your data stored separately so you can recover from loss or attack.",
-    full: "Regular backups are the most important recovery tool after a cyberattack. The ACSC recommends following the 3-2-1 rule: three copies of data, on two different media types, with one stored offsite. Critically, backups must be tested — many organisations discover their backups don't work properly only when they desperately need them. Ransomware specifically targets and destroys backups to force ransom payment.",
+    full: "Regular backups are the most important recovery tool after a cyberattack. The ACSC recommends following the 3-2-1 rule: three copies of data, on two different media types, with one stored offsite. Critically, backups must be tested — many organisations discover their backups don't work properly only when they desperately need them. Ransomware often goes after backups too, so keep one copy offline.",
     example: "An organisation that follows 3-2-1 backup practices is hit by ransomware. They decline to pay, restore from clean backups, and are operational within 24 hours.",
     level: "beginner"
   },
@@ -308,7 +308,7 @@ var DEFINITIONS = [
   {
     term: "Zero Trust",
     short: "A security model that trusts no one by default — every access request must be verified.",
-    full: "Zero Trust is a security framework built on the principle of 'never trust, always verify'. Rather than assuming anything inside the network is safe, Zero Trust requires continuous verification of every user, device, and connection — regardless of location. It's particularly relevant as more work happens remotely and in the cloud. The Australian Government has set federal agencies a target of moving to Zero Trust by 2030; it is a direction, not a mandate in force today.",
+    full: "Zero Trust is a security framework built on the principle of 'never trust, always verify'. Rather than assuming anything inside the network is safe, Zero Trust requires continuous verification of every user, device, and connection — regardless of location. It's particularly relevant as more work happens remotely and in the cloud. The Australian Government aims to build a zero trust culture across the public service by 2030, and zero trust principles are now part of its security policy for federal agencies.",
     example: "Even after a staff member logs in from the office, every time they access a sensitive system, they must re-authenticate and their device's security posture is checked.",
     level: "intermediate"
   },
@@ -363,9 +363,9 @@ var DEFINITIONS = [
   },
   {
     term: "Essentials Series",
-    short: "ASD's successor to the Essential Eight — baseline security guidance organised by technology environment.",
-    full: "The Essentials series is the Australian Signals Directorate's planned evolution of the Essential Eight. Instead of one set of eight strategies for every organisation, it is organised into chapters for different technology environments. The first, Essentials for enterprise IT, evolves the current Essential Eight, with further chapters to follow. It is grounded in the Information Security Manual (ISM), and ASD expects organisations already using the Essential Eight to find strong alignment with their existing controls.",
-    example: "A council that reached Essential Eight Maturity Level Two keeps its application control, patching and MFA in place — ASD expects those controls to align closely with Essentials for enterprise IT.",
+    short: "ASD's successor to the Essential Eight — prioritised security guidance for different technology environments.",
+    full: "The ASD Essentials is the Australian Signals Directorate's evolution of the Essential Eight, launched on 15 October 2026. Instead of one list of eight strategies, it has a chapter for each technology environment. Three are out: enterprise IT (which evolves the Essential Eight), operational technology, and cloud. It uses priority phases rather than maturity levels. ASD is maintaining both frameworks during the transition, and says work already done on the Essential Eight carries across.",
+    example: "A council that reached Essential Eight Maturity Level Two keeps its application control, patching and MFA in place — ASD says that work supports Essentials for enterprise IT, but a maturity level doesn't convert automatically into an Essentials rating.",
     level: "intermediate"
   },
   {

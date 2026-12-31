@@ -73,14 +73,14 @@
         <li><b>ASD Annual Cyber Threat Report</b><span>Source of every figure on the This year page, always from the most recent report, which the page names. A scheduled check watches for each new report so the figures can be updated when it is published.</span><em>Annual · Manual</em></li>
         <li><b>Product update feeds</b><span>Official release feeds for Google Workspace, Chrome, Microsoft 365 and Claude Code, plus Google News searches for ChatGPT, Canva and Claude news. Shown under Tool updates on All stories.</span><em>Each run · RSS</em></li>
       </ul>
-      <p class="calm">A scheduled GitHub Action fetches the feeds every 30 minutes on weekdays from 8am to 6:30pm Sydney time, and every 8 hours at weekends. GitHub runs schedules when it can, so gaps can be longer. The time of the last update is at the top of Today and at the foot of each page.</p>
+      <p class="calm">A scheduled GitHub Action fetches the feeds every 30 minutes on weekdays from about 8am to 7:30pm Sydney time (an hour earlier outside daylight saving), and every 8 hours at weekends. That is the plan: GitHub often skips scheduled runs, so in practice the site updates a few times a day. The time of the last update is at the top of Today and at the foot of each page.</p>
     </section>
 
     <section class="part" id="estimate">
       <h2>How the This year estimate works</h2>
       <p>The big number on This year is <strong>an estimate, not a count</strong>. It takes how many cybercrime reports ASD received in the year covered by its latest Annual Cyber Threat Report, and runs that same rate from 1 July this financial year. It resets each 1 July, and the rate changes when ASD publishes a new report.</p>
       <ul class="limits">
-        <li>It is <strong>not a live feed of real reports</strong>. It assumes this year matches the last reported year. ASD also notes that most cybercrime is never reported.</li>
+        <li>It is <strong>not a live feed of real reports</strong>. It assumes this year matches the last reported year. ASD also says it's likely that most cybercrime goes unreported.</li>
         <li>The other figures on the page are final figures from that report, not estimates. The page names the report and the financial year they come from.</li>
       </ul>
     </section>
@@ -90,7 +90,7 @@
       <ul class="limits">
         <li><strong>One entry per story.</strong> When several outlets report the same news, it's shown once, led by the most reputable outlet (official sources first), with the others listed underneath. Follow-ups that add something new stay separate, and one outlet's articles are never merged. An AI model (Claude Sonnet, by Anthropic) sees the week's headlines and first sentences and is asked only which are the same news. It writes nothing that appears on the site, its answer is checked before use, and spending is capped at US$4 a month. Without it, a strict headline match is used.</li>
         <li><strong>Threat levels</strong> (Critical, High, Advisory) appear only on ACSC items, taken from the ACSC's own alert titles. Other stories have no level: guessing severity from headline words proved unreliable.</li>
-        <li><strong>Topic tags</strong> (Scams, Compliance, AI and tools and so on) are matched from keywords and are sometimes wrong. Apart from grouping coverage, no AI is used: every word on the site comes from the original source or was written by hand.</li>
+        <li><strong>Topic tags</strong> (Scams, Compliance, AI and tools and so on) are matched from keywords and are sometimes wrong. AI is not used to write or rewrite news: headlines and summaries come from the original source. The guides, glossary and puzzles were edited and fact-checked with AI help, against the official sources they link to.</li>
       </ul>
     </section>
 

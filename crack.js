@@ -49,7 +49,7 @@ function crackWords(s) {
 }
 
 function crackTip(pw, s) {
-  if (!pw) return 'Try a made-up password, or three random words.';
+  if (!pw) return 'Try a made-up password, or four random words.';
   if (s < 86400 && CRACK_COMMON.some(function (w) { return pw.toLowerCase().indexOf(w) > -1; }))
     return 'That contains one of the most common passwords. Attackers try those first, with numbers and symbols added.';
   if (pw.length < 12) return 'Make it longer. Length counts for more than symbols.';

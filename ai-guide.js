@@ -14,7 +14,7 @@ var CATS = [
 ];
 
 // Shared lines, so safety wording is written (and fact-checked) once.
-// Contacts verified September 2026: cyber.gov.au/report, scamwatch.gov.au,
+// Contacts verified January 2027: cyber.gov.au/report, scamwatch.gov.au,
 // IDCARE 1800 595 160, Australian Cyber Security Hotline 1300 292 371 (1300 CYBER1).
 var AU_HELP = 'If I need to report this or get help in Australia, tell me which of these fit: my bank (using the number on my card or its official app), ReportCyber (cyber.gov.au/report), Scamwatch (scamwatch.gov.au), IDCARE (1800 595 160) or the Australian Cyber Security Hotline (1300 292 371).';
 var NO_NUMBERS = 'Don\'t give me phone numbers or links for any other organisation — tell me to find their official contact details myself.';
@@ -92,7 +92,7 @@ var PROMPTS = [
   {
     cat: 'staying-safe', audience: 'all',
     title: 'Help me set up strong passwords',
-    prompt: 'Explain how to make strong passwords, in plain English for someone who isn\'t technical. Base it on the Australian Cyber Security Centre\'s advice to use passphrases — four or more random words, at least 15 characters. Cover what to avoid, why reusing passwords is risky, and the easiest way to manage lots of them. Practical advice I\'ll actually follow, under 200 words.'
+    prompt: 'Explain how to make strong passwords, in plain English for someone who isn\'t technical. Base it on the Australian Cyber Security Centre\'s advice: use a passkey where one is offered, otherwise a different password for every account, at least 15 characters long, such as four or more random, unrelated words. Cover what to avoid, why reusing passwords is risky, and the easiest way to manage lots of them. Practical advice I\'ll actually follow, under 200 words.'
   },
   {
     cat: 'staying-safe', audience: 'all',

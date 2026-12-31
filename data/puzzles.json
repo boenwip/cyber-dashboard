@@ -21,7 +21,7 @@
     },
     {
       "channel": "sms",
-      "from": "AusPost",
+      "from": "Unverified",
       "time": "2:15 pm",
       "body": [
         { "t": "Your parcel is on hold " },
@@ -35,7 +35,7 @@
       "giveaways": [
         "It doesn't name you, the sender or the parcel. Scams are sent to thousands of numbers at once.",
         "Australia Post doesn't text you asking for payment or personal details.",
-        "The link isn't auspost.com.au. Sender names like \"AusPost\" can be faked, so the name alone proves nothing."
+        "The link isn't auspost.com.au. The sender shows as \"Unverified\" too: since July 2026, Australian phones show that when a business name isn't registered."
       ]
     },
     {
@@ -137,7 +137,7 @@
     },
     {
       "channel": "sms",
-      "from": "Bank Alert",
+      "from": "Unverified",
       "time": "6:48 am",
       "body": [
         { "t": "A new device was added to your account " },
@@ -150,7 +150,7 @@
       "answer": "scam",
       "giveaways": [
         "A precise time makes it feel real. That detail is easy to make up.",
-        "The number to call is in the message itself. Call the number on the back of your card instead.",
+        "The number to call is in the message itself, and the sender shows as \"Unverified\", not your bank. Call the number on the back of your card instead.",
         "Telling you not to log in stops you seeing that nothing is wrong. Banks want you to check your account."
       ]
     }
