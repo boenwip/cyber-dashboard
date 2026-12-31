@@ -4,6 +4,22 @@ Decisions and changes, most recent first. The git log tells you *what* changed. 
 
 ---
 
+## January 2027 — Facelift: ink and blue
+
+**Changed**
+- New look on every page: ink header, cool light page, white panels, one blue. The colour has jobs now. Blue can be pressed, orange is Get help (and the logo's cursor), red, amber and green are statuses and always come with a word
+- Shape says what a thing is: pill = filter, rounded box = button, small box = label, underline = tab. `.btn`, `.pill`, `.tag`, `.panel` and `.go` live in shared.css and every page uses them
+- Each section shows its own pages as tabs under the header, so no page is hidden behind another
+- Today: the lead story with other outlets' versions of it, four more beside it, then a tip, three exploited flaws and today's message
+- Exploited: two tables (phones, browsers and computers first, business software second), what each flaw lets attackers do in plain words, and a link to the maker's fix. Several flaws in one product on one day are one row
+- Spot the scam: on a real message, the numbered parts are green, not red
+
+**Added**
+- "It's already leaked. So what's the point?" (`leaked.html`): pick what was taken, see what it can and can't be used for, and what to do. Checked against OAIC, ATO and passport office pages on 1 January 2027
+- Skip link, icons on the phone tab bar, and `data/cve.json` fields `home`, `cwes` and `fix`
+
+---
+
 ## January 2027 — Review: fixes to feeds, facts and notices
 
 **Fixed**

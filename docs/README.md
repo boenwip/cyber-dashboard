@@ -18,6 +18,7 @@ PseudoSec is a cyber security dashboard built for Australians — whether you're
 | **All stories** (`stories.html`) | Every story, newest first, grouped by day, with topic filters. |
 | **This year** (`year.html`) | ASD's annual report in plain numbers: an estimate of reports since 1 July, the headline figures, breakdowns and what it says about AI. |
 | **I've been scammed** (`help.html`) | What to do first, in order, and who to call. |
+| **Already leaked?** (`leaked.html`) | Pick what was taken; see what it can be used for and what to do. |
 | **Check a breach** (`breach.html`) | The Have I Been Pwned check and what to do if your email is in a breach. |
 | **Essential Eight** (`essential-eight.html`) | ASD's eight baseline controls, in plain English, and what each one stops. |
 | **Glossary** (`glossary.html`) | Cyber security words, searchable A to Z. |

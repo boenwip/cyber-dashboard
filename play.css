@@ -29,8 +29,11 @@
 .answered .seg:not(.got):hover { background: none; }
 .seg.missed { text-decoration: underline dashed var(--crit); text-decoration-thickness: .09em; text-underline-offset: .16em; }
 .fake-link { text-decoration: underline; text-decoration-thickness: .05em; text-underline-offset: .12em; overflow-wrap: anywhere; }
-.seg sup { display: inline-grid; place-items: center; min-width: 1.5em; height: 1.5em; margin-left: .3em; border-radius: 99px; background: var(--partner); color: var(--on-partner); font: 600 .46em var(--sans); letter-spacing: 0; vertical-align: .55em; }
+.seg sup { display: inline-grid; place-items: center; min-width: 1.5em; height: 1.5em; margin-left: .3em; border-radius: 99px; background: var(--partner); color: var(--on-partner); font: 600 12px var(--sans); letter-spacing: 0; vertical-align: .55em; }
 .seg.missed sup { background: var(--crit); color: var(--surface); }
+/* A real message: the numbered parts are reasons to trust it, not mistakes */
+.was-real .seg.missed { text-decoration-color: var(--good); }
+.was-real .seg.missed sup { background: var(--good); }
 
 /* Swoop perches on the message, top right */
 .swoop { position: absolute; right: 28px; top: 0; z-index: 5; width: clamp(56px, 4.4vw, 76px); transform: translateY(-86%); }

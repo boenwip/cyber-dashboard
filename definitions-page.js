@@ -78,10 +78,10 @@ function renderDefs() {
 
 function filterLevel(level, btn) {
   currentLevel = level;
-  document.querySelectorAll('.def-lvl-btn').forEach(function(b) {
-    b.classList.remove('def-lvl-btn--active');
+  document.querySelectorAll('.pill[data-level]').forEach(function(b) {
+    b.setAttribute('aria-pressed', 'false');
   });
-  btn.classList.add('def-lvl-btn--active');
+  btn.setAttribute('aria-pressed', 'true');
   renderDefs();
 }
 
@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', function() {
   var letter = location.hash.indexOf('#letter-') === 0 && document.getElementById(location.hash.slice(1));
   if (letter) letter.scrollIntoView();
 
-  document.querySelectorAll('.def-lvl-btn').forEach(function(btn) {
+  document.querySelectorAll('.pill[data-level]').forEach(function(btn) {
     btn.addEventListener('click', function() { filterLevel(btn.dataset.level, btn); });
   });
 });

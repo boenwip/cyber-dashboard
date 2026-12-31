@@ -13,7 +13,7 @@
 .tile--main .go { color: inherit; }
 .tile--main .sub { color: inherit; }
 .tile--main :focus-visible { outline-color: var(--on-main); }
-.span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; } .span-5 { grid-column: span 5; } .span-7 { grid-column: span 7; }
+.span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; } .span-5 { grid-column: span 5; } .span-7 { grid-column: span 7; } .span-12 { grid-column: 1 / -1; }
 .tall { grid-row: span 2; }
 
 /* I've been scammed: the steps, ticked if you've started them on the full page */
@@ -43,6 +43,7 @@
 /* Learn */
 .word { font-size: clamp(36px, 3.4vw, 58px); font-weight: 700; line-height: 1; letter-spacing: -.035em; overflow-wrap: anywhere; }
 .word-def { max-width: 40ch; font-size: 20px; line-height: 1.4; }
+.word-more { max-width: 62ch; margin-top: 8px; line-height: 1.6; }
 .quiz-q { font-size: clamp(17px, 1.2vw, 20px); font-weight: 600; }
 .quiz-opts { display: flex; flex-wrap: wrap; gap: 8px; }
 .quiz-opts button { min-height: 44px; padding: 0 16px; border: 1px solid var(--border2); border-radius: var(--r-btn); background: var(--surface); color: var(--text); font: 600 15px var(--sans); cursor: pointer; }

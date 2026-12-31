@@ -745,7 +745,7 @@ def kev_item(v):
     return {
         "id":          cve_id,
         "name":        name,
-        "home":        bool(HOME_PRODUCT.search(name)),
+        "home":        bool(HOME_PRODUCT.search(name)) and "Internet Information Services" not in desc,
         "cwes":        v.get("cwes") or [],
         "fix":         vendor_fix(v.get("notes")),
         "description": truncate(desc, 400),

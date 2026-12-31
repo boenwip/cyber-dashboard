@@ -56,20 +56,45 @@
   <div class="masthead">
     <h1>Today in Australian cyber security</h1>
     <p id="date"></p>
+    <button type="button" class="swoop" id="swoop"><span class="bird"></span></button>
   </div>
   <a class="alert" id="alert" target="_blank" rel="noopener noreferrer" hidden></a>
-  <div class="tiles" id="tiles">
+  <div class="front">
     <div class="lead-wrap">
-      <button type="button" class="swoop" id="swoop"><span class="bird"></span></button>
-      <div class="tile lead" id="lead">Loading today's stories…</div>
+      <article class="lead" id="lead">Loading today's stories…</article>
+      <section class="band">
+        <div>
+          <h2>"My details are already leaked. What's the point?"</h2>
+          <p>Fair question. Some leaked details can be switched off, and some can be blocked. Pick what was taken and see what's left to do.</p>
+        </div>
+        <a class="btn" href="leaked.html">Pick what was leaked</a>
+      </section>
     </div>
+    <section class="panel also">
+      <h2>Also today</h2>
+      <ol id="also"></ol>
+      <a class="go" href="stories.html">All stories this week</a>
+    </section>
   </div>
-  <div class="onward">
-    <a class="all" href="stories.html">All stories</a>
-    <a class="chip-link" id="on-cve" href="exploited.html">Exploited bugs</a>
-    <a class="chip-link" href="play.html">Today's puzzle</a>
-    <a class="chip-link" id="on-year" href="year.html">This year's reports</a>
+  <div class="mods">
+    <section class="panel mod">
+      <h2>Do this today</h2>
+      <p class="mod-lead" id="tip-title"></p>
+      <p id="tip-text"></p>
+      <a class="go" href="safe.html">More ways to stay safe</a>
+    </section>
+    <section class="panel mod">
+      <h2>Attackers are using these now</h2>
+      <ul class="kev-mini" id="kev-mini"><li>Loading…</li></ul>
+      <a class="go" id="on-cve" href="exploited.html">See every exploited flaw</a>
+    </section>
+    <section class="panel mod">
+      <h2>Real or scam?</h2>
+      <blockquote class="sms" id="sms"></blockquote>
+      <a class="btn" href="play.html">Decide</a>
+    </section>
   </div>
+  <p class="done">That's today. You're caught up. <a class="go" id="on-year" href="year.html">See the year so far</a></p>
 </main>
 <nav class="tabbar" aria-label="Sections">
   <a href="index.html" aria-current="page">Today</a>
@@ -95,6 +120,8 @@
 
 <script src="shared.js"></script>
 <script src="swoop.js"></script>
+<script src="tips.js"></script>
+<script src="kev.js"></script>
 <script src="landing.js"></script>
 </body>
 </html>

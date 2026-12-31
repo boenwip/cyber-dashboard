@@ -1,5 +1,5 @@
-/* landing.js — pseudosec. The home page: today's top 5 stories, the ACSC alert when there
-   is one, and Swoop the lookout. Requires shared.js (esc, safeUrl, formatDate, parseDate, SYDNEY). */
+/* landing.js — pseudosec. The home page: today's top 5 stories, the ACSC alert when there is
+   one, a tip, three exploited flaws, today's puzzle, and Swoop the lookout. Requires shared.js, tips.js, kev.js, swoop.js. */
 
 // The old home page's #topic links now live on their own pages
 if (location.hash === '#scams') location.replace('play.html');
@@ -58,22 +58,29 @@ function metaLine(s) {
   var n = outlets(s);
   return esc(sourceName(s.source)) + ', ' + esc(formatDate(s.latest || s.date)) + (n > 1 ? ', covered by ' + n + ' outlets' : '');
 }
-function tile(s, cls, inner) {
-  return '<a class="tile ' + cls + ' t-' + topic(s).key + '" href="' + safeUrl(s.link) + '" target="_blank" rel="noopener noreferrer">' + inner + '</a>';
+function storyLink(s) { return '<a href="' + safeUrl(s.link) + '" target="_blank" rel="noopener noreferrer">' + esc(headline(s.title, s.source)) + '</a>'; }
+function topicTag(s) { return '<span class="topic t-' + topic(s).key + '">' + esc(topic(s).label) + '</span>'; }
+// How other outlets told it: a second opinion on the lead story
+function alsoCovered(s) {
+  var c = (s.coverage || []).filter(function (x) { return safeUrl(x.link); }).slice(0, 3);
+  return c.length ? '<div class="covered"><b>Also covered by</b><ul>' + c.map(function (x) {
+    return '<li>' + esc(sourceName(x.source)) + ': ' + storyLink(x) + '</li>';
+  }).join('') + '</ul></div>' : '';
 }
+// A breach story gets a way to act on it
+function isBreach(s) { return /\b(breach|leak(ed|s)?|stolen|data theft)\b/i.test(s.title || ''); }
 
 // The pipeline picks and orders the top 5 (select_top in fetch_cyber_news.py); without it, the newest
 function renderTop(items, links) {
   var picked = (links || []).map(function (l) { return items.filter(function (s) { return s.link === l; })[0]; }).filter(Boolean);
-  var top = (picked.length ? picked : items).slice(0, 5), lead = top[0];
-  if (!lead) { document.getElementById('lead').textContent = 'No stories this week.'; return; }
-  document.getElementById('lead').outerHTML = tile(lead, 'lead',
-    '<span class="topic">' + esc(topic(lead).label) + '</span><h2>' + esc(headline(lead.title, lead.source)) + '</h2>' +
-    (hasSummary(lead) ? '<p>' + esc(lead.summary) + '</p>' : '') + '<small>' + metaLine(lead) + '</small>');
-  document.getElementById('tiles').insertAdjacentHTML('beforeend', top.slice(1).map(function (s, i) {
-    return tile(s, '', '<span class="tile-top"><span class="n">' + (i + 2) + '</span><span class="topic">' + esc(topic(s).label) + '</span></span>' +
-      '<h3>' + esc(headline(s.title, s.source)) + '</h3><small>' + metaLine(s) + '</small>');
-  }).join(''));
+  var top = (picked.length ? picked : items).slice(0, 5), lead = top[0], el = document.getElementById('lead');
+  if (!lead) { el.textContent = 'No stories this week.'; return; }
+  el.innerHTML = topicTag(lead) + '<h2>' + storyLink(lead) + '</h2>' +
+    (hasSummary(lead) ? '<p>' + esc(lead.summary) + '</p>' : '') + '<small>' + metaLine(lead) + '</small>' + alsoCovered(lead) +
+    (isBreach(lead) ? '<a class="btn btn--quiet" href="leaked.html">Were you in a breach? What to do</a>' : '');
+  document.getElementById('also').innerHTML = top.slice(1).map(function (s) {
+    return '<li><h3>' + storyLink(s) + '</h3><small>' + topicTag(s) + ' ' + metaLine(s) + '</small></li>';
+  }).join('');
 }
 
 function findAlert(items) {
@@ -89,16 +96,22 @@ function showAlert(a) {
     (a.date ? '<time>' + esc(formatDate(a.date)) + '</time>' : '');
 }
 
-// The one quiet line onward
-function renderOnward(cves, report) {
-  var fresh = cves.filter(function (c) { return within(parseDate(c.date_added + 'T00:00:00Z'), 7); }).length;
-  document.getElementById('on-cve').textContent = fresh ? fresh + ' newly exploited ' + (fresh === 1 ? 'bug' : 'bugs') : 'Exploited bugs';
+// Three flaws: anything recent in a phone, browser or home computer first, then the newest
+function renderKev(cves) {
+  var rows = kevRows(cves), near = rows.filter(function (r) { return r.home && within(parseDate(r.added + 'T00:00:00Z'), 21); });
+  var show = near.concat(rows.filter(function (r) { return near.indexOf(r) < 0; })).slice(0, 3);
+  document.getElementById('kev-mini').innerHTML = show.length ? show.map(function (r) {
+    return '<li><b>' + esc(r.name) + '</b><span>' + (r.home ? 'Phones and computers' : 'Business software') + ', added ' + esc(kevDay(r.added)) + '</span></li>';
+  }).join('') : '<li>The list is unavailable right now.</li>';
+}
+
+function renderYear(report) {
   if (!report) return;
   var month = +new Intl.DateTimeFormat('en-AU', { timeZone: SYDNEY, month: 'numeric' }).format(new Date());
   var year = +new Intl.DateTimeFormat('en-AU', { timeZone: SYDNEY, year: 'numeric' }).format(new Date());
   var start = new Date((month >= 7 ? year : year - 1) + '-07-01T00:00:00+10:00');
   var n = Math.floor((Date.now() - start) / 1000 * report.reports_per_year / (365.25 * 86400));
-  document.getElementById('on-year').textContent = n.toLocaleString('en-AU') + ' reports this year';
+  document.getElementById('on-year').textContent = 'About ' + n.toLocaleString('en-AU') + ' cybercrime reports so far this financial year';
 }
 
 function getJson(p) { return fetch(p, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(p); return r.json(); }); }
@@ -116,6 +129,13 @@ document.addEventListener('DOMContentLoaded', function () {
     showAlert(a);
     initSwoop(moodFor(a));
   }).catch(function () { var l = document.getElementById('lead'); if (l) l.textContent = 'News is unavailable right now.'; });
-  Promise.all([getJson('data/cve.json').catch(function () { return { items: [] }; }), getJson('data/annual_report.json').catch(function () { return null; })])
-    .then(function (r) { renderOnward(r[0].items || [], r[1]); });
+  var tip = pickForToday(TIPS);
+  document.getElementById('tip-title').textContent = tip[0];
+  document.getElementById('tip-text').textContent = tip[1];
+  getJson('data/cve.json').then(function (d) { renderKev(d.items || []); }, function () { renderKev([]); });
+  getJson('data/annual_report.json').then(renderYear, function () {});
+  getJson('data/puzzles.json').then(function (d) {
+    var p = d.items[(puzzleNumber() - 1) % d.items.length], text = p.body.map(function (seg) { return seg.t; }).join('');
+    document.getElementById('sms').innerHTML = '<b>' + esc(p.from) + '</b>' + esc(text.length > 170 ? text.slice(0, 170).replace(/\s+\S*$/, '') + '…' : text);
+  }).catch(function () { document.getElementById('sms').textContent = 'A new message every day. Real, or a scam?'; });
 });

@@ -4,7 +4,7 @@ One job per page. The menu groups pages by what the reader came to do.
 
 ## Menu
 
-Desktop: **Today, Play, Stay safe, Learn**, plus a **Get help** button (orange) at the right.
+Desktop: **Today, Play, Stay safe, Learn**, plus a **Get help** button (orange) at the right. Under it, each section's own pages as tabs.
 Phone tab bar: **Today, Play, Stay safe, Learn, Help**. "More" goes away.
 
 ## Pages
@@ -18,6 +18,7 @@ Phone tab bar: **Today, Play, Stay safe, Learn, Help**. "More" goes away.
 | Play | Spot the scam | `play.html` | Today's puzzle | Dashboard Scams tab | Done |
 | Stay safe | Stay safe | `safe.html` | Four doors, nothing else | New | Done |
 | Stay safe | I've been scammed | `help.html` | What to do first, and who to call | Resources: Report a scam | Done |
+| Stay safe | Already leaked? | `leaked.html` | My details are out there, so what's the point? | New | Done |
 | Stay safe | Check a breach | `breach.html` | Is my email in a leak? | Resources: breach check | Done |
 | Stay safe | Essential Eight | `essential-eight.html` | The eight basics, in plain English | Reference: Essential Eight | Done |
 | Stay safe | Using AI safely | `ai-guide.html` | What not to share, writing prompts, prompt library | (now) | Restyle |
