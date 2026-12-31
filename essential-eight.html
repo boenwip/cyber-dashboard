@@ -52,33 +52,33 @@
   </div>
   <div class="with-rail">
   <div class="col">
-    <p>The Essential Eight — the Australian Signals Directorate's baseline cyber security controls for Australian organisations. Not a compliance checkbox — a prioritised set of mitigations designed to prevent the most common attacks. ASD's maturity model has three levels; organisations choose a target level based on the threats they face, and non-corporate Commonwealth entities must reach Maturity Level Two.</p>
-    <p><strong>Changing to the Essentials series.</strong> ASD is evolving the Essential Eight into a broader Essentials series, starting with <em>Essentials for enterprise IT</em>, with further chapters to follow. ASD expects organisations already using the Essential Eight to find strong alignment with their existing controls. The Essential Eight remains current for now.</p>
-    <p class="acts"><a class="btn" href="https://www.cyber.gov.au/essential-eight" target="_blank" rel="noopener noreferrer">Read ASD's guide</a> <a class="btn btn--quiet" href="https://www.cyber.gov.au/news/consultation-on-evolution-of-essential-eight" target="_blank" rel="noopener noreferrer">How it's changing</a></p>
+    <p>The Essential Eight is the Australian Signals Directorate's (ASD) baseline set of cyber security controls for organisations, chosen to stop the most common attacks. ASD's maturity model has three levels; organisations choose a target level based on the threats they face, and non-corporate Commonwealth entities must reach Maturity Level Two.</p>
+    <p><strong>Its successor is out.</strong> On 15 October 2026 ASD launched the <em>ASD Essentials</em>, with three chapters: enterprise IT (which evolves the Essential Eight), operational technology, and cloud. ASD is maintaining both during the transition, and says work already done on the Essential Eight carries across. Keep meeting any Essential Eight obligations you have until your regulator says otherwise.</p>
+    <p class="acts"><a class="btn" href="https://www.cyber.gov.au/essential-eight" target="_blank" rel="noopener noreferrer">Read ASD's guide</a> <a class="btn btn--quiet" href="https://www.cyber.gov.au/essentials" target="_blank" rel="noopener noreferrer">See the ASD Essentials</a></p>
     <ol class="steps" data-track="e8" data-label="We do this">
       <li>
         <h2>Application Control</h2>
-        <p>Only allow approved applications to run on your systems. Executables, scripts, libraries — if they're not on the approved list, they don't run. Stops malware and unauthorised software before it can execute. One of the most effective controls against malware — unapproved programs, including most ransomware, simply can't run.</p>
+        <p>Only allow approved applications to run on your systems. Executables, scripts, libraries — if they're not on the approved list, they don't run. Unapproved programs, including most ransomware, simply can't start.</p>
         <p class="prevents">Stops: malware execution, ransomware, unauthorised software</p>
       </li>
       <li>
         <h2>Patch Applications</h2>
-        <p>Keep applications updated — particularly internet-facing software and anything that handles files or content (browsers, Office, PDF readers). Most attacks exploit known vulnerabilities with available patches. If a patch exists and you haven't applied it, attackers know exactly where to look.</p>
+        <p>Keep applications updated — particularly internet-facing software and anything that handles files or content (browsers, Office, PDF readers). Once a patch is out, attackers know exactly where to look: ASD says some flaws are exploited within 48 hours. Critical flaws in internet-facing services should be patched within 48 hours.</p>
         <p class="prevents">Stops: exploitation of known vulnerabilities in third-party software</p>
       </li>
       <li>
         <h2>Configure Microsoft Office Macro Settings</h2>
-        <p>Restrict or disable macros in Office files — particularly macros from the internet. Malicious macros embedded in Word documents and Excel spreadsheets are one of the most common malware delivery methods. Users rarely need them. Blocking untrusted macros removes a major attack vector with minimal business impact.</p>
+        <p>Restrict or disable macros in Office files — particularly macros from the internet. Macros are small programs inside Word and Excel files, and attackers have long used them to deliver malware. Most people never need them, so turn them off for everyone who doesn't have a business reason.</p>
         <p class="prevents">Stops: macro-based malware, ransomware delivered via email attachments</p>
       </li>
       <li>
         <h2>User Application Hardening</h2>
-        <p>Block high-risk features in the applications your people use every day. Stop web browsers processing Java and web ads from the internet, remove Internet Explorer 11, block Office and PDF software from launching other programs, and switch off legacy components like .NET Framework 3.5 and PowerShell 2.0. Reduces the attack surface of your most-used software.</p>
+        <p>Block high-risk features in the applications your people use every day. Stop web browsers processing Java and web ads from the internet, remove Internet Explorer 11, block Office and PDF software from launching other programs, and switch off legacy components like .NET Framework 3.5 and PowerShell 2.0.</p>
         <p class="prevents">Stops: drive-by downloads, malvertising, browser-based exploits</p>
       </li>
       <li>
         <h2>Restrict Administrative Privileges</h2>
-        <p>Give people only the access they need to do their job. No standing admin accounts for day-to-day work — use a separate privileged account when needed and log off after. Admin accounts are the keys to the kingdom. An attacker who compromises a standard user account gets far less than one who compromises an admin. Fewer admins, narrower blast radius.</p>
+        <p>Give people only the access they need to do their job. No standing admin accounts for day-to-day work — use a separate privileged account when needed and log off after. An attacker who takes over a standard account gets far less than one who takes over an admin.</p>
         <p class="prevents">Stops: privilege escalation, lateral movement, damage from compromised accounts</p>
       </li>
       <li>
@@ -88,12 +88,12 @@
       </li>
       <li>
         <h2>Multi-factor Authentication</h2>
-        <p>Require more than a password to log in — a second factor like an authenticator app, hardware token, or passkey. MFA stops the vast majority of credential-based attacks, even when passwords have been stolen, guessed, or phished. Apply it everywhere: email, remote access, cloud services, and critical systems. Password alone is no longer sufficient.</p>
+        <p>Require more than a password to log in — a second factor like an authenticator app, hardware token, or passkey. A stolen or guessed password is then not enough on its own. Apply it everywhere: email, remote access, cloud services, and critical systems. Choose passkeys or security keys where you can: they resist phishing, which codes don't, and Maturity Level Two requires phishing-resistant MFA.</p>
         <p class="prevents">Stops: account compromise from stolen or phished credentials</p>
       </li>
       <li>
         <h2>Regular Backups</h2>
-        <p>Regular, tested, offline backups of important data, software, and system configuration. The difference between a ransomware incident and a ransomware disaster is whether you can restore. Backups must be disconnected from the network (so ransomware can't encrypt them too) and regularly tested (so you know they work before you need them).</p>
+        <p>Back up important data, software and settings regularly. Keep a copy offline or locked against changes, so ransomware can't encrypt it too, and test restoring so you know it works before you need it.</p>
         <p class="prevents">Stops: unrecoverable data loss, ransomware leverage, extended downtime</p>
       </li>
     </ol>

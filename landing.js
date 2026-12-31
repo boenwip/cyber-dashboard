@@ -50,34 +50,29 @@ function topic(s) {
   if (t.indexOf('AI & Tools') > -1) return { key: 'ai', label: 'AI and tools' };
   return { key: 'cyber', label: 'Cyber' };
 }
-function clean(t) { return String(t || '').replace(/\s+[-–|]\s+[^-–|]{2,40}$/, ''); }
 function outlets(s) { return 1 + (s.coverage ? s.coverage.length : 0); }
 function when(s) { return parseDate(s.latest || s.date); }
 function within(d, days) { return d && Date.now() - d < days * DAY; }
 
 function metaLine(s) {
   var n = outlets(s);
-  return esc(s.source) + ', ' + esc(formatDate(s.latest || s.date)) + (n > 1 ? ', covered by ' + n + ' outlets' : '');
+  return esc(sourceName(s.source)) + ', ' + esc(formatDate(s.latest || s.date)) + (n > 1 ? ', covered by ' + n + ' outlets' : '');
 }
 function tile(s, cls, inner) {
   return '<a class="tile ' + cls + ' t-' + topic(s).key + '" href="' + safeUrl(s.link) + '" target="_blank" rel="noopener noreferrer">' + inner + '</a>';
 }
 
-function renderTop(items, featured) {
-  var week = items.filter(function (s) { return within(when(s), 7); });
-  var list = (week.length ? week : items).slice().sort(function (a, b) { return outlets(b) - outlets(a) || when(b) - when(a); });
-  if (featured) {
-    var i = list.findIndex(function (s) { return s.link === featured.link; });
-    if (i > 0) list.unshift(list.splice(i, 1)[0]);
-  }
-  var top = list.slice(0, 5), lead = top[0];
+// The pipeline picks and orders the top 5 (select_top in fetch_cyber_news.py); without it, the newest
+function renderTop(items, links) {
+  var picked = (links || []).map(function (l) { return items.filter(function (s) { return s.link === l; })[0]; }).filter(Boolean);
+  var top = (picked.length ? picked : items).slice(0, 5), lead = top[0];
   if (!lead) { document.getElementById('lead').textContent = 'No stories this week.'; return; }
   document.getElementById('lead').outerHTML = tile(lead, 'lead',
-    '<span class="topic">' + esc(topic(lead).label) + '</span><h2>' + esc(clean(lead.title)) + '</h2>' +
-    (lead.summary ? '<p>' + esc(lead.summary) + '</p>' : '') + '<small>' + metaLine(lead) + '</small>');
+    '<span class="topic">' + esc(topic(lead).label) + '</span><h2>' + esc(headline(lead.title, lead.source)) + '</h2>' +
+    (hasSummary(lead) ? '<p>' + esc(lead.summary) + '</p>' : '') + '<small>' + metaLine(lead) + '</small>');
   document.getElementById('tiles').insertAdjacentHTML('beforeend', top.slice(1).map(function (s, i) {
     return tile(s, '', '<span class="tile-top"><span class="n">' + (i + 2) + '</span><span class="topic">' + esc(topic(s).label) + '</span></span>' +
-      '<h3>' + esc(clean(s.title)) + '</h3><small>' + metaLine(s) + '</small>');
+      '<h3>' + esc(headline(s.title, s.source)) + '</h3><small>' + metaLine(s) + '</small>');
   }).join(''));
 }
 
@@ -90,7 +85,7 @@ function showAlert(a) {
   if (!a) { el.hidden = true; return; }
   el.hidden = false;
   el.href = a.link;
-  el.innerHTML = '<b>' + esc(a.threat ? 'ACSC ' + a.threat.toLowerCase() + ' alert' : 'ACSC alert') + '</b><span>' + esc(clean(a.title)) + '</span>' +
+  el.innerHTML = '<b>' + esc(a.threat ? 'ACSC ' + a.threat.toLowerCase() + ' alert' : 'ACSC alert') + '</b><span>' + esc(headline(a.title, a.source)) + '</span>' +
     (a.date ? '<time>' + esc(formatDate(a.date)) + '</time>' : '');
 }
 
@@ -117,7 +112,7 @@ document.addEventListener('DOMContentLoaded', function () {
   Promise.all([news, brief]).then(function (r) {
     var items = Array.isArray(r[0].items) ? r[0].items : [], a = findAlert(items), ts = formatDate(r[0].last_updated, true);
     document.getElementById('last-updated').textContent = document.getElementById('footer-updated').textContent = ts ? 'Updated ' + ts : '';
-    renderTop(items, r[1].items && r[1].items.featured);
+    renderTop(items, r[1].items && r[1].items.top);
     showAlert(a);
     initSwoop(moodFor(a));
   }).catch(function () { var l = document.getElementById('lead'); if (l) l.textContent = 'News is unavailable right now.'; });
