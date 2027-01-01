@@ -355,3 +355,33 @@ def test_top_stories_limit_one_outlet_and_prefer_recent():
     top = f.select_top(items, 3)
     assert [s["title"] for s in top] == ["Flaw 1", "Flaw 2", "Old Australian customers breach"]
     assert f.select_top([]) == [] and f.select_featured([]) is None
+
+
+# ── Exploited flaws: everyday products and vendor fixes ────
+
+def test_vendor_fix_skips_cisa_and_nvd_links():
+    notes = "https://www.cisa.gov/news ; https://support.apple.com/en-us/150281 ; https://nvd.nist.gov/vuln/detail/CVE-2026-1"
+    assert f.vendor_fix(notes) == "https://support.apple.com/en-us/150281"
+    assert f.vendor_fix("https://nvd.nist.gov/x") == "" and f.vendor_fix(None) == ""
+
+
+def test_everyday_products_are_marked():
+    def home(vendor, product):
+        return f.kev_item({"cveID": "CVE-2026-1", "vendorProject": vendor, "product": product})["home"]
+    assert home("Apple", "iOS and iPadOS") and home("Google", "Chromium V8") and home("TP-Link", "Archer AX21")
+    assert not home("Broadcom", "VMware vCenter") and not home("Microsoft", "Windows Server Update Service")
+
+
+def test_exploited_phone_flaw_survives_a_busy_week(monkeypatch):
+    import io
+    import json
+    today = f.datetime.datetime.now(f.datetime.timezone.utc)
+
+    def day(n):
+        return (today - f.datetime.timedelta(days=n)).strftime("%Y-%m-%d")
+    vulns = [{"cveID": "CVE-2026-%d" % i, "vendorProject": "Acme", "product": "Server", "dateAdded": day(1)} for i in range(40)]
+    vulns += [{"cveID": "CVE-2026-900", "vendorProject": "Apple", "product": "iOS", "dateAdded": day(9)},
+              {"cveID": "CVE-2026-901", "vendorProject": "Apple", "product": "iOS", "dateAdded": day(200)}]
+    monkeypatch.setattr(f.urllib.request, "urlopen", lambda *a, **k: io.BytesIO(json.dumps({"vulnerabilities": vulns}).encode()))
+    ids = [c["id"] for c in f.fetch_cves()]
+    assert len(ids) == 31 and "CVE-2026-900" in ids and "CVE-2026-901" not in ids

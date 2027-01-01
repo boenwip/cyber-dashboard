@@ -373,7 +373,7 @@ function renderCatFilter() {
   if (!bar) return;
   bar.innerHTML = CATS.map(function(c) {
     var active = c.id === currentCat;
-    return '<button type="button" class="ag-cat-btn" data-cat="' + esc(c.id) + '" aria-pressed="' + active + '">' + esc(c.label) + '</button>';
+    return '<button type="button" class="pill ag-cat-btn" data-cat="' + esc(c.id) + '" aria-pressed="' + active + '">' + esc(c.label) + '</button>';
   }).join('');
 }
 

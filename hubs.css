@@ -1,0 +1,71 @@
+/* hubs.css — pseudosec. Stay safe and Learn: "live doors". A grid of sections that each do a job on the
+   spot (steps, numbers, a checker, a quiz) and link through to the full page. Requires guide.css. */
+
+.hub { display: block; }
+.bento { display: grid; gap: clamp(30px, 3.2vw, 52px) var(--gap); grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto; }
+.tile { position: relative; display: flex; flex-direction: column; gap: 14px; min-width: 0; padding-top: 16px; border-top: 3px solid var(--text); }
+.tile > h2 { font-size: clamp(22px, 1.7vw, 28px); font-weight: 700; line-height: 1.15; }
+.tile > h2 a { color: inherit; text-decoration: none; }
+.tile > h2 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.tile .sub { font-size: 17px; color: var(--text-2); }
+.tile .go { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; color: var(--action); font-weight: 600; text-underline-offset: 3px; }
+.tile--main { padding: clamp(22px, 2.2vw, 34px); border: 0; background: var(--main); color: var(--on-main); }
+.tile--main .go { color: inherit; }
+.tile--main .sub { color: inherit; }
+.tile--main :focus-visible { outline-color: var(--on-main); }
+.span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; } .span-5 { grid-column: span 5; } .span-7 { grid-column: span 7; } .span-12 { grid-column: 1 / -1; }
+.tall { grid-row: span 2; }
+
+/* I've been scammed: the steps, ticked if you've started them on the full page */
+.checks { display: grid; gap: 12px; list-style: none; counter-reset: s; font-size: 18px; font-weight: 600; line-height: 1.25; }
+.checks li { counter-increment: s; display: flex; gap: 12px; align-items: center; }
+.checks li::before { content: counter(s); display: grid; place-items: center; flex: none; width: 1.6em; height: 1.7em; background: var(--field); color: var(--on-field); font-size: .8em; }
+.checks li.done::before { content: '\2713'; background: var(--good); color: var(--surface); }
+.calls { display: flex; flex-wrap: wrap; gap: 8px; }
+.calls a { display: inline-flex; flex-direction: column; padding: 10px 16px; background: #fff; color: #0d1420; font-size: 14px; text-decoration: none; }
+.calls a b { font-size: 20px; }
+.calls a:hover { background: #d5e8f4; }
+
+/* Check a breach: the crack-time checker sits in the box */
+.tile .crack { margin: 0; padding: 0; background: none; }
+.tile .crack-time { font-size: clamp(20px, 1.6vw, 26px); }
+
+/* Essential Eight: one chip per control, green when ticked on the full page */
+.e8 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; list-style: none; }
+.e8 li { display: flex; align-items: center; min-height: 44px; padding: 4px 12px; background: var(--surface3); font-size: 16px; font-weight: 500; line-height: 1.2; }
+.e8 li.done { background: var(--good-bg); color: var(--good); }
+
+/* Using AI safely: what never to paste */
+.never { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+.never li { padding: 6px 14px; background: var(--surface3); font-size: 16px; font-weight: 500; }
+.never li::before { content: '\2715\00a0\00a0'; color: var(--crit); }
+
+/* Learn */
+.word { font-size: clamp(36px, 3.4vw, 58px); font-weight: 700; line-height: 1; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.word-def { max-width: 40ch; font-size: 20px; line-height: 1.4; }
+.word-more { max-width: 62ch; margin-top: 8px; line-height: 1.6; }
+.quiz-q { font-size: clamp(17px, 1.2vw, 20px); font-weight: 600; }
+.quiz-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.quiz-opts button { min-height: 44px; padding: 0 16px; border: 1px solid var(--border2); background: var(--surface); color: var(--text); font: 600 16px var(--sans); cursor: pointer; }
+.quiz-opts button:hover:not(:disabled) { border-color: var(--action); background: var(--tint); }
+.quiz-opts button:disabled { cursor: default; }
+.quiz-opts button.right { background: var(--good); border-color: var(--good); color: var(--surface); }
+.quiz-opts button.wrong { background: var(--crit); border-color: var(--crit); color: var(--surface); }
+.tip-title { font-size: clamp(22px, 1.7vw, 28px); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
+.ow { display: grid; gap: 8px; list-style: none; }
+.ow li { display: grid; grid-template-columns: 4.2em minmax(0, 1fr); align-items: baseline; gap: 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+.ow code { font: 600 13px var(--mono); color: var(--text-2); }
+.ow a { color: var(--action); font-weight: 600; text-underline-offset: 3px; }
+.ow span { color: var(--text-2); font-size: 15px; }
+.picks-mini { display: grid; gap: 10px; list-style: none; }
+.picks-mini a { color: var(--action); font-weight: 600; text-underline-offset: 3px; }
+.picks-mini span { display: block; font-size: 15px; color: var(--text-2); }
+
+@media (max-width: 1100px) {
+  .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+  .bento > * { grid-column: auto; grid-row: auto; }
+  .bento > .tall, .bento > .span-7 { grid-column: 1 / -1; }
+}
+@media (max-width: 700px) {
+  .bento { grid-template-columns: minmax(0, 1fr); }
+}

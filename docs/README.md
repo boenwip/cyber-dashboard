@@ -18,14 +18,15 @@ PseudoSec is a cyber security dashboard built for Australians — whether you're
 | **All stories** (`stories.html`) | Every story, newest first, grouped by day, with topic filters. |
 | **This year** (`year.html`) | ASD's annual report in plain numbers: an estimate of reports since 1 July, the headline figures, breakdowns and what it says about AI. |
 | **I've been scammed** (`help.html`) | What to do first, in order, and who to call. |
+| **Already leaked?** (`leaked.html`) | Pick what was taken; see what it can be used for and what to do. |
 | **Check a breach** (`breach.html`) | The Have I Been Pwned check and what to do if your email is in a breach. |
 | **Essential Eight** (`essential-eight.html`) | ASD's eight baseline controls, in plain English, and what each one stops. |
 | **Glossary** (`glossary.html`) | Cyber security words, searchable A to Z. |
 | **OWASP Top 10s** (`owasp.html`) | The top risks for websites, APIs and AI apps. |
 | **Exploited** (`exploited.html`) | The newest flaws attackers are using, from CISA's Known Exploited Vulnerabilities list, grouped by the day they were added, with a summary of what to do. |
 | **Play** (`play.html`) | Spot the scam: one message a day. Tap the parts that look suspicious, decide if it's a scam, and see which giveaways you found. Streak and rank are kept in your browser. |
-| **Stay safe** (`safe.html`) | Four doors: I've been scammed, Check a breach, Essential Eight, Using AI safely. |
-| **Learn** (`learn.html`) | Three doors (Glossary, OWASP, Practise), the word of the day and the tip of the day. |
+| **Stay safe** (`safe.html`) | Boxes that work on the spot: the scam steps and numbers, the crack-time checker, Essential Eight progress, what not to paste into AI. Each links to its full page. |
+| **Learn** (`learn.html`) | The word of the day, a one-question quiz, the tip of the day, the top OWASP risks and practise picks. |
 | **Practise** (`practise.html`) | Courses, free tools, safe places to practise, and Australian organisations, filtered by who it's for. |
 | **Using AI safely** (`ai-guide.html`) | What not to share with AI tools, how to write your own prompt, and 47 prompts that work in any AI chat tool |
 | **Sources and methods** (`sources.html`) | Where the data comes from, how stories are grouped and labelled, and what the site can't do (footer link) |
@@ -76,7 +77,8 @@ pseudosec/
 ├── sources.html            # Sources & methodology
 ├── definitions.html        # Redirect stub -> glossary.html
 ├── shared.css/js           # Design system, theme, nav, esc()/safeUrl(), Sydney-time dates, daily rotations
-├── learn.js                # Word and tip of the day
+├── learn.js                # Word and tip of the day, quiz, practise picks
+├── hubs.css/js             # Stay safe and Learn boxes; ticks from the guide pages
 ├── owasp.css               # OWASP page styles
 ├── guide.css               # Plain-English guide pages (help, breach, Essential Eight)
 ├── guide.js                # Tick-off steps and progress rail (help, Essential Eight)
@@ -89,7 +91,7 @@ pseudosec/
 ├── sources.css             # Sources page styles
 ├── assets/
 │   ├── pseudosec.png       # Logo
-│   └── fonts/              # Self-hosted Geist, Geist Mono (woff2)
+│   └── fonts/              # Self-hosted Atkinson Hyperlegible Next and Mono (woff2)
 ├── scripts/
 │   ├── fetch_cyber_news.py # RSS aggregation, tool updates, CVEs, featured story
 │   ├── stories.py          # Groups coverage of the same event (Claude Haiku, word-match fallback)
@@ -168,19 +170,16 @@ Both run on every pull request (`ci.yml`) and before every deploy (`deploy.yml`)
 
 ## Design
 
-On the home page each topic owns one colour and only one shows at a time: gold `#f7d768` (This year), blue `#3d4fe0` (News), peach `#fb9a7e` (Scams), mint `#8fe6cc` (Exploited) and pink `#f5c4e3` (Learn). These colours say where you are, never how serious something is. The logo's `>` prompt and block cursor head every section, and changing topic spreads blocks of that cursor across the stage. Swoop, a small pixel magpie, stands above the open topic. Other pages each take one of these colours in their header: Reference pink, Resources mint, AI Guide blue, Sources gold.
-
-Beneath the colour, pages are paper and ink. The logo's yellow becomes a pale butter tint (the estimate panel) and its orange a small accent (links, the financial-year ruler, focus rings).
+The look is Lookout: a sky-blue header and title band on every page, and on the home page a street of pixels with Swoop the magpie on the powerline. Colours come from the superb fairywren. Deep blue means you can press it; red, amber and green are statuses and always come with a word. Everything is flat and square except filters, which are rounded. Lists are open rows, not cards.
 
 | | Light | Dark |
 |---|---|---|
-| Background / panels | `#f3f3f0` / `#ffffff` | `#121314` / `#1b1c1f` |
-| Text | `#1b1c1e` | `#ecece6` |
-| Accent | `#b14718` (dot `#e4642c`) | `#f08a55` |
-| Butter panel | `#fbf3c8` | `#2a2716` |
-| Critical / High | `#a3231a` / `#8a5a0b` | `#f59a8f` / `#f3c46a` |
+| Sky (`--field`) | `#7fc4ec` | `#17304f` |
+| Page / pale block | `#f3f6f8` / `#d5e8f4` | `#0d1420` / `#20324a` |
+| Text | `#0d1420` | `#eaf1f7` |
+| Links and buttons | `#17479e` | `#7fc4ec` |
 
-Fonts (self-hosted): Geist (everything) · Geist Mono (small data: dates, IDs). Severity is shown with diamond chips, not colour alone. No emoji icons, no tiny letter-spaced capitals, no hairline borders. All text tokens meet WCAG AA (4.5:1) on every surface in both themes — enforced by `audit.py`.
+Fonts (self-hosted): Atkinson Hyperlegible Next, with Atkinson Hyperlegible Mono for IDs. All text tokens meet WCAG AA (4.5:1) on every surface in both themes, enforced by `audit.py`.
 
 ---
 

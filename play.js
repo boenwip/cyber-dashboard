@@ -3,8 +3,6 @@
    Progress (streak, right answers, today's answer) is stored in this browser only.
    Requires shared.js (esc, sydneyDayNumber, siteUrl, canNativeShare, copyText) and swoop.js. */
 
-// shortcut: dashboard.js keeps an older copy of this puzzle for its Scams tab, until the old dashboard goes
-var LAUNCH_DAY = 20751;   // 25 Oct 2026, puzzle #1
 var RANKS = [
   { name: 'Curious',         at: 0 },
   { name: 'Alert',           at: 3 },
@@ -93,7 +91,7 @@ function showResult(choice, found) {
     '<ol>' + puzzle.giveaways.map(function (g) { return '<li>' + esc(g) + '</li>'; }).join('') + '</ol>';
   res.hidden = false;
   document.getElementById('how').hidden = true;
-  document.getElementById('puzzle').classList.add('answered');
+  document.getElementById('puzzle').classList.add('answered', scam ? 'was-scam' : 'was-real');
   document.querySelectorAll('#choices .choice').forEach(function (b) {
     b.disabled = true;
     b.setAttribute('aria-pressed', b.dataset.answer === choice ? 'true' : 'false');
@@ -133,7 +131,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var items = Array.isArray(data.items) ? data.items : [];
       if (!items.length) throw new Error('no puzzles');
       var today = sydneyDayNumber();
-      puzzleNo = Math.max(1, today - LAUNCH_DAY + 1);
+      puzzleNo = puzzleNumber();
       puzzle = items[(puzzleNo - 1) % items.length];
       document.getElementById('puzzle-no').textContent = 'Puzzle ' + puzzleNo + ', ' +
         new Date().toLocaleDateString('en-AU', { timeZone: SYDNEY, weekday: 'long', day: 'numeric', month: 'long' });

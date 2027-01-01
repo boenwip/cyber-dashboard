@@ -4,6 +4,25 @@ Decisions and changes, most recent first. The git log tells you *what* changed. 
 
 ---
 
+## January 2027 — Facelift: Lookout
+
+**Changed**
+- New look on every page, from the superb fairywren: a sky-blue header and title band, ink, and deep blue for anything you can press. At night the sky turns navy and the street's windows light up. Red, amber and green are statuses and always come with a word
+- White rounded cards and coloured side bars are gone. Lists are open rows, and the few boxes are flat and square. Only filters are rounded
+- The font is Atkinson Hyperlegible Next, with Atkinson Hyperlegible Mono for IDs, both self-hosted. Geist is removed
+- Today: the lead story in big type over a pixel street, with Swoop on the powerline. Everything below it is one heading size on two columns
+- "Attackers are using these now" is now "If you use these, update them today": phones, browsers and computers, with where each update button is (checked against Apple, Google and Microsoft help pages on 1 January 2027). Business software is one line to pass to IT
+- The footer is one sentence and three links; the privacy promise moved to Sources
+- Each section shows its own pages as tabs under the header, so no page is hidden behind another
+- Exploited: two tables (phones, browsers and computers first, business software second), what each flaw lets attackers do in plain words, and a link to the maker's fix. Several flaws in one product on one day are one row
+- Spot the scam: on a real message, the numbered parts are green, not red
+
+**Added**
+- "It's already leaked. So what's the point?" (`leaked.html`): pick what was taken, see what it can and can't be used for, and what to do. Checked against OAIC, ATO and passport office pages on 1 January 2027
+- Skip link, icons on the phone tab bar, and `data/cve.json` fields `home`, `cwes` and `fix`
+
+---
+
 ## January 2027 — Review: fixes to feeds, facts and notices
 
 **Fixed**
@@ -15,6 +34,17 @@ Decisions and changes, most recent first. The git log tells you *what* changed. 
 
 **Added**
 - Holiday closure notices for Scamwatch and IDCARE. Anything with `data-until="…"` hides itself after that time, so dated notices can't go stale
+
+---
+
+## November 2026 — Live doors
+
+**Changed**
+- Stay safe and Learn are now grids of boxes that each do something on the spot, instead of four doors with a line of text:
+  - Stay safe: the I've been scammed steps and phone numbers, the password crack-time checker, your Essential Eight progress, and what never to paste into AI. Steps and controls you've ticked on their own pages show as ticked here
+  - Learn: the word of the day, a one-question quiz, the tip of the day, the number one risk on each OWASP list, and practise picks filtered by who you are
+- Beside a side rail, the main column now fills the width, so there's no empty band between them at 1440p and up. Running text still stops at a readable length
+- Short pages keep the footer at the bottom of the screen
 
 ---
 

@@ -3,8 +3,8 @@
 .now p { max-width: 62ch; }
 
 /* What not to share: a cross for never, a tilde for take care */
-.rules { display: grid; gap: 10px; margin-top: 14px; list-style: none; }
-.rule { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 2px 10px; padding: 16px 20px; border-radius: 18px; background: var(--surface); }
+.rules { display: grid; margin-top: 14px; list-style: none; }
+.rule { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 2px 10px; padding: 15px 0; border-top: 2px solid var(--border); }
 .rule::before { grid-row: span 2; font-size: 18px; font-weight: 700; line-height: 1.3; }
 .rule--never::before { content: '\2715'; color: var(--crit); }
 .rule--caution::before { content: '~'; color: var(--high); }
@@ -14,17 +14,16 @@
 /* The prompt library runs the full width */
 .library { margin-top: clamp(40px, 4vw, 72px); }
 .ag-filters { display: grid; gap: 10px; margin: 18px 0 22px; }
-.ag-prompt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 14px; }
-.ag-prompt-card { display: flex; flex-direction: column; align-self: start; gap: 10px; padding: 20px; border-radius: 20px; background: var(--surface); }
+.ag-prompt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 30px var(--gap); }
+.ag-prompt-card { display: flex; flex-direction: column; align-self: start; gap: 10px; padding-top: 14px; border-top: 2px solid var(--border); }
 .ag-prompt-meta { display: flex; flex-wrap: wrap; gap: 6px; }
-.ag-prompt-cat, .ag-prompt-pro { padding: 2px 10px; border-radius: 99px; background: var(--surface3); font-size: 13px; font-weight: 600; color: var(--text-2); }
-.ag-prompt-pro { background: var(--partner); color: var(--on-partner); }
-:root[data-theme="dark"] .ag-prompt-pro { background: var(--main); color: var(--on-main); }
+.ag-prompt-cat, .ag-prompt-pro { padding: 2px 8px; background: var(--surface3); font-size: 13px; font-weight: 600; color: var(--text-2); }
+.ag-prompt-pro { background: var(--tint); color: var(--action); }
 .ag-prompt-title { font-size: clamp(18px, 1.3vw, 21px); font-weight: 700; line-height: 1.2; letter-spacing: -.012em; }
 .ag-prompt-card details { font-size: 15px; }
 .ag-prompt-card summary { min-height: 44px; display: flex; align-items: center; font-weight: 600; cursor: pointer; }
-.ag-prompt-text { margin: 4px 0 0; padding: 14px; border-radius: 12px; background: var(--bg); font-family: var(--mono); font-size: 13px; line-height: 1.65; white-space: pre-wrap; word-break: break-word; color: var(--text-2); }
-.ag-copy-btn { align-self: flex-start; border: 0; font-family: inherit; cursor: pointer; }
-.ag-copy-btn.ag-copy-btn--done { background: var(--pop); color: #1a1a1a; }
+.ag-prompt-text { margin: 4px 0 0; padding: 14px; background: var(--surface3); font-family: var(--mono); font-size: 15px; line-height: 1.65; white-space: pre-wrap; word-break: break-word; color: var(--text-2); }
+.ag-copy-btn { align-self: flex-start; }
+.ag-copy-btn.ag-copy-btn--done { background: var(--good); color: var(--surface); }
 .ag-empty { color: var(--text-2); }
 .steps h3 { margin-bottom: 6px; font-size: clamp(19px, 1.4vw, 22px); font-weight: 700; line-height: 1.2; letter-spacing: -.015em; }

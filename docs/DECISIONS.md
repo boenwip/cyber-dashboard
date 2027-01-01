@@ -5,6 +5,38 @@ Format: decision → why. Newest first within each session.
 
 ---
 
+## Session: 2027-01-01 — Lookout
+
+### Lookout, Fairywren and Atkinson
+**Decision:** the home page is a street of pixels with Swoop on the powerline; the whole site uses the Fairywren colours and Atkinson Hyperlegible Next.
+**Why:** the owner found the ink-and-blue cards too much like an AI template, and picked this from three layouts, three palettes and three fonts (`mockups/looks.html`). Atkinson is drawn so lookalike letters stay apart, which suits a site about spotting fake links.
+
+### One heading size under the lead story
+**Decision:** every heading below the lead shares one size and two columns.
+**Why:** mixed sizes and staggered columns read as misaligned.
+
+### Say what to update, not what was exploited
+**Decision:** the home page lists products in everyday words with the path to the update button.
+**Why:** a bare list of product names was true but told a visitor nothing they could do.
+
+---
+
+## Session: 2026-11-30 — Live doors
+
+### Hubs do the job, not just point to it
+**Decision:** Stay safe and Learn are grids where each box works on its own (steps, numbers, the crack checker, a quiz) and links on to the full page.
+**Why:** at 1440p the old doors left most of the screen empty and the pages felt generic. The owner compared three mockups (Live doors, Console, Editorial) and chose Live doors.
+
+### The column fills the space beside the rail
+**Decision:** `.with-rail` is `1fr` plus the rail, not a 50rem column pushed apart from it; paragraphs keep a 72ch limit.
+**Why:** `space-between` lined the rail up with the header but left a 300–700px empty band in the middle on wide screens.
+
+### Today's quiz asks yesterday's word
+**Decision:** Learn's quiz question uses the previous day's word, with two other glossary terms as wrong answers.
+**Why:** the word of the day sits in the next box, so asking it would give the answer away.
+
+---
+
 ## Session: 2026-11-24 — AI Guide and Sources restyle
 
 ### Prompts fold away

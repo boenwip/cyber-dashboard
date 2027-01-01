@@ -77,6 +77,9 @@ function pickForToday(list) {
   return list && list.length ? list[sydneyDayNumber() % list.length] : null;
 }
 
+// Spot the scam: which puzzle is today's. Puzzle 1 was 25 October 2026.
+function puzzleNumber() { return Math.max(1, sydneyDayNumber() - 20751 + 1); }
+
 // ── WORD OF THE DAY ─────────────────────────────────────────
 function renderWotd(terms) {
   var term = pickForToday(terms);
@@ -154,6 +157,9 @@ function hideExpired() {
 document.addEventListener('DOMContentLoaded', function() {
   hideExpired();
   syncThemeButton();
+  // On phones the section tabs scroll sideways: bring this page's tab into view
+  var tab = document.querySelector('.subnav [aria-current]');
+  if (tab) tab.parentNode.scrollLeft = tab.offsetLeft - 48;
   var themeBtn = document.getElementById('theme-btn');
   if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
 });
