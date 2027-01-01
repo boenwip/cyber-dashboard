@@ -37,5 +37,22 @@ function kevRows(items) {
     });
   return rows;
 }
+// CISA's names for everyday things, in the words people use, and the makers' own steps to update them
+var KEV_UPDATE = [
+  [/^Apple/, 'iPhone, iPad and Mac', 'Settings > General > Software Update'],
+  [/Chrom/, 'Chrome and Edge on a computer', 'Menu > Help > About'],
+  [/^Microsoft Windows/, 'Windows', 'Settings > Windows Update'],
+  [/^Microsoft Office/, 'Word, Excel and Outlook', 'In Word: File > Account > Update Options']
+];
+// Each product once, newest first: home is what people own, work is everything else
+function kevUpdates(items) {
+  var home = [], work = [];
+  kevRows(items).forEach(function (r) {
+    var u = r.home && KEV_UPDATE.filter(function (x) { return x[0].test(r.name); })[0], name = u ? u[1] : r.name;
+    if (!r.home) { if (work.indexOf(name) < 0) work.push(name); }
+    else if (!home.some(function (x) { return x.name === name; })) home.push({ name: name, how: u ? u[2] : 'Check its settings or the maker\'s website' });
+  });
+  return { home: home, work: work };
+}
 // CISA's dates are plain days; read them as Sydney midnight
 function kevDay(d) { return formatDate(d + 'T00:00:00+10:00'); }

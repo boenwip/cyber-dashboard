@@ -5,7 +5,7 @@
 .src { margin-top: 8px; font-size: 15px; }
 .src a { color: var(--text); text-underline-offset: 3px; }
 
-.jumps { display: grid; padding: 12px 22px; border: 1px solid var(--border); border-radius: var(--r-panel); background: var(--surface); }
+.jumps { display: grid; padding: 12px 22px; background: var(--surface3); }
 .jumps a { display: flex; align-items: center; min-height: 44px; color: var(--action); font-weight: 600; text-underline-offset: 3px; }
 .part[id] { scroll-margin-top: calc(var(--hdr) + 16px); }
 

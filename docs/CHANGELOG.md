@@ -4,13 +4,16 @@ Decisions and changes, most recent first. The git log tells you *what* changed. 
 
 ---
 
-## January 2027 — Facelift: ink and blue
+## January 2027 — Facelift: Lookout
 
 **Changed**
-- New look on every page: ink header, cool light page, white panels, one blue. The colour has jobs now. Blue can be pressed, orange is Get help (and the logo's cursor), red, amber and green are statuses and always come with a word
-- Shape says what a thing is: pill = filter, rounded box = button, small box = label, underline = tab. `.btn`, `.pill`, `.tag`, `.panel` and `.go` live in shared.css and every page uses them
+- New look on every page, from the superb fairywren: a sky-blue header and title band, ink, and deep blue for anything you can press. At night the sky turns navy and the street's windows light up. Red, amber and green are statuses and always come with a word
+- White rounded cards and coloured side bars are gone. Lists are open rows, and the few boxes are flat and square. Only filters are rounded
+- The font is Atkinson Hyperlegible Next, with Atkinson Hyperlegible Mono for IDs, both self-hosted. Geist is removed
+- Today: the lead story in big type over a pixel street, with Swoop on the powerline. Everything below it is one heading size on two columns
+- "Attackers are using these now" is now "If you use these, update them today": phones, browsers and computers, with where each update button is (checked against Apple, Google and Microsoft help pages on 1 January 2027). Business software is one line to pass to IT
+- The footer is one sentence and three links; the privacy promise moved to Sources
 - Each section shows its own pages as tabs under the header, so no page is hidden behind another
-- Today: the lead story with other outlets' versions of it, four more beside it, then a tip, three exploited flaws and today's message
 - Exploited: two tables (phones, browsers and computers first, business software second), what each flaw lets attackers do in plain words, and a link to the maker's fix. Several flaws in one product on one day are one row
 - Spot the scam: on a real message, the numbered parts are green, not red
 

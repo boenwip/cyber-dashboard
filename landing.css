@@ -1,67 +1,60 @@
-/* landing.css — pseudosec. The home page: the lead story in the one dark panel, four more beside it,
-   then three small jobs (a tip, exploited flaws, today's puzzle). Requires shared.css. */
+/* landing.css — pseudosec. The home page: the lead story over a street of pixels with Swoop on the powerline,
+   then everything else at one heading size on the same two columns. Requires shared.css. */
 
-.home { padding: 0 var(--gutter) clamp(40px, 5vw, 72px); }
+.home { font-size: 18px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 3.2vw, 48px) var(--gap); }
+.home h2 { font-size: clamp(27px, 2.3vw, 36px); line-height: 1.12; overflow-wrap: anywhere; }
+.home h2 a { text-decoration: none; }
+.home h2 a:hover { text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .14em; }
+.home p { max-width: 52ch; }
 
-/* Alert: only when there is one */
-.alert { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 18px; padding: 12px 18px; border: 1px solid var(--high); border-left-width: 5px; border-radius: var(--r-btn); background: var(--high-bg); color: var(--text); text-decoration: none; }
-.alert b { color: var(--high); white-space: nowrap; }
-.alert span { flex: 1; min-width: 12em; font-weight: 500; }
-.alert time { font-size: 15px; color: var(--text-2); }
-.alert:hover span { text-decoration: underline; }
-
-.front { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap); }
-.lead-wrap { display: grid; grid-template-rows: 1fr auto; gap: var(--gap); }
-.lead { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: clamp(22px, 2.4vw, 40px); border-radius: var(--r-panel); background: var(--main); color: var(--on-main); }
-.lead .topic { color: inherit; }
-.lead h2 { font-size: clamp(27px, 2.7vw, 42px); font-weight: 700; line-height: 1.12; letter-spacing: -.028em; overflow-wrap: anywhere; }
-.lead p { max-width: 62ch; font-size: 17px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.lead h2 a, .also h3 a { text-decoration: none; }
-.lead h2 a:hover, .also h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.lead small { font-size: 15px; opacity: .85; }
-.lead :focus-visible { outline-color: #fff; }
-
-.covered { width: 100%; max-width: 62ch; margin-top: auto; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .25); font-size: 16px; line-height: 1.45; }
-.covered ul { display: grid; gap: 6px; margin-top: 6px; list-style: none; }
-.covered a { text-underline-offset: 3px; }
-
-.also { display: flex; flex-direction: column; }
-.also h2, .mod h2 { font-size: 18px; }
-.also ol { display: grid; flex: 1; margin: 6px 0 12px; list-style: none; }
-.also li { padding: 14px 0; border-bottom: 1px solid var(--border); }
-.also .topic, .also small { font-size: 14px; color: var(--text-3); }
-.also small .topic { margin-right: 8px; }
-.also h3 { margin: 0 0 5px; font-size: 18px; line-height: 1.3; letter-spacing: -.012em; }
-
-.mods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin-top: var(--gap); }
-.mod { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; line-height: 1.5; }
-.mod .go, .mod .btn { margin-top: auto; }
-.mod-lead { font-size: 22px; font-weight: 650; line-height: 1.2; letter-spacing: -.02em; }
-.kev-mini { display: grid; gap: 10px; width: 100%; margin-bottom: 4px; list-style: none; }
-.kev-mini b { display: block; font-weight: 600; }
-.kev-mini span { font-size: 15px; color: var(--text-3); }
-.sms { width: 100%; padding: 12px 16px; border-radius: 16px 16px 16px 4px; background: var(--surface3); overflow-wrap: anywhere; }
-.sms b { display: block; font-size: 14px; color: var(--text-3); }
-
-.band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; padding: clamp(18px, 1.6vw, 26px); border: 1px solid var(--border); border-left: 5px solid var(--action); border-radius: var(--r-panel); background: var(--tint); }
-.band > div { flex: 1 1 20rem; }
-.band h2 { font-size: 20px; line-height: 1.25; }
-.band p { max-width: 64ch; margin-top: 4px; }
-.done { margin-top: 28px; font-weight: 600; }
-.done .go { margin-left: .5em; }
-
-/* Swoop perches on whatever comes first: the alert when there is one, or the lead story */
-.home .masthead { position: relative; }
-.swoop { position: absolute; right: 28px; bottom: -5px; z-index: 5; width: clamp(52px, 4vw, 68px); }
-/* Critical: he comes in from the right, along the top of the page */
-.swoop.incoming { transform: translate(100vw, -160%); }
+/* The lead story, and the street under it */
+.sky { margin-top: -1px; background: var(--field); color: var(--on-field); overflow: hidden; }
+.sky :focus-visible { outline-color: var(--on-field); }
+.lead { position: relative; z-index: 1; padding: clamp(16px, 2.6vw, 44px) var(--gutter) 0; }
+.home .lead h2 { max-width: 17ch; font-size: clamp(42px, 6.6vw, 95px); line-height: 1.03; letter-spacing: -.024em; }
+.lead p { margin-top: 16px; }
+/* 260 x 62 pixels, each one a pixel of Swoop. Phones see the right-hand end, where he sits */
+.street { position: relative; aspect-ratio: 260 / 62; min-height: 170px; min-width: 100%; margin-top: -4.5%; float: right; pointer-events: none; }
+.street svg.scene { display: block; width: 100%; height: 100%; }
+.sky::after { content: ''; display: block; clear: both; }
+.scene .roof { fill: var(--roof); } .scene .wall { fill: var(--wall); } .scene .tree { fill: var(--tree); }
+.scene .glow { fill: var(--glow); } .scene .wire { fill: var(--wire, #0d1420); }
+:root[data-theme="dark"] .scene { --wire: #7088a0; }
+.swoop { position: absolute; left: 78.46%; top: 18.5%; z-index: 2; width: 8.846%; pointer-events: auto; }
+/* A critical alert: he flies in from the right and lands */
+.swoop.incoming { transform: translate(40vw, -60%); }
 .swoop.landing { transition: transform 1200ms cubic-bezier(.25, .7, .3, 1); }
 
-@media (max-width: 1100px) {
-  .front { grid-template-columns: minmax(0, 1fr); }
-  .mods { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
-}
+/* Alert: only when there is one */
+.alert { display: block; padding: 15px var(--gutter); background: var(--main); color: var(--on-main); text-decoration: none; }
+.alert b { margin-right: .5em; }
+.alert:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.alert:focus-visible { outline-color: var(--on-main); outline-offset: -5px; }
+
+.rest { padding: clamp(34px, 4.2vw, 68px) var(--gutter); }
+.rest small { display: block; margin-top: 10px; font-size: 16px; color: var(--text-3); }
+.onward { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: clamp(30px, 3.2vw, 48px); }
+.home .onward { max-width: none; }
+
+.leak { padding: clamp(32px, 3.6vw, 60px) var(--gutter); background: var(--surface3); }
+.leak .btn { margin-top: 18px; }
+
+.jobs { padding: clamp(36px, 4.2vw, 68px) var(--gutter) clamp(28px, 3vw, 48px); }
+.stack { display: grid; gap: clamp(36px, 3.6vw, 56px); align-content: start; }
+.jobs h2 { margin-bottom: 12px; }
+.jobs .go, .jobs .btn { margin-top: 16px; }
+.jobs .go { display: inline-block; }
+.updates dl { margin: 20px 0; }
+.updates dl div { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 20px; padding: 12px 0; border-top: 2px solid var(--border); }
+.updates dt { font-weight: 700; }
+.sms { max-width: 34em; padding: 16px 20px; border-radius: 20px 20px 20px 3px; background: var(--surface); overflow-wrap: anywhere; }
+.sms b { display: block; }
+
 @media (max-width: 820px) {
-  .swoop { right: 12px; }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .leak { gap: 14px; }
+  .jobs { gap: 48px; }
+  .street { margin-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .swoop.landing { transition: none; } }

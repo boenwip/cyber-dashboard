@@ -5,6 +5,22 @@ Format: decision → why. Newest first within each session.
 
 ---
 
+## Session: 2027-01-01 — Lookout
+
+### Lookout, Fairywren and Atkinson
+**Decision:** the home page is a street of pixels with Swoop on the powerline; the whole site uses the Fairywren colours and Atkinson Hyperlegible Next.
+**Why:** the owner found the ink-and-blue cards too much like an AI template, and picked this from three layouts, three palettes and three fonts (`mockups/looks.html`). Atkinson is drawn so lookalike letters stay apart, which suits a site about spotting fake links.
+
+### One heading size under the lead story
+**Decision:** every heading below the lead shares one size and two columns.
+**Why:** mixed sizes and staggered columns read as misaligned.
+
+### Say what to update, not what was exploited
+**Decision:** the home page lists products in everyday words with the path to the update button.
+**Why:** a bare list of product names was true but told a visitor nothing they could do.
+
+---
+
 ## Session: 2026-11-30 — Live doors
 
 ### Hubs do the job, not just point to it

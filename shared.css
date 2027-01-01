@@ -1,78 +1,74 @@
 /**
  * shared.css — pseudosec.
  * Design tokens, type, header, footer and shared components. Imported by every page.
- * Ink, white and one blue. Colour has a job: blue is pressable, orange is Get help, red/amber/green
- * are statuses. Light is the base; dark is set by data-theme (see the inline script in each page's <head>, which
+ * Fairywren: sky blue, ink and deep blue. Deep blue is pressable; red, amber and green only ever mean
+ * a status, and always come with a word. Light is the base; dark is set by data-theme (see the inline script in each page's <head>, which
  * follows the OS until the user chooses).
  */
 
 /* Self-hosted fonts (assets/fonts, licences in assets/fonts/README.md) */
-@font-face { font-family: 'Geist'; src: url('assets/fonts/geist-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Geist Mono'; src: url('assets/fonts/geist-mono-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; src: url('assets/fonts/atkinson-next-latin-wght-normal.woff2') format('woff2'); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible Mono'; src: url('assets/fonts/atkinson-mono-latin-wght-normal.woff2') format('woff2'); font-weight: 200 800; font-style: normal; font-display: swap; }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 [hidden] { display: none !important; }
 
 /* ── LIGHT THEME (base, and the no-JS default) ── */
-/* Ink and blue. Blue means "you can press this"; orange is kept for Get help and the logo's cursor;
-   red, amber and green only ever mean a status, and always come with a word. */
 :root, :root[data-theme="light"] {
   color-scheme: light;
-  --bg:         #edf1f6;
+  --field:      #7fc4ec;  --on-field: #0d1420;   /* the sky: header, page titles, the home page's street */
+  --roof: #669cbd; --wall: #71adcf; --tree: #56829d; --glow: #c8e5f7;
+  --bg:         #f3f6f8;
   --surface:    #ffffff;
-  --surface2:   #f5f7fb;
-  --surface3:   #dce4ee;
-  --text:       #0f1b2d;
-  --text-2:     #33435a;
-  --text-3:     #4a5a70;
-  --text-4:     #53637a;
-  --action:     #1a56c4;  --action-2: #12408f;
-  --tint:       #e1ebfb;   /* the action blue at rest: selected rows, quiet panels */
-  --crit:       #b3261e;  --crit-bg: #fbe7e5;
-  --high:       #855000;  --high-bg: #fbefd6;
-  --good:       #1e6b45;  --good-bg: #dff1e7;
-  --mark:       #ffe08a;  --on-mark: #0f1b2d;   /* highlighter on the scam message */
-  --main:       #10233f;  --on-main:    #ffffff;   /* the one dark panel on a page */
-  --partner:    #1a56c4;  --on-partner: #ffffff;   /* buttons */
-  --pop:        #f0813f;
-  --head:       #10233f;  --on-head: #ffffff;
-  --rule:       #c3cfde;
-  --border:     #dce4ee;
-  --border2:    #8395ad;   /* control outlines: 3:1 on white */
-  --swoop-k:    #0f1b2d;  --swoop-w: #ffffff;
-  --shadow:     0 1px 2px rgba(15, 27, 45, .05);
-  --sans:       'Geist', 'Helvetica Neue', Arial, system-ui, sans-serif;
-  --mono:       'Geist Mono', ui-monospace, Menlo, Consolas, monospace;
-  /* Shape says what a thing is: pill = filter, rounded box = button or panel, small box = label */
-  --r-panel: 12px; --r-btn: 8px; --r-tag: 4px; --r-pill: 99px;
+  --surface2:   #e6eff5;
+  --surface3:   #d5e8f4;
+  --text:       #0d1420;
+  --text-2:     #303c4a;
+  --text-3:     #465260;
+  --text-4:     #4a5664;
+  --action:     #17479e;  --action-2: #0d1420;
+  --tint:       #d5e8f4;   /* selected rows, hover */
+  --crit:       #a8231b;  --crit-bg: #fbe7e5;
+  --high:       #7a4900;  --high-bg: #fbefd6;
+  --good:       #1a6140;  --good-bg: #dff1e7;
+  --mark:       #7fc4ec;  --on-mark: #0d1420;   /* highlighter on the scam message */
+  --main:       #0d1420;  --on-main:    #ffffff;   /* the one dark panel on a page */
+  --partner:    #17479e;  --on-partner: #ffffff;   /* buttons */
+  --rule:       #b9cfdd;
+  --border:     #cfe0eb;
+  --border2:    #6f8596;   /* control outlines: 3:1 on white */
+  --swoop-k:    #0d1420;  --swoop-w: #ffffff;
+  --sans:       'Atkinson Hyperlegible Next', Arial, system-ui, sans-serif;
+  --mono:       'Atkinson Hyperlegible Mono', ui-monospace, Menlo, Consolas, monospace;
+  /* Square, like the pixels Swoop is made of. Only filters are rounded */
+  --r-pill: 99px;
 }
 
 /* ── DARK THEME ── */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg:         #0c1524;
-  --surface:    #142136;
-  --surface2:   #1a2942;
-  --surface3:   #263753;
-  --text:       #e8eef7;
-  --text-2:     #c3cee0;
-  --text-3:     #a9b7cc;
-  --text-4:     #a0aec4;
-  --action:     #8ab6ff;  --action-2: #b5d0ff;
-  --tint:       #1c3358;
+  --field:      #17304f;  --on-field: #eaf1f7;   /* the same street at night, lights on */
+  --roof: #0f223a; --wall: #122841; --tree: #0c1c30; --glow: #ffd98a;
+  --bg:         #0d1420;
+  --surface:    #172233;
+  --surface2:   #1a2738;
+  --surface3:   #20324a;
+  --text:       #eaf1f7;
+  --text-2:     #c4d0dc;
+  --text-3:     #aab8c6;
+  --text-4:     #a3b2c1;
+  --action:     #7fc4ec;  --action-2: #b9e0f7;
+  --tint:       #1d3550;
   --crit:       #ff9a90;  --crit-bg: #42201f;
   --high:       #f2c063;  --high-bg: #3b2d12;
   --good:       #7fd1a5;  --good-bg: #17382a;
-  --mark:       #ffe08a;  --on-mark: #0f1b2d;
-  --main:       #1b3a68;  --on-main:    #ffffff;
-  --partner:    #8ab6ff;  --on-partner: #0c1524;
-  --pop:        #f0813f;
-  --head:       #08101d;  --on-head: #ffffff;
-  --rule:       #33476a;
-  --border:     #263753;
-  --border2:    #6d82a3;
-  --swoop-k:    #e8eef7;  --swoop-w: #5d7396;
-  --shadow:     none;
+  --mark:       #7fc4ec;  --on-mark: #0d1420;
+  --main:       #1f4a78;  --on-main:    #ffffff;
+  --partner:    #7fc4ec;  --on-partner: #0d1420;
+  --rule:       #34485e;
+  --border:     #2a3b50;
+  --border2:    #6f879e;
+  --swoop-k:    #eaf1f7;  --swoop-w: #7088a0;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -82,9 +78,9 @@
 
 body {
   --hdr: 64px;
-  /* Content keeps to a central column on big monitors */
-  --gutter: max(clamp(16px, 3vw, 40px), calc((100vw - 1560px) / 2));
-  --gap: clamp(20px, 2vw, 32px);
+  /* Content keeps to a central column on very wide monitors */
+  --gutter: max(clamp(18px, 4vw, 56px), calc((100vw - 1760px) / 2));
+  --gap: clamp(20px, 3.4vw, 56px);
 }
 /* One dot colour per news topic: a marker beside the topic's name, never a severity */
 .t-cyber { --m: #2f6fdb; }
@@ -99,77 +95,77 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--sans);
-  font-size: 16px;
-  line-height: 1.55;
+  font-size: 17px;
+  line-height: 1.5;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
 }
-h1, h2, h3, h4 { font-family: var(--sans); font-weight: 650; letter-spacing: -0.02em; text-wrap: balance; }
+h1, h2, h3, h4 { font-family: var(--sans); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em; text-wrap: balance; }
 a { color: inherit; }
 button { font: inherit; color: inherit; }
-:focus-visible { outline: 3px solid var(--action); outline-offset: 2px; border-radius: 4px; }
-.skip { position: absolute; left: 16px; top: -80px; z-index: 200; padding: 12px 18px; border-radius: 0 0 8px 8px; background: var(--surface); color: var(--text); font-weight: 600; }
+:focus-visible { outline: 3px solid var(--action); outline-offset: 2px; }
+.skip { position: absolute; left: 16px; top: -80px; z-index: 200; padding: 12px 18px; background: var(--surface); color: var(--text); font-weight: 600; }
 .skip:focus { top: 0; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* ── HEADER: a dark bar on every page, then the section's own pages as tabs ── */
+/* ── HEADER: the sky starts here and runs through the section's tabs and the page title ── */
 .site-header {
   position: sticky; top: 0; z-index: 100;
   display: flex; align-items: center; gap: clamp(16px, 2.4vw, 40px);
   height: var(--hdr); padding: 0 var(--gutter);
-  background: var(--head); color: var(--on-head);
+  background: var(--field); color: var(--on-field);
+  box-shadow: 0 1px var(--field);   /* covers the hairline a scaled page leaves under the bar */
 }
-.site-header :focus-visible { outline-color: #fff; }
+.site-header :focus-visible, .subnav :focus-visible, .masthead :focus-visible { outline-color: var(--on-field); }
 .site-logo { display: flex; align-items: center; line-height: 0; text-decoration: none; }
-.site-logo svg { height: 26px; width: auto; }
-.cursor { fill: var(--pop); }
+.site-logo svg { height: 28px; width: auto; }
 .hdr-left { height: 100%; min-width: 0; }
 .site-nav { display: flex; height: 100%; }
 /* You are here: a bar and a heavier weight, so it doesn't rest on colour alone */
-.nav-link { display: flex; align-items: center; padding: 3px 14px 0; border-bottom: 3px solid transparent; font-size: 16px; font-weight: 500; white-space: nowrap; text-decoration: none; color: #d3deee; }
-.nav-link:hover { color: #fff; border-bottom-color: rgba(255, 255, 255, .45); }
-.nav-link--active, .nav-link--active:hover { color: #fff; font-weight: 650; border-bottom-color: #fff; }
+.nav-link { display: flex; align-items: center; padding: 0 14px; font-size: 17px; white-space: nowrap; text-decoration: none; color: inherit; }
+.nav-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.nav-link--active, .nav-link--active:hover { font-weight: 700; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 7px; }
 .hdr-right { margin-left: auto; display: flex; align-items: center; gap: 12px; }
-.hdr-meta { font-size: 14px; white-space: nowrap; color: #b9c8dd; }
-/* Get help: the only orange on the page, so someone who's just been scammed doesn't have to hunt */
-.help-btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: var(--r-btn); background: var(--pop); color: #14110d; font-size: 16px; font-weight: 650; white-space: nowrap; text-decoration: none; }
-.help-btn:hover { background: #ff9a5e; }
-.icon-btn { width: 40px; height: 40px; display: grid; place-items: center; flex: none; background: none; border: 1px solid rgba(255, 255, 255, .35); border-radius: var(--r-btn); color: inherit; cursor: pointer; }
-.icon-btn:hover { background: rgba(255, 255, 255, .12); }
-.icon-btn svg { width: 18px; height: 18px; }
+.hdr-meta { font-size: 14px; white-space: nowrap; }
+/* Get help: the one solid block in the header, so someone who's just been scammed doesn't have to hunt */
+.help-btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; background: var(--on-field); color: var(--field); font-size: 17px; font-weight: 700; white-space: nowrap; text-decoration: none; }
+.help-btn:hover { text-decoration: underline; text-underline-offset: 3px; }
+.icon-btn { width: 40px; height: 40px; display: grid; place-items: center; flex: none; background: none; border: 0; color: inherit; cursor: pointer; }
+.icon-btn:hover { box-shadow: inset 0 0 0 2px currentColor; }
+.icon-btn svg { width: 20px; height: 20px; }
 /* The theme button shows the theme you'd switch to */
 .theme-btn .i-sun { display: none; }
 :root[data-theme="dark"] .theme-btn .i-sun { display: block; }
 :root[data-theme="dark"] .theme-btn .i-moon { display: none; }
 
-.subnav { display: flex; gap: 4px; padding: 0 calc(var(--gutter) - 12px); border-bottom: 1px solid var(--rule); background: var(--surface); overflow-x: auto; scrollbar-width: none; }
-.subnav a { flex: none; display: flex; align-items: center; min-height: 48px; padding: 2px 12px 0; border-bottom: 2px solid transparent; color: var(--text-2); font-size: 15px; font-weight: 500; text-decoration: none; }
-.subnav a:hover { color: var(--text); border-bottom-color: var(--border2); }
-.subnav a[aria-current] { color: var(--action); font-weight: 650; border-bottom-color: var(--action); }
+.subnav { display: flex; gap: 4px; padding: 0 calc(var(--gutter) - 12px); margin-top: -1px; background: var(--field); color: var(--on-field); overflow-x: auto; scrollbar-width: none; }
+.subnav a { flex: none; display: flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 16px; text-decoration: none; }
+.subnav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.subnav a[aria-current] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .subnav :focus-visible { outline-offset: -3px; }
 
 /* ── CONTROLS ── */
 /* Button: does something, or the page's one main step onward */
-.btn, .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; border: 1px solid transparent; border-radius: var(--r-btn); background: var(--partner); color: var(--on-partner); font: 600 16px/1.25 var(--sans); text-decoration: none; cursor: pointer; }
-.btn:hover, .share-btn:hover { background: var(--action-2); }
-.btn--quiet, .share-btn { border-color: var(--border2); background: var(--surface); color: var(--action); }
+.btn, .share-btn { appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; border: 2px solid transparent; background: var(--partner); color: var(--on-partner); font: 700 17px/1.25 var(--sans); text-decoration: none; cursor: pointer; }
+.btn:hover, .share-btn:hover { background: var(--action-2); color: var(--bg); }
+.btn--quiet, .share-btn { border-color: currentColor; background: none; color: var(--action); }
 .btn--quiet:hover, .share-btn:hover { border-color: var(--action); background: var(--tint); color: var(--action); }
 .btn--big { min-height: 52px; padding: 13px 26px; font-size: 18px; }
 /* Pill: narrows a list. A tick shows it's on, so it doesn't rest on colour alone */
 .pill { appearance: none; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 16px; border: 1px solid var(--border2); border-radius: var(--r-pill); background: var(--surface); color: var(--text); font: 500 15px var(--sans); white-space: nowrap; text-decoration: none; cursor: pointer; }
 .pill:hover { border-color: var(--action); background: var(--tint); }
-.pill[aria-pressed="true"], .pill[aria-current="true"] { border-color: var(--action); background: var(--tint); color: var(--action); font-weight: 650; }
+.pill[aria-pressed="true"], .pill[aria-current="true"] { border-color: var(--action); background: var(--tint); color: var(--action); font-weight: 700; }
 .pill[aria-pressed="true"]::before, .pill[aria-current="true"]::before { content: '\2713'; }
 /* Tag: a label. Never pressable */
-.tag { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: var(--r-tag); background: var(--surface3); color: var(--text-2); font-size: 14px; font-weight: 600; line-height: 1.45; }
+.tag { display: inline-flex; align-items: center; padding: 2px 8px; background: var(--surface3); color: var(--text-2); font-size: 14px; font-weight: 600; line-height: 1.45; }
 .tag--act  { background: var(--crit-bg); color: var(--crit); }
 .tag--soon { background: var(--high-bg); color: var(--high); }
 .tag--good { background: var(--good-bg); color: var(--good); }
 /* Topic: a dot and a word */
 .topic { font-weight: 600; color: var(--text-2); }
-.topic::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 7px; border-radius: 2px; background: var(--m); vertical-align: .08em; }
-/* Panel: the plain white box */
-.panel { padding: clamp(18px, 1.6vw, 26px); border: 1px solid var(--border); border-radius: var(--r-panel); background: var(--surface); box-shadow: var(--shadow); }
+.topic::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 7px; background: var(--m); vertical-align: .08em; }
+/* Panel: a flat pale-blue block, for the few things that aren't the page itself */
+.panel, .rail-box { padding: clamp(18px, 1.7vw, 26px); background: var(--surface3); }
 /* Onward: a link that leads somewhere */
 .go { color: var(--action); font-weight: 600; text-underline-offset: 3px; }
 .go:hover { color: var(--action-2); text-decoration-thickness: 2px; }
@@ -178,8 +174,8 @@ body > main { flex: 1 0 auto; }
 [id] { scroll-margin-top: calc(var(--hdr) + 16px); }
 
 /* ── FOOTER ── */
-.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 48px; padding: 28px var(--gutter); border-top: 1px solid var(--rule); background: var(--surface); font-size: 15px; color: var(--text-3); }
-.foot-about b { color: var(--text); }
+.site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 48px; padding: 28px var(--gutter); font-size: 15px; color: var(--text-3); }
+.site-footer b { color: var(--text); }
 .foot-links { display: flex; flex-wrap: wrap; gap: 4px 22px; }
 .foot-links a { display: inline-flex; align-items: center; min-height: 32px; color: var(--text-2); text-underline-offset: 3px; }
 .foot-links a:hover { color: var(--action); }
@@ -187,16 +183,15 @@ body > main { flex: 1 0 auto; }
 /* ── PHONE TAB BAR (shown under 820px) ── */
 .tabbar { display: none; }
 
-/* ── MASTHEAD: page title ── */
-.masthead { padding: clamp(24px, 2.4vw, 38px) 0 clamp(16px, 1.5vw, 24px); }
-.masthead h1 { font-size: clamp(28px, 2.5vw, 40px); font-weight: 700; line-height: 1.1; letter-spacing: -.028em; }
-.masthead p { max-width: 62ch; margin-top: 6px; font-size: 17px; color: var(--text-3); }
+/* ── MASTHEAD: page title, edge to edge on the sky (the -1px hides a seam when the page is scaled) ── */
+.masthead { margin: -1px calc(-1 * var(--gutter)) clamp(30px, 3.2vw, 52px); padding: clamp(20px, 3vw, 48px) var(--gutter) clamp(26px, 3vw, 46px); background: var(--field); color: var(--on-field); }
+.masthead h1 { max-width: 22ch; font-size: clamp(38px, 5vw, 72px); line-height: 1.02; letter-spacing: -.022em; }
+.masthead p { max-width: 62ch; margin-top: 12px; font-size: clamp(18px, 1.4vw, 20px); }
 
 /* Wide screens: the reading column, with a sticky rail of the page's quick actions beside it.
    On phones the rail drops below the page (.rail--top: above it; .rail-wide: wide screens only). */
 .with-rail { display: grid; gap: clamp(28px, 3vw, 44px); align-items: start; }
 .rail { display: grid; gap: 14px; align-content: start; max-width: 50rem; }
-.rail-box { padding: 20px 22px; border: 1px solid var(--border); border-radius: var(--r-panel); background: var(--surface); }
 @media (min-width: 1100px) {
   /* The column takes the room the rail doesn't, so there's no empty band between them; the rail's right edge lines up with the header's */
   .with-rail { grid-template-columns: minmax(0, 1fr) minmax(17rem, 24rem); column-gap: clamp(32px, 3vw, 56px); }
@@ -206,10 +201,10 @@ body > main { flex: 1 0 auto; }
   .rail--top { order: -1; }
   .rail-wide { display: none; }
 }
-/* Big monitors: scale the whole page up so it isn't a thin strip in a sea of blue-grey */
-/* (vw ignores zoom, so the gutter divides by it to keep content at most 1560px wide) */
-@media (min-width: 1800px) { html { zoom: 1.2; } body { --gutter: max(40px, calc((100vw / 1.2 - 1560px) / 2)); } }
-@media (min-width: 2300px) { html { zoom: 1.4; } body { --gutter: max(40px, calc((100vw / 1.4 - 1560px) / 2)); } }
+/* Big monitors: scale the whole page up so it isn't a thin strip in a sea of pale blue */
+/* (vw ignores zoom, so the gutter divides by it to keep content at most 1760px wide) */
+@media (min-width: 1800px) { html { zoom: 1.2; } body { --gutter: 56px; } }
+@media (min-width: 2300px) { html { zoom: 1.4; } body { --gutter: max(56px, calc((100vw / 1.4 - 1760px) / 2)); } }
 
 /* ── RESPONSIVE ── */
 @media (max-width: 1000px) { .site-header .hdr-meta { display: none; } }
@@ -224,15 +219,16 @@ body > main { flex: 1 0 auto; }
     padding-bottom: env(safe-area-inset-bottom);
     background: var(--surface); border-top: 1px solid var(--rule);
   }
-  .tabbar a { display: grid; justify-items: center; align-content: center; gap: 3px; height: 62px; border-top: 3px solid transparent; font-size: 13px; font-weight: 500; color: var(--text-3); text-decoration: none; }
+  .tabbar a { display: grid; justify-items: center; align-content: center; gap: 3px; height: 62px; border-top: 3px solid transparent; font-size: 14px; color: var(--text-3); text-decoration: none; }
   .tabbar a::before { content: ''; width: 24px; height: 24px; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
   .tabbar a[href="index.html"] { --i: url('assets/icons/today.svg'); }
   .tabbar a[href="play.html"]  { --i: url('assets/icons/play.svg'); }
   .tabbar a[href="safe.html"]  { --i: url('assets/icons/safe.svg'); }
   .tabbar a[href="learn.html"] { --i: url('assets/icons/learn.svg'); }
   .tabbar a[href="help.html"]  { --i: url('assets/icons/help.svg'); }
-  .tabbar [aria-current] { color: var(--action); font-weight: 650; border-top-color: var(--action); }
-  .tabbar .tab-help { color: var(--text); font-weight: 650; }
-  .tabbar .tab-help::before { background: var(--pop); }
+  .tabbar [aria-current] { color: var(--action); font-weight: 700; border-top-color: var(--action); }
+  .tabbar .tab-help { color: var(--text); font-weight: 700; }
   .tabbar :focus-visible { outline-offset: -4px; }
 }
+/* A page's first section starts level with the side panel */
+.with-rail > :first-child > .part:first-child { margin-top: 0; }

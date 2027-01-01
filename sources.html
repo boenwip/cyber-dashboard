@@ -60,6 +60,7 @@
       <h2>What pseudosec. is</h2>
       <p>pseudosec. gathers public Australian cyber security news and advice into one readable place, so you don't have to watch a dozen government and industry sources yourself.</p>
       <p>It's a personal project. There's no team, no 24/7 monitoring and no service guarantee. Feeds can be late, and while everything is chosen with care, nothing is professionally fact-checked before it appears.</p>
+      <p>The site has no ads, accounts or analytics. Your theme and quiz progress are saved only in your own browser.</p>
     </section>
 
     <section class="part" id="data">
@@ -69,7 +70,7 @@
         <li><b>ASD&rsquo;s ACSC — Alerts &amp; Advisories</b><span>Australia&rsquo;s national cyber security authority. Every ACSC alert and advisory is included, and these are the only items on the site that carry a threat level (see below). The most recent ACSC alert from the last 14 days, Critical or High first, is shown at the top of Today. cyber.gov.au often can&rsquo;t be reached from GitHub&rsquo;s servers; when that happens, ACSC items are found through Google News instead, which doesn&rsquo;t carry ACSC&rsquo;s severity, so they&rsquo;re labelled ACSC without a level.</span><em>Each run · RSS</em></li>
         <li><b>Scamwatch (ACCC)</b><span>Scamwatch news and alerts, found through a Google News search limited to scamwatch.gov.au. These appear with the other stories under Scams. Headlines are shown as published.</span><em>Each run · Google News RSS</em></li>
         <li><b>Security news</b><span>Direct RSS feeds from Australian Cyber Security Magazine, Security Brief Australia, iTnews, Troy Hunt, Krebs on Security, Risky Business, Dark Reading and 404 Media, plus Google News searches limited to The Guardian, ABC, BleepingComputer and The Register. Articles are kept only if they match a topic. Coverage of the same event by several outlets is grouped into one story (see below), and stories are sorted by their latest coverage. News Corp, Nine and Seven West Media outlets and known clickbait sites are excluded.</span><em>Each run · RSS</em></li>
-        <li><b>CISA Known Exploited Vulnerabilities (KEV)</b><span>The 10 most recently added entries in CISA&rsquo;s catalog of vulnerabilities confirmed to be exploited in real attacks. KEV has no severity score, so none is shown; the Exploited page shows whether a vulnerability is known to be used in ransomware and CISA&rsquo;s fix-by date (the deadline CISA sets for US federal agencies).</span><em>Each run · JSON</em></li>
+        <li><b>CISA Known Exploited Vulnerabilities (KEV)</b><span>The 30 newest entries, plus anything from the last 60 days in phones, browsers and home computers, from CISA&rsquo;s catalog of vulnerabilities confirmed to be exploited in real attacks. KEV has no severity score, so none is shown; the Exploited page shows whether a vulnerability is known to be used in ransomware and CISA&rsquo;s fix-by date (the deadline CISA sets for US federal agencies).</span><em>Each run · JSON</em></li>
         <li><b>ASD Annual Cyber Threat Report</b><span>Source of every figure on the This year page, always from the most recent report, which the page names. A scheduled check watches for each new report so the figures can be updated when it is published.</span><em>Annual · Manual</em></li>
         <li><b>Product update feeds</b><span>Official release feeds for Google Workspace, Chrome, Microsoft 365 and Claude Code, plus Google News searches for ChatGPT, Canva and Claude news. Shown under Tool updates on All stories.</span><em>Each run · RSS</em></li>
       </ul>
@@ -127,16 +128,11 @@
 </nav>
 
 <footer class="site-footer">
-  <div class="foot-about">
-    <p><b>pseudosec.</b> Australian cyber security, for anyone. No ads, no accounts, no tracking.</p>
-    <p class="foot-meta"><span id="footer-updated"></span></p>
-  </div>
+  <p><b>pseudosec.</b> Australian cyber security news and help. <span id="footer-updated"></span></p>
   <nav class="foot-links" aria-label="Footer">
-    <a href="help.html">I've been scammed</a>
-    <a href="leaked.html">Already leaked?</a>
-    <a href="sources.html">Sources and methods</a>
+    <a href="sources.html">Sources</a>
     <a href="https://github.com/boenwip/cyber-dashboard/issues" target="_blank" rel="noopener noreferrer">Report a mistake</a>
-    <a href="https://github.com/boenwip/cyber-dashboard" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+    <a href="https://github.com/boenwip/cyber-dashboard" target="_blank" rel="noopener noreferrer">GitHub</a>
   </nav>
 </footer>
 

@@ -12,7 +12,7 @@
 
 /* The message, framed like a screen. The sender line is readable, since it's often the clue. */
 .msg-wrap { position: relative; }
-.msg { border: 1px solid var(--border2); border-radius: var(--r-panel); background: var(--surface); }
+.msg { border: 2px solid var(--text); border-radius: 22px 22px 22px 3px; overflow: hidden; background: var(--surface); }
 .msg-top { display: grid; gap: 4px; padding: clamp(14px, 1.3vw, 20px) clamp(18px, 1.6vw, 26px); border-bottom: 1px solid var(--rule); }
 .sender { font-size: clamp(18px, 1.6vw, 24px); font-weight: 600; letter-spacing: -.01em; overflow-wrap: anywhere; }
 .addr { font: 500 clamp(14px, 1.1vw, 17px) var(--mono); color: var(--text-2); overflow-wrap: anywhere; }
@@ -42,18 +42,17 @@
 .context { margin-bottom: 10px; font-size: clamp(16px, 1.3vw, 20px); color: var(--text-2); }
 .how { margin-bottom: 14px; font-size: clamp(17px, 1.3vw, 20px); font-weight: 600; }
 .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.choice { appearance: none; min-height: 60px; padding: 12px 16px; border: 1px solid var(--border2); border-radius: var(--r-btn); background: var(--surface); color: var(--text); font: 650 20px var(--sans); cursor: pointer; }
+.choice { appearance: none; min-height: 60px; padding: 12px 16px; border: 2px solid var(--text); background: none; color: var(--text); font: 700 21px var(--sans); cursor: pointer; }
 .choice:hover:not(:disabled) { border-color: var(--action); background: var(--tint); }
 .choice[aria-pressed="true"] { border-color: var(--action); background: var(--action); color: var(--on-partner); }
 .choice:disabled { cursor: default; }
 .choice:disabled[aria-pressed="false"] { opacity: .4; }
 
 /* The answer */
-.result { margin-top: 16px; padding: clamp(18px, 1.6vw, 24px); border-radius: var(--r-panel); background: var(--surface); }
+.result { margin-top: 16px; padding: clamp(18px, 1.6vw, 24px); }
 .result:focus { outline: none; }
-.result { border: 1px solid var(--border); }
-.result.good { border-left: 5px solid var(--good); }
-.result.bad { border-left: 5px solid var(--crit); }
+.result.good { background: var(--good-bg); }
+.result.bad { background: var(--crit-bg); }
 .result-h { margin-bottom: 6px; font-size: clamp(20px, 1.6vw, 26px); font-weight: 700; letter-spacing: -.015em; }
 .result ol { display: grid; gap: 10px; margin-top: 12px; padding-left: 1.4em; font-size: clamp(15px, 1.15vw, 18px); line-height: 1.45; }
 .result li::marker { font-weight: 700; }
@@ -62,7 +61,7 @@
 .progress { margin-top: 22px; font-size: clamp(15px, 1.1vw, 17px); }
 .streak b { margin-right: .3em; }
 .ranks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; list-style: none; font-size: 14px; font-weight: 600; }
-.ranks li { padding: 4px 10px; border: 1px solid var(--border); border-radius: var(--r-tag); background: var(--surface); color: var(--text-3); }
+.ranks li { padding: 4px 10px; border: 1px solid var(--border); color: var(--text-3); }
 .ranks .done { border-color: transparent; background: var(--good-bg); color: var(--good); }
 .ranks .next { border: 1px dashed var(--border2); color: var(--text); }
 .share { margin-top: 18px; color: var(--text-2); }
@@ -76,7 +75,6 @@
   .msg-wrap { margin: 36px 0 18px; }
 }
 @media (max-width: 820px) {
-  .msg { border-radius: var(--r-panel); }
   .body { font-size: clamp(22px, 6vw, 28px); }
   .answered .body { font-size: clamp(19px, 5vw, 24px); }
   .swoop { right: 20px; }

@@ -53,48 +53,44 @@
 </nav>
 
 <main id="main" class="home">
-  <div class="masthead">
-    <h1>Today in Australian cyber security</h1>
-    <p id="date"></p>
-    <button type="button" class="swoop" id="swoop"><span class="bird"></span></button>
-  </div>
+  <h1 class="visually-hidden">Today in Australian cyber security</h1>
+  <section class="sky">
+    <article class="lead" id="lead">Loading today's stories…</article>
+    <div class="street" id="street">
+      <button type="button" class="swoop" id="swoop"><span class="bird"></span></button>
+    </div>
+  </section>
   <a class="alert" id="alert" target="_blank" rel="noopener noreferrer" hidden></a>
-  <div class="front">
-    <div class="lead-wrap">
-      <article class="lead" id="lead">Loading today's stories…</article>
-      <section class="band">
-        <div>
-          <h2>"My details are already leaked. What's the point?"</h2>
-          <p>Fair question. Some leaked details can be switched off, and some can be blocked. Pick what was taken and see what's left to do.</p>
-        </div>
-        <a class="btn" href="leaked.html">Pick what was leaked</a>
+  <section class="rest" aria-label="More of today's stories">
+    <div class="pair" id="also"></div>
+    <p class="onward"><a class="go" href="stories.html">All stories this week</a> <a class="go" id="on-year" href="year.html">See the year so far</a></p>
+  </section>
+  <section class="leak pair">
+    <h2>My details are already leaked. What's the point?</h2>
+    <div>
+      <p>You can cancel some leaked details and block others. Pick what was taken to see how.</p>
+      <a class="btn btn--big" href="leaked.html">Pick what was leaked</a>
+    </div>
+  </section>
+  <div class="jobs pair">
+    <section class="updates">
+      <h2>If you use these, update them today</h2>
+      <div id="updates"><p>Loading the list…</p></div>
+      <a class="go" href="exploited.html">See the full list</a>
+    </section>
+    <div class="stack">
+      <section>
+        <h2 id="tip-title"></h2>
+        <p id="tip-text"></p>
+        <a class="go" href="safe.html">More ways to stay safe</a>
+      </section>
+      <section>
+        <h2>Real or scam?</h2>
+        <blockquote class="sms" id="sms"></blockquote>
+        <a class="btn" href="play.html">Decide</a>
       </section>
     </div>
-    <section class="panel also">
-      <h2>Also today</h2>
-      <ol id="also"></ol>
-      <a class="go" href="stories.html">All stories this week</a>
-    </section>
   </div>
-  <div class="mods">
-    <section class="panel mod">
-      <h2>Do this today</h2>
-      <p class="mod-lead" id="tip-title"></p>
-      <p id="tip-text"></p>
-      <a class="go" href="safe.html">More ways to stay safe</a>
-    </section>
-    <section class="panel mod">
-      <h2>Attackers are using these now</h2>
-      <ul class="kev-mini" id="kev-mini"><li>Loading…</li></ul>
-      <a class="go" id="on-cve" href="exploited.html">See every exploited flaw</a>
-    </section>
-    <section class="panel mod">
-      <h2>Real or scam?</h2>
-      <blockquote class="sms" id="sms"></blockquote>
-      <a class="btn" href="play.html">Decide</a>
-    </section>
-  </div>
-  <p class="done">That's today. You're caught up. <a class="go" id="on-year" href="year.html">See the year so far</a></p>
 </main>
 <nav class="tabbar" aria-label="Sections">
   <a href="index.html" aria-current="page">Today</a>
@@ -105,16 +101,11 @@
 </nav>
 
 <footer class="site-footer">
-  <div class="foot-about">
-    <p><b>pseudosec.</b> Australian cyber security, for anyone. No ads, no accounts, no tracking.</p>
-    <p class="foot-meta"><span id="footer-updated"></span></p>
-  </div>
+  <p><b>pseudosec.</b> Australian cyber security news and help. <span id="footer-updated"></span></p>
   <nav class="foot-links" aria-label="Footer">
-    <a href="help.html">I've been scammed</a>
-    <a href="leaked.html">Already leaked?</a>
-    <a href="sources.html">Sources and methods</a>
+    <a href="sources.html">Sources</a>
     <a href="https://github.com/boenwip/cyber-dashboard/issues" target="_blank" rel="noopener noreferrer">Report a mistake</a>
-    <a href="https://github.com/boenwip/cyber-dashboard" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+    <a href="https://github.com/boenwip/cyber-dashboard" target="_blank" rel="noopener noreferrer">GitHub</a>
   </nav>
 </footer>
 
