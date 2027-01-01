@@ -1,7 +1,16 @@
 {
-  "last_updated": "2026-12-31T16:07:35Z",
+  "last_updated": "2027-01-01T01:53:02Z",
   "count": 10,
   "items": [
+    {
+      "id": "CVE-2026-160777",
+      "name": "Halo Service Solutions HaloPSA",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access…",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "ransomware": "Unknown",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
     {
       "id": "CVE-2026-107105",
       "name": "Trellix HX Console",
@@ -82,15 +91,6 @@
       "due_date": "2027-01-01",
       "ransomware": "Unknown",
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
-    },
-    {
-      "id": "CVE-2026-52728",
-      "name": "pluginsGLPI GenericObject",
-      "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can…",
-      "date_added": "2026-12-29",
-      "due_date": "2027-01-01",
-      "ransomware": "Unknown",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
     }
   ]
 }
